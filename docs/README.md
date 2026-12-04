@@ -1,10 +1,39 @@
-# LaserSnaps
-
+<div align="center">
+    <img width="250" height="250" alt="logo-50%" src="https://github.com/user-attachments/assets/15da84d3-08d2-45ee-b94e-ea66e21bd84c" />
+    <h1>LaserSnaps</h1>
+    <img src="https://img.shields.io/github/v/release/bhctec/LaserSnaps" alt="GitHub Release" />
+    <img src="https://img.shields.io/github/release-date/bhctec/LaserSnaps" alt="GitHub Release Date" />
+    <img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg" alt="License" />
+    <img src="https://img.shields.io/badge/mode-offline%20%2F%20local-blue" alt="Mode offline / local" />
+    <img src="https://img.shields.io/badge/data-local%20only-informational" alt="Data local only" />
+    <img src="https://img.shields.io/badge/PGP-signed-brightgreen" alt="PGP Signed" />
+    <img src="https://img.shields.io/badge/telemetry-none-brightgreen" alt="Telemetry none" />
+</div>
+<br>
 LaserSnaps configures the buttons, DPI stages, polling rate, and per-zone
 lighting of those green mice. Settings are written directly to device memory
 over HID, with no driver or background service.
-
-<img width="1875" height="812" alt="banner" src="https://github.com/user-attachments/assets/78536ce9-bc61-423c-a171-919541572f68" />
+<br><br>
+<div align="center">
+<table>
+    <tr>
+        <th align="center">Home</th>
+        <th align="center">Buttons</th>
+        <th align="center">Color</th>
+    </tr>
+    <tr>
+        <td align="center">
+            <img width="320" alt="home" src="https://github.com/user-attachments/assets/b8e77c4c-54cb-4c2c-ace2-028abc5a4a5d" />
+        </td>
+        <td align="center">
+            <img width="320" alt="buttons" src="https://github.com/user-attachments/assets/3e5861dc-9713-4d64-89eb-7f38bd984162" />
+        </td>
+        <td align="center">
+            <img width="320" alt="buttons" src="https://github.com/user-attachments/assets/9a1e0646-d891-48d7-9f17-40d88aea8a1c" />
+        </td>
+    </tr>
+</table>
+</div>
 
 ## Features
 
