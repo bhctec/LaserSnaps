@@ -6,7 +6,7 @@
         <img src="https://img.shields.io/github/release-date/bhctec/LaserSnaps" alt="GitHub Release Date" />
     </a>
     <a href="https://github.com/bhctec/LaserSnaps/blob/main/LICENSE.txt" title="Licence">
-        <img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg" alt="License" />
+        <img src="https://img.shields.io/badge/License-PolyForm%20Shield-blue.svg" alt="License" />
     </a>
     <img src="https://img.shields.io/badge/mode-offline%20%2F%20local-blue" alt="Mode offline / local" />
     <img src="https://img.shields.io/badge/data-local%20only-informational" alt="Data local only" />
