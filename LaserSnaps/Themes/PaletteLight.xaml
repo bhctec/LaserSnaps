@@ -1,0 +1,44 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <SolidColorBrush x:Key="AppBg" Color="#F4F5F7" />
+    <SolidColorBrush x:Key="AppFg" Color="#1B1B1B" />
+    <SolidColorBrush x:Key="CardBg" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="CardBorder" Color="#D7DBE0" />
+    <SolidColorBrush x:Key="SettingsRowBg" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="SettingsRowAltBg" Color="#E6EAEF" />
+    <SolidColorBrush x:Key="MutedFg" Color="#5C6169" />
+    <SolidColorBrush x:Key="CtrlBg" Color="#F0F1F3" />
+    <SolidColorBrush x:Key="CtrlBd" Color="#B4B9C0" />
+    <SolidColorBrush x:Key="Accent" Color="#00823A" />
+    <SolidColorBrush x:Key="AccentHover" Color="#006E31" />
+    <SolidColorBrush x:Key="AccentPressed" Color="#005A28" />
+    <SolidColorBrush x:Key="AccentFg" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="SliderThumbHover" Color="#0A9445" />
+    <SolidColorBrush x:Key="SliderThumbDrag" Color="#007A36" />
+    <SolidColorBrush x:Key="ScrollThumbBg" Color="#B4B9C0" />
+    <SolidColorBrush x:Key="ScrollThumbHoverBg" Color="#9AA0A8" />
+    <SolidColorBrush x:Key="ScrollThumbDragBg" Color="#7F858D" />
+    <SolidColorBrush x:Key="SlotBg" Color="#F7F8FA" />
+    <SolidColorBrush x:Key="SlotBorder" Color="#C6CBD2" />
+    <SolidColorBrush x:Key="ItemHoverBg" Color="#ECEEF1" />
+    <SolidColorBrush x:Key="ItemSelectedBg" Color="#E1E4E8" />
+    <SolidColorBrush x:Key="ItemSelectedHoverBg" Color="#D7DBE0" />
+    <SolidColorBrush x:Key="SelectionBorder" Color="#6C727A" />
+    <SolidColorBrush x:Key="WellBg" Color="#FAFBFC" />
+    <SolidColorBrush x:Key="PopupBg" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.MenuBrushKey}" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.MenuTextBrushKey}" Color="#1B1B1B" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.WindowBrushKey}" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.WindowTextBrushKey}" Color="#1B1B1B" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.HighlightBrushKey}" Color="#D6E4F5" />
+    <SolidColorBrush x:Key="{x:Static SystemColors.HighlightTextBrushKey}" Color="#101418" />
+    <SolidColorBrush x:Key="TitleBarBg" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="TitleBarFg" Color="#000000" />
+    <SolidColorBrush x:Key="TitleBarHoverBg" Color="#F0F0F0" />
+    <SolidColorBrush x:Key="TitleBarPressedBg" Color="#E0E0E0" />
+    <SolidColorBrush x:Key="TitleBarCloseHoverBg" Color="#E81123" />
+    <SolidColorBrush x:Key="TitleBarClosePressedBg" Color="#F1707A" />
+    <SolidColorBrush x:Key="TitleBarCloseFg" Color="#FFFFFF" />
+</ResourceDictionary>

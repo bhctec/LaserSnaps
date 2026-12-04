@@ -1,0 +1,883 @@
+<UserControl
+    x:Class="LaserSnaps.Pages.ButtonsView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    d:DesignHeight="560"
+    d:DesignWidth="486"
+    Background="Transparent"
+    Foreground="{DynamicResource AppFg}"
+    mc:Ignorable="d">
+    <DockPanel x:Name="ButtonsPage" PreviewMouseLeftButtonDown="ButtonsPage_PreviewMouseLeftButtonDown">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition x:Name="MacroRowDef" Height="*" />
+                <RowDefinition x:Name="ActionsRowDef" Height="Auto" />
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" Style="{StaticResource Card}">
+                <StackPanel>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock
+                            x:Name="ButtonsAssignTitle"
+                            Grid.Column="0"
+                            Style="{StaticResource CardTitle}"
+                            Text="ButtonsAssignTitle" />
+
+                        <StackPanel
+                            Grid.Column="1"
+                            VerticalAlignment="Top"
+                            Orientation="Horizontal">
+                            <Button
+                                x:Name="ButtonsCalibrate"
+                                MinWidth="0"
+                                Margin="0,0,6,0"
+                                Padding="10,4"
+                                VerticalAlignment="Center"
+                                Click="ButtonsCalibrate_Click"
+                                Content="ButtonsCalibrate"
+                                Foreground="{DynamicResource AppFg}" />
+                            <Button
+                                x:Name="ButtonsReset"
+                                MinWidth="0"
+                                Margin="0,0,10,0"
+                                Padding="10,4"
+                                VerticalAlignment="Center"
+                                Click="ButtonsReset_Click"
+                                Content="ButtonsReset"
+                                Foreground="{DynamicResource AppFg}" />
+                            <Border
+                                VerticalAlignment="Center"
+                                Background="{DynamicResource WellBg}"
+                                BorderBrush="{DynamicResource CardBorder}"
+                                BorderThickness="1"
+                                CornerRadius="6">
+                                <StackPanel Orientation="Horizontal">
+                                    <Button
+                                        x:Name="HandLeftButton"
+                                        MinWidth="52"
+                                        Padding="10,4"
+                                        Background="Transparent"
+                                        BorderThickness="0"
+                                        Click="HandSideButton_Click"
+                                        Content="HandLeftButton"
+                                        Cursor="Hand"
+                                        FontSize="12"
+                                        Foreground="{DynamicResource AppFg}"
+                                        Tag="left" />
+                                    <Border Width="1" Background="{DynamicResource CardBorder}" />
+                                    <Button
+                                        x:Name="HandRightButton"
+                                        MinWidth="52"
+                                        Padding="10,4"
+                                        Background="Transparent"
+                                        BorderThickness="0"
+                                        Click="HandSideButton_Click"
+                                        Content="HandRightButton"
+                                        Cursor="Hand"
+                                        FontSize="12"
+                                        Foreground="{DynamicResource AppFg}"
+                                        Tag="right" />
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid Margin="0,4,0,0" ClipToBounds="True">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Viewbox
+                            Grid.Column="0"
+                            Height="216"
+                            Margin="0,0,14,0"
+                            VerticalAlignment="Top"
+                            Stretch="Uniform">
+                            <Grid Width="224" Height="240">
+                                <Canvas
+                                    x:Name="ButtonsBody"
+                                    Width="224"
+                                    Height="240"
+                                    Margin="0"
+                                    IsHitTestVisible="False">
+                                    <Path
+                                        Data="M 79,8 C 101,8 121,13 126,30 C 130,47 132,64 132,90 C 132,142 129,192 120,214 C 112,229 97,231 79,231 C 61,231 46,229 38,214 C 29,192 26,142 26,90 C 26,64 28,47 32,30 C 37,13 57,8 79,8 Z"
+                                        Fill="{DynamicResource WellBg}"
+                                        SnapsToDevicePixels="True"
+                                        Stroke="{DynamicResource CardBorder}"
+                                        StrokeThickness="1.5" />
+                                    <Path
+                                        Data="M 79,8 L 79,26"
+                                        Stroke="{DynamicResource CardBorder}"
+                                        StrokeThickness="1.2" />
+                                </Canvas>
+                                <Canvas
+                                    x:Name="ButtonsMouse"
+                                    Width="224"
+                                    Height="240"
+                                    Margin="0"
+                                    ClipToBounds="False">
+                                    <Border
+                                        x:Name="SlotPointerLeft"
+                                        Canvas.Left="33"
+                                        Canvas.Top="18"
+                                        Width="29"
+                                        Height="40"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="12"
+                                        IsHitTestVisible="False"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotPointerRight"
+                                        Canvas.Left="96"
+                                        Canvas.Top="18"
+                                        Width="29"
+                                        Height="40"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="12"
+                                        IsHitTestVisible="False"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotMiddle"
+                                        Canvas.Left="73"
+                                        Canvas.Top="26"
+                                        Width="12"
+                                        Height="36"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="10"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotTopFront"
+                                        Canvas.Left="63"
+                                        Canvas.Top="68"
+                                        Width="32"
+                                        Height="13"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="6"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotTopBack"
+                                        Canvas.Left="63"
+                                        Canvas.Top="86"
+                                        Width="32"
+                                        Height="13"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="6"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotEdgeForward"
+                                        Canvas.Left="10"
+                                        Canvas.Top="58"
+                                        Width="26"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="6"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotEdgeBack"
+                                        Canvas.Left="10"
+                                        Canvas.Top="76"
+                                        Width="26"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="6"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotSideUpper"
+                                        Canvas.Left="14"
+                                        Canvas.Top="96"
+                                        Width="24"
+                                        Height="28"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="8"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotSideLower"
+                                        Canvas.Left="14"
+                                        Canvas.Top="130"
+                                        Width="24"
+                                        Height="28"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="8"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotWheelLeft"
+                                        Canvas.Left="63"
+                                        Canvas.Top="26"
+                                        Width="9"
+                                        Height="36"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="4"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotWheelRight"
+                                        Canvas.Left="86"
+                                        Canvas.Top="26"
+                                        Width="9"
+                                        Height="36"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="4"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb1"
+                                        Canvas.Left="140"
+                                        Canvas.Top="100"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb2"
+                                        Canvas.Left="167"
+                                        Canvas.Top="100"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb3"
+                                        Canvas.Left="194"
+                                        Canvas.Top="100"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb4"
+                                        Canvas.Left="140"
+                                        Canvas.Top="121"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb5"
+                                        Canvas.Left="167"
+                                        Canvas.Top="121"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb6"
+                                        Canvas.Left="194"
+                                        Canvas.Top="121"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb7"
+                                        Canvas.Left="140"
+                                        Canvas.Top="142"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb8"
+                                        Canvas.Left="167"
+                                        Canvas.Top="142"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb9"
+                                        Canvas.Left="194"
+                                        Canvas.Top="142"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb10"
+                                        Canvas.Left="140"
+                                        Canvas.Top="163"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb11"
+                                        Canvas.Left="167"
+                                        Canvas.Top="163"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumb12"
+                                        Canvas.Left="194"
+                                        Canvas.Top="163"
+                                        Width="22"
+                                        Height="16"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="5"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotDpiBottom"
+                                        Canvas.Left="70"
+                                        Canvas.Top="138"
+                                        Width="20"
+                                        Height="20"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="7"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                    <Border
+                                        x:Name="SlotThumbExtra"
+                                        Canvas.Left="14"
+                                        Canvas.Top="164"
+                                        Width="24"
+                                        Height="28"
+                                        Background="{DynamicResource SlotBg}"
+                                        BorderBrush="{DynamicResource SlotBorder}"
+                                        BorderThickness="1.5"
+                                        CornerRadius="8"
+                                        Cursor="Hand"
+                                        MouseEnter="MousePart_Enter"
+                                        MouseLeave="MousePart_Leave"
+                                        MouseLeftButtonDown="MousePart_Click"
+                                        SnapsToDevicePixels="True" />
+                                </Canvas>
+                            </Grid>
+                        </Viewbox>
+                        <ScrollViewer
+                            Grid.Column="1"
+                            MaxHeight="216"
+                            HorizontalScrollBarVisibility="Disabled"
+                            VerticalScrollBarVisibility="Auto">
+                        <StackPanel
+                            x:Name="ButtonsRightList"
+                            HorizontalAlignment="Stretch"
+                            VerticalAlignment="Top">
+                            <Border
+                                Height="32"
+                                Margin="0,0,0,3"
+                                Padding="4,0"
+                                BorderThickness="1"
+                                CornerRadius="6"
+                                IsHitTestVisible="False">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <ComboBox
+                                        Grid.Column="1"
+                                        Width="132"
+                                        VerticalAlignment="Center"
+                                        FontSize="12"
+                                        IsHitTestVisible="False" />
+                                </Grid>
+                            </Border>
+                            <Border
+                                Height="32"
+                                Margin="0,0,0,3"
+                                Padding="4,0"
+                                BorderThickness="1"
+                                CornerRadius="6"
+                                IsHitTestVisible="False">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <ComboBox
+                                        Grid.Column="1"
+                                        Width="132"
+                                        VerticalAlignment="Center"
+                                        FontSize="12"
+                                        IsHitTestVisible="False" />
+                                </Grid>
+                            </Border>
+                            <Border
+                                Height="32"
+                                Margin="0,0,0,3"
+                                Padding="4,0"
+                                BorderThickness="1"
+                                CornerRadius="6"
+                                IsHitTestVisible="False">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <ComboBox
+                                        Grid.Column="1"
+                                        Width="132"
+                                        VerticalAlignment="Center"
+                                        FontSize="12"
+                                        IsHitTestVisible="False" />
+                                </Grid>
+                            </Border>
+                            <Border
+                                Height="32"
+                                Margin="0,0,0,3"
+                                Padding="4,0"
+                                BorderThickness="1"
+                                CornerRadius="6"
+                                IsHitTestVisible="False">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <ComboBox
+                                        Grid.Column="1"
+                                        Width="132"
+                                        VerticalAlignment="Center"
+                                        FontSize="12"
+                                        IsHitTestVisible="False" />
+                                </Grid>
+                            </Border>
+                        </StackPanel>
+                        </ScrollViewer>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <Border
+                x:Name="MacroCard"
+                Grid.Row="1"
+                Style="{StaticResource Card}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock
+                            x:Name="MacroTitle"
+                            Grid.Column="0"
+                            Margin="0"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource CardTitle}"
+                            Text="MacroTitle" />
+                        <TextBlock
+                            x:Name="MacroSummary"
+                            Grid.Column="1"
+                            MaxWidth="200"
+                            Margin="10,0,0,0"
+                            HorizontalAlignment="Left"
+                            VerticalAlignment="Center"
+                            FontSize="11"
+                            Foreground="{DynamicResource MutedFg}"
+                            TextTrimming="CharacterEllipsis" />
+                        <Grid Grid.Column="2" Margin="16,0,0,0">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Border
+                                x:Name="MacroHelpIcon"
+                                Grid.Row="0"
+                                HorizontalAlignment="Right"
+                                Style="{StaticResource InfoIcon}">
+                                <Border.ToolTip>
+                                    <ToolTip Style="{StaticResource InfoToolTip}" />
+                                </Border.ToolTip>
+                                <TextBlock
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    FontSize="10"
+                                    FontWeight="SemiBold"
+                                    Foreground="{DynamicResource MutedFg}"
+                                    Text="i" />
+                            </Border>
+                            <TextBlock
+                                x:Name="MacroStatus"
+                                Grid.Row="1"
+                                Margin="0,2,0,0"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Center"
+                                FontSize="11"
+                                Foreground="{DynamicResource MutedFg}"
+                                TextAlignment="Right"
+                                TextTrimming="CharacterEllipsis" />
+                        </Grid>
+                    </Grid>
+                    <Grid x:Name="MacroBody" Grid.Row="1" Margin="0,6,0,0">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <ComboBox
+                                x:Name="MacroPicker"
+                                Grid.Column="0"
+                                Width="126"
+                                Height="26"
+                                FontSize="12"
+                                Foreground="{DynamicResource AppFg}"
+                                SelectionChanged="MacroPicker_SelectionChanged" />
+                            <TextBlock
+                                x:Name="MacroNameLabel"
+                                Grid.Column="1"
+                                Margin="8,0,0,0"
+                                VerticalAlignment="Center"
+                                FontSize="11"
+                                Foreground="{DynamicResource MutedFg}"
+                                Text="MacroNameLabel" />
+                            <TextBox
+                                x:Name="MacroNameBox"
+                                Grid.Column="2"
+                                Height="26"
+                                Margin="6,0,0,0"
+                                Padding="7,0"
+                                VerticalContentAlignment="Center"
+                                Background="{DynamicResource WellBg}"
+                                BorderBrush="{DynamicResource CardBorder}"
+                                BorderThickness="1"
+                                FontSize="12"
+                                Foreground="{DynamicResource AppFg}"
+                                KeyDown="MacroNameBox_KeyDown"
+                                LostFocus="MacroNameBox_LostFocus" />
+                            <Button
+                                x:Name="MacroNewButton"
+                                Grid.Column="3"
+                                Height="26"
+                                MinWidth="0"
+                                Margin="6,0,0,0"
+                                Padding="10,0"
+                                Click="MacroNew_Click"
+                                Content="MacroNewButton"
+                                FontSize="11.5"
+                                Foreground="{DynamicResource AppFg}" />
+                            <Button
+                                x:Name="MacroDeleteButton"
+                                Grid.Column="4"
+                                Height="26"
+                                MinWidth="0"
+                                Margin="6,0,0,0"
+                                Padding="10,0"
+                                Click="MacroDelete_Click"
+                                Content="MacroDeleteButton"
+                                FontSize="11.5"
+                                Foreground="{DynamicResource AppFg}" />
+                        </Grid>
+                        <Grid Grid.Row="1" Margin="0,6,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Button
+                                x:Name="MacroAddKeyButton"
+                                Grid.Column="0"
+                                Height="24"
+                                MinWidth="0"
+                                Padding="8,0"
+                                Click="MacroAddKey_Click"
+                                Content="MacroAddKeyButton"
+                                FontSize="11.5"
+                                Foreground="{DynamicResource AppFg}" />
+                            <Button
+                                x:Name="MacroAddMouseButton"
+                                Grid.Column="1"
+                                Height="24"
+                                MinWidth="0"
+                                Margin="5,0,0,0"
+                                Padding="8,0"
+                                Click="MacroAddMouse_Click"
+                                Content="MacroAddMouseButton"
+                                FontSize="11.5"
+                                Foreground="{DynamicResource AppFg}" />
+                            <Button
+                                x:Name="MacroAddDelayButton"
+                                Grid.Column="2"
+                                Height="24"
+                                MinWidth="0"
+                                Margin="5,0,0,0"
+                                Padding="8,0"
+                                Click="MacroAddDelay_Click"
+                                Content="MacroAddDelayButton"
+                                FontSize="11.5"
+                                Foreground="{DynamicResource AppFg}" />
+                            <TextBlock
+                                x:Name="MacroModeLabel"
+                                Grid.Column="4"
+                                VerticalAlignment="Center"
+                                FontSize="11"
+                                Foreground="{DynamicResource MutedFg}"
+                                Text="MacroModeLabel" />
+                            <ComboBox
+                                x:Name="MacroModeBox"
+                                Grid.Column="5"
+                                Width="104"
+                                Height="24"
+                                Margin="5,0,0,0"
+                                FontSize="11.5"
+                                Foreground="{DynamicResource AppFg}"
+                                SelectionChanged="MacroModeBox_SelectionChanged" />
+                            <TextBlock
+                                x:Name="MacroRepeatSign"
+                                Grid.Column="6"
+                                Margin="5,0,3,0"
+                                VerticalAlignment="Center"
+                                FontSize="11"
+                                Foreground="{DynamicResource MutedFg}"
+                                Text="&#x00D7;" />
+                            <TextBox
+                                x:Name="MacroRepeatBox"
+                                Grid.Column="7"
+                                Width="34"
+                                Height="24"
+                                Padding="5,0"
+                                VerticalContentAlignment="Center"
+                                Background="{DynamicResource WellBg}"
+                                BorderBrush="{DynamicResource CardBorder}"
+                                BorderThickness="1"
+                                FontSize="11.5"
+                                Foreground="{DynamicResource AppFg}"
+                                KeyDown="MacroRepeatBox_KeyDown"
+                                LostFocus="MacroRepeatBox_LostFocus" />
+                        </Grid>
+                        <Border
+                            Grid.Row="2"
+                            Margin="0,6,0,0"
+                            Padding="6,4"
+                            Background="{DynamicResource WellBg}"
+                            BorderBrush="{DynamicResource CardBorder}"
+                            BorderThickness="1"
+                            CornerRadius="6">
+                            <ScrollViewer
+                                HorizontalScrollBarVisibility="Disabled"
+                                VerticalScrollBarVisibility="Auto">
+                                <StackPanel x:Name="MacroStepList" />
+                            </ScrollViewer>
+                        </Border>
+                    </Grid>
+                </Grid>
+            </Border>
+
+            <Border
+                x:Name="ButtonActionsCard"
+                Grid.Row="2"
+                Margin="0"
+                Style="{StaticResource Card}"
+                Visibility="Collapsed">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <ScrollViewer
+                            x:Name="ButtonCategoryScroll"
+                            Grid.Column="0"
+                            VerticalAlignment="Center"
+                            Foreground="{DynamicResource AppFg}"
+                            HorizontalScrollBarVisibility="Hidden"
+                            Loaded="ButtonCategoryScroll_Loaded"
+                            VerticalScrollBarVisibility="Disabled">
+                            <StackPanel x:Name="ButtonCategoryPanel" Orientation="Horizontal" />
+                        </ScrollViewer>
+                        <Button
+                            x:Name="ButtonActionsClose"
+                            Grid.Column="1"
+                            Width="24"
+                            Height="24"
+                            Margin="8,0,0,0"
+                            Padding="0"
+                            VerticalAlignment="Center"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            Click="ButtonActionsClose_Click"
+                            Content="&#xE8BB;"
+                            Cursor="Hand"
+                            FontFamily="Segoe MDL2 Assets"
+                            FontSize="12"
+                            Foreground="{DynamicResource AppFg}" />
+                    </Grid>
+                    <ScrollViewer
+                        x:Name="ButtonActionScroll"
+                        Grid.Row="1"
+                        Margin="0,8,0,0"
+                        Foreground="{DynamicResource AppFg}"
+                        HorizontalScrollBarVisibility="Disabled"
+                        VerticalScrollBarVisibility="Auto">
+                        <StackPanel x:Name="ButtonActionPanel" />
+                    </ScrollViewer>
+                </Grid>
+            </Border>
+        </Grid>
+    </DockPanel>
+</UserControl>
+
+

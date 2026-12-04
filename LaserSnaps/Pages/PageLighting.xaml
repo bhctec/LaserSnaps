@@ -1,0 +1,254 @@
+<UserControl
+    x:Class="LaserSnaps.Pages.LightingPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Background="Transparent"
+    d:DesignHeight="560"
+    d:DesignWidth="486"
+    Foreground="{DynamicResource AppFg}"
+    mc:Ignorable="d">
+    <DockPanel>
+        <ScrollViewer Foreground="{DynamicResource AppFg}" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Border
+                        x:Name="ZonesCard"
+                        Grid.Column="0"
+                        Margin="0,0,4,8"
+                        Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock
+                                x:Name="ZoneTitle"
+                                Style="{StaticResource CardTitle}"
+                                Text="ZoneTitle" />
+                            <ComboBox x:Name="ZoneCombo" SelectionChanged="ZoneCombo_SelectionChanged" />
+                            <StackPanel x:Name="PickerPanel" Margin="0,8,0,0">
+                                <StackPanel Orientation="Horizontal">
+                                    <Grid>
+                                        <Image
+                                            x:Name="SvImage"
+                                            Width="168"
+                                            Height="120"
+                                            Cursor="Cross"
+                                            Focusable="False"
+                                            PreviewMouseDown="SvImage_PreviewMouseDown"
+                                            PreviewMouseLeftButtonUp="SvImage_PreviewMouseUp"
+                                            PreviewMouseMove="SvImage_PreviewMouseMove"
+                                            SnapsToDevicePixels="True"
+                                            Stretch="Fill" />
+                                        <Canvas
+                                            x:Name="SvMarkerLayer"
+                                            Width="168"
+                                            Height="120"
+                                            IsHitTestVisible="False">
+                                            <Ellipse
+                                                x:Name="SvMarkerOuter"
+                                                Width="14"
+                                                Height="14"
+                                                Fill="Transparent"
+                                                Opacity="0.6"
+                                                Stroke="Black"
+                                                StrokeThickness="2" />
+                                            <Ellipse
+                                                x:Name="SvMarkerInner"
+                                                Width="10"
+                                                Height="10"
+                                                Fill="Transparent"
+                                                Stroke="White"
+                                                StrokeThickness="2" />
+                                        </Canvas>
+                                    </Grid>
+                                    <Grid Margin="8,0,0,0">
+                                        <Image
+                                            x:Name="HueImage"
+                                            Width="18"
+                                            Height="120"
+                                            Cursor="Hand"
+                                            Focusable="False"
+                                            PreviewMouseDown="HueImage_PreviewMouseDown"
+                                            PreviewMouseLeftButtonUp="HueImage_PreviewMouseUp"
+                                            PreviewMouseMove="HueImage_PreviewMouseMove"
+                                            SnapsToDevicePixels="True"
+                                            Stretch="Fill" />
+                                        <Canvas
+                                            x:Name="HueMarkerLayer"
+                                            Width="18"
+                                            Height="120"
+                                            IsHitTestVisible="False">
+                                            <Rectangle
+                                                x:Name="HueMarker"
+                                                Width="18"
+                                                Height="5"
+                                                Fill="Transparent"
+                                                Stroke="White"
+                                                StrokeThickness="1.5" />
+                                        </Canvas>
+                                    </Grid>
+                                </StackPanel>
+                                <DockPanel Margin="0,6,0,0" LastChildFill="False">
+                                    <Border
+                                        x:Name="ColorPreview"
+                                        Width="60"
+                                        Height="24"
+                                        BorderBrush="{DynamicResource CardBorder}"
+                                        BorderThickness="1"
+                                        CornerRadius="4"
+                                        DockPanel.Dock="Left" />
+                                    <TextBox
+                                        x:Name="HexBox"
+                                        Width="82"
+                                        Margin="8,0,0,0"
+                                        Padding="4,3"
+                                        VerticalAlignment="Center"
+                                        VerticalContentAlignment="Center"
+                                        DockPanel.Dock="Left"
+                                        FontFamily="Consolas, Courier New"
+                                        GotFocus="BrightBox_GotFocus"
+                                        KeyDown="HexBox_KeyDown"
+                                        LostFocus="HexBox_LostFocus"
+                                        MaxLength="7"
+                                        PreviewMouseDown="BrightBox_PreviewMouseDown"
+                                        PreviewTextInput="HexBox_PreviewTextInput"
+                                        Text="#00FF00" />
+                                </DockPanel>
+                            </StackPanel>
+                            <WrapPanel x:Name="SwatchPanel" Margin="0,8,0,0" />
+                            <TextBlock
+                                x:Name="CustomTitle"
+                                Margin="0,8,0,4"
+                                Style="{StaticResource Note}"
+                                Text="CustomTitle" />
+                            <WrapPanel x:Name="CustomPanel" />
+                        </StackPanel>
+                    </Border>
+                    <Border
+                        x:Name="FxCard"
+                        Grid.Column="1"
+                        Margin="4,0,0,8"
+                        Style="{StaticResource Card}">
+                        <StackPanel>
+                            <TextBlock
+                                x:Name="FxTitle"
+                                Style="{StaticResource CardTitle}"
+                                Text="FxTitle" />
+                            <ComboBox x:Name="EffectCombo" SelectionChanged="EffectCombo_SelectionChanged" />
+                            <StackPanel x:Name="SpeedPanel">
+                                <TextBlock
+                                    x:Name="SpeedTitle"
+                                    Margin="0,8,0,8"
+                                    Style="{StaticResource CardTitle}"
+                                    Text="SpeedTitle" />
+                                <DockPanel LastChildFill="True">
+                                    <StackPanel Style="{StaticResource NumericColumn}">
+                                        <TextBox
+                                            x:Name="SpeedBox"
+                                            GotFocus="BrightBox_GotFocus"
+                                            HorizontalAlignment="Center"
+                                            KeyDown="SpeedBox_KeyDown"
+                                            LostFocus="SpeedBox_LostFocus"
+                                            PreviewMouseDown="BrightBox_PreviewMouseDown"
+                                            PreviewTextInput="SpeedBox_PreviewTextInput"
+                                            Style="{StaticResource NumericBox}" />
+                                    </StackPanel>
+                                    <Slider
+                                        x:Name="SpeedSlider"
+                                        LargeChange="10"
+                                        Maximum="100"
+                                        Minimum="1"
+                                        PreviewMouseDown="RowSlider_PreviewMouseDown"
+                                        PreviewMouseLeftButtonUp="RowSlider_PreviewMouseUp"
+                                        PreviewMouseMove="RowSlider_PreviewMouseMove"
+                                        Style="{StaticResource RowSlider}"
+                                        ValueChanged="SpeedSlider_ValueChanged" />
+                                </DockPanel>
+                                <DockPanel Margin="0,2,0,0" LastChildFill="False">
+                                    <TextBlock
+                                        x:Name="SpeedMinText"
+                                        DockPanel.Dock="Left"
+                                        FontSize="10"
+                                        Foreground="{DynamicResource MutedFg}"
+                                        Text="SpeedMinText" />
+                                    <TextBlock
+                                        x:Name="SpeedMaxText"
+                                        DockPanel.Dock="Right"
+                                        FontSize="10"
+                                        Foreground="{DynamicResource MutedFg}"
+                                        Text="SpeedMaxText" />
+                                </DockPanel>
+                            </StackPanel>
+                            <TextBlock
+                                x:Name="BrightTitle"
+                                Margin="0,8,0,8"
+                                Style="{StaticResource CardTitle}"
+                                Text="BrightTitle" />
+                            <DockPanel LastChildFill="True">
+                                <StackPanel Style="{StaticResource NumericColumn}">
+                                    <TextBox
+                                        x:Name="BrightBox"
+                                        GotFocus="BrightBox_GotFocus"
+                                        HorizontalAlignment="Center"
+                                        KeyDown="BrightBox_KeyDown"
+                                        LostFocus="BrightBox_LostFocus"
+                                        PreviewMouseDown="BrightBox_PreviewMouseDown"
+                                        PreviewTextInput="BrightBox_PreviewTextInput"
+                                        Style="{StaticResource NumericBox}" />
+                                    <TextBlock Style="{StaticResource UnitLabelBelow}" Text="%" />
+                                </StackPanel>
+                                <Slider
+                                    x:Name="BrightSlider"
+                                    LargeChange="10"
+                                    Maximum="100"
+                                    Minimum="0"
+                                    PreviewMouseDown="RowSlider_PreviewMouseDown"
+                                    PreviewMouseLeftButtonUp="RowSlider_PreviewMouseUp"
+                                    PreviewMouseMove="RowSlider_PreviewMouseMove"
+                                    Style="{StaticResource RowSlider}"
+                                    ValueChanged="BrightSlider_ValueChanged" />
+                            </DockPanel>
+                            <TextBlock
+                                x:Name="IdleTitle"
+                                Margin="0,8,0,8"
+                                Style="{StaticResource CardTitle}"
+                                Text="IdleTitle" />
+                            <DockPanel LastChildFill="True">
+                                <StackPanel Style="{StaticResource NumericColumn}">
+                                    <TextBox
+                                        x:Name="IdleBox"
+                                        GotFocus="BrightBox_GotFocus"
+                                        HorizontalAlignment="Center"
+                                        KeyDown="IdleBox_KeyDown"
+                                        LostFocus="IdleBox_LostFocus"
+                                        PreviewMouseDown="BrightBox_PreviewMouseDown"
+                                        PreviewTextInput="IdleBox_PreviewTextInput"
+                                        Style="{StaticResource NumericBox}" />
+                                    <TextBlock
+                                        x:Name="IdleUnit"
+                                        Style="{StaticResource UnitLabelBelow}"
+                                        Text="IdleUnit" />
+                                </StackPanel>
+                                <Slider
+                                    x:Name="IdleSlider"
+                                    LargeChange="5"
+                                    Maximum="60"
+                                    Minimum="0"
+                                    PreviewMouseDown="RowSlider_PreviewMouseDown"
+                                    PreviewMouseLeftButtonUp="RowSlider_PreviewMouseUp"
+                                    PreviewMouseMove="RowSlider_PreviewMouseMove"
+                                    Style="{StaticResource RowSlider}"
+                                    ValueChanged="IdleSlider_ValueChanged" />
+                            </DockPanel>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </StackPanel>
+        </ScrollViewer>
+    </DockPanel>
+</UserControl>
+
+

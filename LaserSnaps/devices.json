@@ -1,0 +1,1064 @@
+{
+  "schema": 1,
+  "tested": ["0084", "00B2"],
+  "lightingUntested": ["00C1"],
+  "defaults": { "maxDpi": 16000, "pollingHz": [125, 500, 1000] },
+  "definitions": {
+    "map_wheel": { "wheel": "wheel" },
+    "map_side": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower"
+    },
+    "map_side_key_top": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower",
+      "key_bottom": "top_front"
+    },
+    "map_side_key_bottom": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower",
+      "key_bottom": "dpi_bottom"
+    },
+    "map_side_top": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower",
+      "top_forward": "top_front",
+      "top_back": "top_back"
+    },
+    "map_side_top_thumb": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower",
+      "top_forward": "top_front",
+      "top_back": "top_back",
+      "thumb_extra": "thumb_extra"
+    },
+    "map_side_top_thumb_noback": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower",
+      "top_forward": "top_front",
+      "thumb_extra": "thumb_extra"
+    },
+    "map_side_top_profile": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower",
+      "top_forward": "top_front",
+      "top_back": "top_back",
+      "profile_bottom": "profile_bottom"
+    },
+    "map_wheel_key_top": {
+      "wheel": "wheel",
+      "key_bottom": "top_front"
+    },
+    "map_side_edge": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower",
+      "edge_forward": "edge_forward",
+      "edge_back": "edge_back"
+    },
+    "map_side_key_thumb": {
+      "wheel": "wheel",
+      "side_forward": "side_upper",
+      "side_back": "side_lower",
+      "key_bottom": "top_front",
+      "thumb_extra": "thumb_extra"
+    },
+    "map_naga_6": {
+      "wheel": "wheel",
+      "thumb_1": "thumb_1",
+      "thumb_2": "thumb_2",
+      "thumb_3": "thumb_3",
+      "thumb_4": "thumb_4",
+      "thumb_5": "thumb_5",
+      "thumb_6": "thumb_6"
+    },
+    "map_naga_7": {
+      "wheel": "wheel",
+      "thumb_1": "thumb_1",
+      "thumb_2": "thumb_2",
+      "thumb_3": "thumb_3",
+      "thumb_4": "thumb_4",
+      "thumb_5": "thumb_5",
+      "thumb_6": "thumb_6",
+      "thumb_7": "thumb_7"
+    },
+    "map_naga_12": {
+      "wheel": "wheel",
+      "thumb_1": "thumb_1",
+      "thumb_2": "thumb_2",
+      "thumb_3": "thumb_3",
+      "thumb_4": "thumb_4",
+      "thumb_5": "thumb_5",
+      "thumb_6": "thumb_6",
+      "thumb_7": "thumb_7",
+      "thumb_8": "thumb_8",
+      "thumb_9": "thumb_9",
+      "thumb_10": "thumb_10",
+      "thumb_11": "thumb_11",
+      "thumb_12": "thumb_12"
+    },
+    "phys_wheel": { "0x03": "wheel" },
+    "phys_std_3": {
+      "0x03": "wheel",
+      "0x05": "side_forward",
+      "0x04": "side_back"
+    },
+    "phys_std_6": {
+      "0x03": "wheel",
+      "0x05": "side_forward",
+      "0x04": "side_back",
+      "0x0B": "top_forward",
+      "0x0C": "top_back",
+      "0x0E": "profile_bottom"
+    },
+    "polling_8000hz": [125, 500, 1000, 2000, 4000, 8000],
+    "polling_productivity": [125, 250, 500, 1000],
+    "buttons_3": ["wheel"],
+    "buttons_5": ["wheel", "side_forward", "side_back"],
+    "buttons_6": ["wheel", "side_forward", "side_back", "key_bottom"],
+    "buttons_7": [
+      "wheel",
+      "side_forward",
+      "side_back",
+      "top_forward",
+      "top_back"
+    ],
+    "buttons_7_with_profile": [
+      "wheel",
+      "side_forward",
+      "side_back",
+      "top_forward",
+      "top_back",
+      "profile_bottom"
+    ],
+    "buttons_4_top": ["wheel", "key_bottom"],
+    "buttons_side_edge": [
+      "wheel",
+      "side_forward",
+      "side_back",
+      "edge_forward",
+      "edge_back"
+    ],
+    "buttons_side_key_thumb": [
+      "wheel",
+      "side_forward",
+      "side_back",
+      "key_bottom",
+      "thumb_extra"
+    ],
+    "buttons_naga_6": [
+      "wheel",
+      "thumb_1",
+      "thumb_2",
+      "thumb_3",
+      "thumb_4",
+      "thumb_5",
+      "thumb_6"
+    ],
+    "buttons_naga_7": [
+      "wheel",
+      "thumb_1",
+      "thumb_2",
+      "thumb_3",
+      "thumb_4",
+      "thumb_5",
+      "thumb_6",
+      "thumb_7"
+    ],
+    "buttons_naga_12": [
+      "wheel",
+      "thumb_1",
+      "thumb_2",
+      "thumb_3",
+      "thumb_4",
+      "thumb_5",
+      "thumb_6",
+      "thumb_7",
+      "thumb_8",
+      "thumb_9",
+      "thumb_10",
+      "thumb_11",
+      "thumb_12"
+    ],
+    "buttons_7_with_thumb": [
+      "wheel",
+      "side_forward",
+      "side_back",
+      "top_forward",
+      "top_back",
+      "thumb_extra"
+    ],
+    "buttons_8_with_thumb": [
+      "wheel",
+      "side_forward",
+      "side_back",
+      "top_forward",
+      "thumb_extra"
+    ],
+    "lighting_none": { "zones": [] },
+    "lighting_green": {
+      "zones": ["logo", "wheel"],
+      "colors": "single",
+      "fixed": "00FF00"
+    },
+    "lighting_white": {
+      "zones": ["logo", "wheel"],
+      "colors": "single",
+      "fixed": "FFFFFF"
+    },
+    "lighting_underglow": { "zones": ["underglow"], "colors": "rgb" },
+    "lighting_rgb": { "zones": ["logo", "wheel"], "colors": "rgb" },
+    "lighting_wave": {
+      "zones": ["logo", "wheel"],
+      "colors": "rgb",
+      "effects": ["static", "breath", "spectrum", "reactive", "wave"]
+    },
+    "lighting_led": {
+      "zones": ["wheel"],
+      "colors": "rgb",
+      "indicator": true,
+      "effects": ["static", "breath", "spectrum", "reactive"]
+    },
+    "calibration_smart": { "smart": 1 },
+    "calibration_full": { "smart": 1, "asymmetric": 1 }
+  },
+  "0013": {
+    "maxDpi": 4000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0015": {
+    "maxDpi": 5600,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0016": {
+    "maxDpi": 3500,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "001F": {
+    "battery": true,
+    "maxDpi": 5600,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0020": {
+    "maxDpi": 1800,
+    "buttons": "buttons_3",
+    "physical": "phys_wheel",
+    "buttonMap": "map_wheel"
+  },
+  "0024": {
+    "battery": true,
+    "maxDpi": 6400,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0025": {
+    "battery": true,
+    "maxDpi": 6400,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0029": {
+    "maxDpi": 3500,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "002E": {
+    "maxDpi": 5600,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "002F": {
+    "maxDpi": 6400,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0032": {
+    "battery": true,
+    "maxDpi": 8200,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0034": {
+    "maxDpi": 8200,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0036": {
+    "maxDpi": 5600,
+    "buttons": "buttons_naga_6",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_6"
+  },
+  "0037": {
+    "maxDpi": 6400,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0038": {
+    "maxDpi": 1800,
+    "buttons": "buttons_5",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side"
+  },
+  "0039": {
+    "maxDpi": 6400,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "003E": {
+    "battery": true,
+    "maxDpi": 8200,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "003F": {
+    "battery": true,
+    "maxDpi": 8200,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0040": {
+    "maxDpi": 8200,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0041": {
+    "maxDpi": 5600,
+    "buttons": "buttons_naga_6",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_6"
+  },
+  "0042": {
+    "maxDpi": 3500,
+    "buttons": "buttons_3",
+    "physical": "phys_wheel",
+    "buttonMap": "map_wheel"
+  },
+  "0043": {
+    "maxDpi": 10000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0044": {
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0045": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0046": {
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0048": {
+    "maxDpi": 8200,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "004C": {
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "004F": {
+    "maxDpi": 2000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0050": {
+    "maxDpi": 16000,
+    "buttons": "buttons_naga_7",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_7"
+  },
+  "0053": {
+    "maxDpi": 16000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0054": {
+    "maxDpi": 3500,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0059": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "005A": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "005B": {
+    "maxDpi": 5000,
+    "buttons": "buttons_4_top",
+    "physical": "phys_wheel",
+    "buttonMap": "map_wheel_key_top"
+  },
+  "005C": {
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "005E": {
+    "maxDpi": 2000,
+    "buttons": "buttons_3",
+    "physical": "phys_wheel",
+    "buttonMap": "map_wheel"
+  },
+  "0060": {
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0061": {
+    "battery": true,
+    "maxDpi": 7200,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0062": {
+    "battery": true,
+    "maxDpi": 7200,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0064": {
+    "maxDpi": 16000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "0065": {
+    "maxDpi": 6400,
+    "buttons": "buttons_8_with_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top_thumb_noback"
+  },
+  "0067": {
+    "maxDpi": 16000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0069": {
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "006A": {
+    "maxDpi": 7200,
+    "buttons": "buttons_3",
+    "physical": "phys_wheel",
+    "buttonMap": "map_wheel"
+  },
+  "006B": {
+    "maxDpi": 7200,
+    "buttons": "buttons_3",
+    "physical": "phys_wheel",
+    "buttonMap": "map_wheel"
+  },
+  "006C": {
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "006E": {
+    "maxDpi": 6400,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_green",
+    "buttonMap": "map_side_key_top"
+  },
+  "006F": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0070": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0071": {
+    "maxDpi": 6400,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_white",
+    "buttonMap": "map_side_key_top"
+  },
+  "0072": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0073": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0077": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0078": {
+    "maxDpi": 16000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "007A": {
+    "battery": true,
+    "maxDpi": 20000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "calibration": "calibration_smart",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "007B": {
+    "battery": true,
+    "maxDpi": 20000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "calibration": "calibration_smart",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "007C": {
+    "battery": true,
+    "maxDpi": 20000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "007D": {
+    "battery": true,
+    "maxDpi": 20000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top"
+  },
+  "0080": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0083": {
+    "battery": true,
+    "maxDpi": 16000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0084": {
+    "tested": true,
+    "transactionId": 63,
+    "maxDpi": 20000,
+    "buttons": "buttons_7_with_profile",
+    "calibration": "calibration_smart",
+    "lighting": "lighting_rgb",
+    "physical": "phys_std_6",
+    "buttonMap": "map_side_top_profile"
+  },
+  "0085": {
+    "maxDpi": 20000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "0086": {
+    "battery": true,
+    "maxDpi": 20000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "0088": {
+    "battery": true,
+    "maxDpi": 20000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "008A": {
+    "maxDpi": 8500,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "008C": {
+    "maxDpi": 8500,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "008D": {
+    "maxDpi": 20000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "008F": {
+    "battery": true,
+    "maxDpi": 20000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0090": {
+    "battery": true,
+    "maxDpi": 20000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0091": {
+    "maxDpi": 20000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "pollingV2": 1,
+    "buttonMap": "map_side_key_bottom"
+  },
+  "0094": {
+    "battery": true,
+    "maxDpi": 18000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0095": {
+    "battery": true,
+    "maxDpi": 18000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0096": {
+    "maxDpi": 18000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "0098": {
+    "maxDpi": 6400,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "0099": {
+    "maxDpi": 26000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "lighting": "lighting_wave",
+    "calibration": "calibration_smart",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "009A": {
+    "battery": true,
+    "maxDpi": 12000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "009C": {
+    "battery": true,
+    "maxDpi": 14000,
+    "buttons": "buttons_side_edge",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_edge"
+  },
+  "009E": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "009F": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00A1": {
+    "maxDpi": 8500,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "00A3": {
+    "maxDpi": 8500,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "00A5": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "calibration": "calibration_full",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00A6": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "calibration": "calibration_full",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00A7": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "calibration": "calibration_full",
+    "buttonMap": "map_naga_12"
+  },
+  "00A8": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "calibration": "calibration_full",
+    "buttonMap": "map_naga_12"
+  },
+  "00AA": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "00AB": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "00AF": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "lighting": "lighting_wave",
+    "buttonMap": "map_side_top"
+  },
+  "00B0": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_7",
+    "physical": "phys_std_3",
+    "lighting": "lighting_wave",
+    "buttonMap": "map_side_top"
+  },
+  "00B2": {
+    "tested": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "pollingV2": 1,
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00B4": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_naga_12",
+    "physical": "phys_wheel",
+    "buttonMap": "map_naga_12"
+  },
+  "00B6": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00B7": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00B8": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_top"
+  },
+  "00B9": {
+    "battery": true,
+    "maxDpi": 18000,
+    "buttons": "buttons_side_key_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_thumb"
+  },
+  "00BE": {
+    "battery": true,
+    "maxDpi": 45000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00BF": {
+    "battery": true,
+    "maxDpi": 45000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00C0": {
+    "battery": true,
+    "maxDpi": 35000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "calibration": "calibration_full",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00C1": {
+    "maxDpi": 35000,
+    "battery": true,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "pollingV2": 1,
+    "lighting": "lighting_led",
+    "calibration": "calibration_full",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00C2": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00C3": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00C4": {
+    "battery": true,
+    "maxDpi": 26000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00C5": {
+    "battery": true,
+    "maxDpi": 26000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00C7": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_productivity",
+    "lighting": "lighting_underglow",
+    "buttonMap": "map_side_key_top"
+  },
+  "00C8": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_productivity",
+    "lighting": "lighting_underglow",
+    "buttonMap": "map_side_key_top"
+  },
+  "00CB": {
+    "maxDpi": 35000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "lighting": "lighting_wave",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "00CC": {
+    "battery": true,
+    "maxDpi": 35000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "lighting": "lighting_wave",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "00CD": {
+    "battery": true,
+    "maxDpi": 35000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "00D0": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_productivity",
+    "buttonMap": "map_side_key_top"
+  },
+  "00D1": {
+    "battery": true,
+    "maxDpi": 30000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_productivity",
+    "buttonMap": "map_side_key_top"
+  },
+  "00D3": {
+    "battery": true,
+    "maxDpi": 18000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "00D4": {
+    "battery": true,
+    "maxDpi": 18000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "00D6": {
+    "battery": true,
+    "maxDpi": 35000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "00D7": {
+    "battery": true,
+    "maxDpi": 35000,
+    "buttons": "buttons_7_with_thumb",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "buttonMap": "map_side_top_thumb"
+  },
+  "00DA": {
+    "battery": true,
+    "maxDpi": 26000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "00DB": {
+    "battery": true,
+    "maxDpi": 26000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "buttonMap": "map_side_key_top"
+  },
+  "00DE": {
+    "battery": true,
+    "maxDpi": 35000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "lighting": "lighting_none",
+    "calibration": "calibration_full",
+    "buttonMap": "map_side_key_bottom"
+  },
+  "00DF": {
+    "battery": true,
+    "maxDpi": 35000,
+    "buttons": "buttons_6",
+    "physical": "phys_std_3",
+    "pollingHz": "polling_8000hz",
+    "lighting": "lighting_none",
+    "calibration": "calibration_full",
+    "buttonMap": "map_side_key_bottom"
+  }
+}

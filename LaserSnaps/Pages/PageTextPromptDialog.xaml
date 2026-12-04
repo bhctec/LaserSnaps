@@ -1,0 +1,69 @@
+<Window
+    x:Class="LaserSnaps.Pages.TextPromptDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    WindowStyle="None"
+    ResizeMode="NoResize"
+    AllowsTransparency="True"
+    Background="Transparent"
+    ShowInTaskbar="False"
+    SizeToContent="WidthAndHeight"
+    WindowStartupLocation="CenterOwner">
+    <Border
+        x:Name="PromptCard"
+        Margin="16"
+        Background="{DynamicResource CardBg}"
+        BorderBrush="{DynamicResource CardBorder}"
+        BorderThickness="1"
+        CornerRadius="8"
+        MouseLeftButtonDown="Card_MouseLeftButtonDown">
+        <Border.Effect>
+            <DropShadowEffect
+                BlurRadius="24"
+                Color="Black"
+                Opacity="0.55"
+                ShadowDepth="0" />
+        </Border.Effect>
+        <StackPanel Margin="18">
+            <TextBlock
+                x:Name="PromptTitleText"
+                FontSize="14"
+                FontWeight="SemiBold"
+                Text="PromptTitleText" />
+            <DockPanel Margin="0,12,0,0">
+                <TextBlock
+                    x:Name="PromptPrefixText"
+                    Margin="0,0,4,0"
+                    VerticalAlignment="Center"
+                    DockPanel.Dock="Left"
+                    Text="PromptPrefixText"
+                    Visibility="Collapsed" />
+                <TextBox
+                    x:Name="PromptInputBox"
+                    Height="30"
+                    MinWidth="220"
+                    VerticalContentAlignment="Center" />
+            </DockPanel>
+            <StackPanel
+                Margin="0,16,0,0"
+                HorizontalAlignment="Right"
+                Orientation="Horizontal">
+                <Button
+                    x:Name="PromptOkButton"
+                    Height="30"
+                    MinWidth="90"
+                    Margin="0,0,8,0"
+                    Click="OkButton_Click"
+                    Content="PromptOkButton"
+                    IsDefault="True" />
+                <Button
+                    x:Name="PromptCancelButton"
+                    Height="30"
+                    MinWidth="90"
+                    Click="CancelButton_Click"
+                    Content="PromptCancelButton"
+                    IsCancel="True" />
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

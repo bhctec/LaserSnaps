@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D2D54042-8550-4F49-B62B-1AEFD2BE7E73}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>LaserSnaps</RootNamespace>
+    <AssemblyName>LaserSnaps</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>0.1.0.0</ApplicationVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>LaserSnaps.App</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Media\logo.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <Win32Resource>
+    </Win32Resource>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup>
+    <NoWin32Manifest>true</NoWin32Manifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Page Include="Properties\DesignTimeResources.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\Controls.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\PaletteDark.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Themes\PaletteLight.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Pages\PageDevice.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Pages\PageButtonsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Pages\PageLighting.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Pages\PageSettings.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Pages\PageCalibrationDialog.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Pages\PageKeyCaptureWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Pages\PageLicenseWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Pages\PageTextPromptDialog.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="Shell\DesignTimePalette.cs" />
+    <Compile Include="Shell\DpiOsdController.cs" />
+    <Compile Include="Shell\SystemTheme.cs" />
+    <Compile Include="Shell\ThemeService.cs" />
+    <Compile Include="Shell\TrayIconController.cs" />
+    <Compile Include="Shell\WindowChromeController.cs" />
+    <Compile Include="Pages\PageDevice.xaml.cs">
+      <DependentUpon>PageDevice.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PageButtonsView.xaml.cs">
+      <DependentUpon>PageButtonsView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ButtonCategoryIcons.cs">
+      <DependentUpon>PageButtonsView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\ButtonsView.Macros.cs">
+      <DependentUpon>PageButtonsView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PageLighting.xaml.cs">
+      <DependentUpon>PageLighting.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PageSettings.xaml.cs">
+      <DependentUpon>PageSettings.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PageCalibrationDialog.xaml.cs">
+      <DependentUpon>PageCalibrationDialog.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PageKeyCaptureWindow.xaml.cs">
+      <DependentUpon>PageKeyCaptureWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PageLicenseWindow.xaml.cs">
+      <DependentUpon>PageLicenseWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\PageTextPromptDialog.xaml.cs">
+      <DependentUpon>PageTextPromptDialog.xaml</DependentUpon>
+    </Compile>
+    <Page Include="MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="MainWindow\MainWindow.Contrast.cs" />
+    <Compile Include="MainWindow\MainWindow.Design.cs" />
+    <Compile Include="MainWindow\MainWindow.Device.cs" />
+    <Compile Include="MainWindow\MainWindow.Idle.cs" />
+    <Compile Include="MainWindow\MainWindow.Language.cs" />
+    <Compile Include="MainWindow\MainWindow.Profiles.cs" />
+    <Compile Include="MainWindow\MainWindow.Stages.cs" />
+    <Compile Include="MainWindow\MainWindow.Tracking.cs" />
+    <Compile Include="MainWindow\MainWindow.Tray.cs" />
+    <Compile Include="Models\UsbDevice.cs" />
+    <Compile Include="Services\Device\UsbDeviceService.cs" />
+    <Compile Include="Services\Input\MouseSettingsService.cs" />
+    <Compile Include="Services\Storage\ProfileStore.cs" />
+    <Compile Include="Services\Storage\CfgMigration.cs" />
+    <Compile Include="Services\LanguageService.cs" />
+    <Compile Include="Services\DiagnosticLog.cs" />
+    <Compile Include="Services\CalibrationLog.cs" />
+    <Compile Include="Services\Storage\SettingsStore.cs" />
+    <Compile Include="Services\Device\DeviceSpecs.cs" />
+    <Compile Include="Services\Device\BatteryMonitor.cs" />
+    <Compile Include="Services\Device\PhysicalMapStore.cs" />
+    <Compile Include="Services\Device\PhysicalMapLearner.cs" />
+    <Compile Include="Services\Device\HidTransport.cs" />
+    <Compile Include="Services\Device\MouseProtocol.cs" />
+    <Compile Include="Services\Device\ProtocolFrame.cs" />
+    <Compile Include="Services\Device\ProtocolTrace.cs" />
+    <Compile Include="Services\Device\RawInputCapture.cs" />
+    <Compile Include="Services\Input\MouseButtons.cs" />
+    <Compile Include="Services\Input\MouseMacros.cs" />
+    <Compile Include="Services\Input\MouseSlots.cs" />
+    <Compile Include="Services\Input\KeyboardHid.cs" />
+    <Compile Include="Services\Lighting\Lighting.cs" />
+    <Compile Include="Services\Lighting\StatusLight.cs" />
+    <Compile Include="Services\Input\ButtonRemapService.cs" />
+    <Compile Include="Services\Input\ButtonDiagnostics.cs" />
+    <Compile Include="Services\Input\ButtonReport.cs" />
+    <Compile Include="Services\Storage\StartupService.cs" />
+    <Compile Include="Dialogs\LicenseDialog.cs" />
+    <Compile Include="Dialogs\LicenseInfo.cs" />
+    <Compile Include="Dialogs\DialogResizeGrip.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="Languages\*.json" Exclude="Languages\_*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <_LanguageSource Include="Languages\*.json" Exclude="Languages\_*.json" />
+    <Resource Include="..\LICENSE.txt">
+      <Link>LICENSE.txt</Link>
+    </Resource>
+    <Resource Include="..\NOTICE.txt">
+      <Link>NOTICE.txt</Link>
+    </Resource>
+    <EmbeddedResource Include="devices.json">
+      <LogicalName>LaserSnaps.devices.json</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8.1 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="GenerateWin32Manifest" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <_LaserSnapsManifestPath>$(IntermediateOutputPath)LaserSnaps.manifest</_LaserSnapsManifestPath>
+      <ApplicationManifest>$(_LaserSnapsManifestPath)</ApplicationManifest>
+    </PropertyGroup>
+    <MakeDir Directories="$(IntermediateOutputPath)" ContinueOnError="true" />
+    <ItemGroup>
+      <_LaserSnapsManifestLine Include="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot; standalone=&quot;yes&quot;?&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;assembly xmlns=&quot;urn:schemas-microsoft-com:asm.v1&quot; manifestVersion=&quot;1.0&quot;&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;assemblyIdentity version=&quot;1.0.0.0&quot; name=&quot;LaserSnaps.app&quot; type=&quot;win32&quot; /&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;trustInfo xmlns=&quot;urn:schemas-microsoft-com:asm.v3&quot;&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;security&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;requestedPrivileges&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;requestedExecutionLevel level=&quot;asInvoker&quot; uiAccess=&quot;false&quot; /&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;/requestedPrivileges&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;/security&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;/trustInfo&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;compatibility xmlns=&quot;urn:schemas-microsoft-com:compatibility.v1&quot;&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;application&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;supportedOS Id=&quot;{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}&quot; /&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;/application&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;/compatibility&gt;" />
+      <_LaserSnapsManifestLine Include="&lt;/assembly&gt;" />
+    </ItemGroup>
+    <WriteLinesToFile File="$(_LaserSnapsManifestPath)" Lines="@(_LaserSnapsManifestLine)" Overwrite="true" WriteOnlyWhenDifferent="true" Encoding="UTF-8" />
+  </Target>
+  <Target Name="RemoveStaleLanguageOutput" AfterTargets="CopyFilesToOutputDirectory" Condition="Exists('$(OutDir)Languages')">
+    <ItemGroup>
+      <_LanguageOutput Include="$(OutDir)Languages\*.json" />
+      <_LanguageExpected Include="@(_LanguageSource->'$(OutDir)Languages\%(Filename)%(Extension)')" />
+      <_LanguageStale Include="@(_LanguageOutput)" Exclude="@(_LanguageExpected)" />
+    </ItemGroup>
+    <Delete Files="@(_LanguageStale)" ContinueOnError="true" />
+    <Message Importance="normal" Text="Removed stale language file(s): @(_LanguageStale)" Condition="'@(_LanguageStale)' != ''" />
+  </Target>
+  <Target Name="CleanLanguageOutput" AfterTargets="Clean" Condition="Exists('$(OutDir)Languages')">
+    <RemoveDir Directories="$(OutDir)Languages" ContinueOnError="true" />
+  </Target>
+  <Target Name="MinifyLanguageOutput" AfterTargets="RemoveStaleLanguageOutput" Condition="'$(Configuration)' == 'Release' and '$(DesignTimeBuild)' != 'true' and Exists('$(OutDir)Languages')">
+    <Exec Command="powershell -NoLogo -NoProfile -NonInteractive -Command &quot;$enc = New-Object System.Text.UTF8Encoding($false); Get-ChildItem -LiteralPath '$(OutDir)Languages' -Filter *.json | ForEach-Object { $t = [IO.File]::ReadAllText($_.FullName); $m = [regex]::Replace($t, '\s*\r?\n\s*', ''); if ($m -ne $t) { [IO.File]::WriteAllText($_.FullName, $m, $enc) } }&quot;" />
+  </Target>
+</Project>
