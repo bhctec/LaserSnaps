@@ -4,6 +4,8 @@ LaserSnaps configures the buttons, DPI stages, polling rate, and per-zone
 lighting of those green mice. Settings are written directly to device memory
 over HID, with no driver or background service.
 
+<img width="1875" height="812" alt="banner" src="https://github.com/user-attachments/assets/78536ce9-bc61-423c-a171-919541572f68" />
+
 ## Features
 
 - DPI stages and polling rate
