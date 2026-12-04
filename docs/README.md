@@ -13,7 +13,7 @@
     <a href="https://github.com/bhctec.gpg" title="Releases">
         <img src="https://img.shields.io/badge/PGP-signed-brightgreen" alt="PGP Signed" />
     </a>
-    <a href="https://github.com/bhctec/LaserSnaps/edit/main/docs/README.md#privacy" title="Privacy - Telemetry none" />
+    <a href="https://github.com/bhctec/LaserSnaps/main/docs/README.md#privacy" title="Privacy - Telemetry none" />
         <img src="https://img.shields.io/badge/telemetry-none-brightgreen" alt="Telemetry none" />
     </a>
 </div>
