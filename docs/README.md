@@ -1,13 +1,21 @@
 <div align="center">
-    <img width="250" height="250" alt="logo-50%" src="https://github.com/user-attachments/assets/15da84d3-08d2-45ee-b94e-ea66e21bd84c" />
+    <img width="160" height="160" alt="logo" src="https://github.com/user-attachments/assets/15da84d3-08d2-45ee-b94e-ea66e21bd84c" />
     <h1>LaserSnaps</h1>
-    <img src="https://img.shields.io/github/v/release/bhctec/LaserSnaps" alt="GitHub Release" />
-    <img src="https://img.shields.io/github/release-date/bhctec/LaserSnaps" alt="GitHub Release Date" />
-    <img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg" alt="License" />
+    <a href="https://github.com/bhctec/LaserSnaps/releases" title="Releases">
+        <img src="https://img.shields.io/github/v/release/bhctec/LaserSnaps" alt="GitHub Release" />
+        <img src="https://img.shields.io/github/release-date/bhctec/LaserSnaps" alt="GitHub Release Date" />
+    </a>
+    <a href="https://github.com/bhctec/LaserSnaps/blob/main/LICENSE.txt" title="Licence">
+        <img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg" alt="License" />
+    </a>
     <img src="https://img.shields.io/badge/mode-offline%20%2F%20local-blue" alt="Mode offline / local" />
     <img src="https://img.shields.io/badge/data-local%20only-informational" alt="Data local only" />
-    <img src="https://img.shields.io/badge/PGP-signed-brightgreen" alt="PGP Signed" />
-    <img src="https://img.shields.io/badge/telemetry-none-brightgreen" alt="Telemetry none" />
+    <a href="https://github.com/bhctec.gpg" title="Releases">
+        <img src="https://img.shields.io/badge/PGP-signed-brightgreen" alt="PGP Signed" />
+    </a>
+    <a href="https://github.com/bhctec/LaserSnaps/edit/main/docs/README.md#privacy" title="Privacy - Telemetry none" />
+        <img src="https://img.shields.io/badge/telemetry-none-brightgreen" alt="Telemetry none" />
+    </a>
 </div>
 <br>
 LaserSnaps configures the buttons, DPI stages, polling rate, and per-zone
