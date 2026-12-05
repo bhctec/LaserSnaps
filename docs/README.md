@@ -52,7 +52,6 @@ over HID, with no driver or background service.
 - Smart Tracking and asymmetric cut-off on supported models
 - Screen notification when the DPI stage changes
 - Light and dark themes
-- Optional start with Windows (per-user scheduled task)
 
 ## Languages
 
