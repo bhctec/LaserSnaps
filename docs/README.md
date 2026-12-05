@@ -37,7 +37,7 @@ over HID, with no driver or background service.
             <img width="320" alt="buttons" src="https://github.com/user-attachments/assets/3e5861dc-9713-4d64-89eb-7f38bd984162" />
         </td>
         <td align="center">
-            <img width="320" alt="buttons" src="https://github.com/user-attachments/assets/9a1e0646-d891-48d7-9f17-40d88aea8a1c" />
+            <img width="320" alt="color" src="https://github.com/user-attachments/assets/e07af6ff-b62e-4ac2-b491-b96af2407914" />
         </td>
     </tr>
 </table>
