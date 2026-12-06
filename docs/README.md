@@ -1,5 +1,5 @@
 <div align="center">
-    <img width="160" height="160" alt="logo" src="https://github.com/user-attachments/assets/15da84d3-08d2-45ee-b94e-ea66e21bd84c" />
+    <img width="5824" height="2912" alt="social-preview" src="https://github.com/user-attachments/assets/43afdd60-a7f6-413d-8b47-81f729ebc21b" />
     <h1>LaserSnaps</h1>
     <a href="https://github.com/bhctec/LaserSnaps/releases" title="Releases">
         <img src="https://img.shields.io/github/v/release/bhctec/LaserSnaps" alt="GitHub Release" />
@@ -324,6 +324,9 @@ them.
 
 Playback is limited: a macro repeats at most 10 times, each step waits at least
 30 ms, and start/stop or hold playback stops after 100 cycles or 30 seconds.
+
+## Attribution / Credits
+Background photo for the social preview by <a href="https://unsplash.com/@cbarbalis?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Chris Barbalis</a> on <a href="https://unsplash.com/photos/green-grass-field-under-blue-sky--nYBR0LFTvQ?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 
 ## License
 
