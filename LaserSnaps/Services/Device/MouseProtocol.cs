@@ -185,6 +185,47 @@ namespace LaserSnaps.Services.Device
             return result;
         }
 
+        private static int _lastQuickDiscovery;
+
+        private static bool QuickDiscoveryAllowed()
+        {
+            int now = Environment.TickCount;
+            int last = System.Threading.Volatile.Read(ref _lastQuickDiscovery);
+            if (last != 0 && unchecked(now - last) < 2000) return false;
+            return System.Threading.Interlocked.CompareExchange(ref _lastQuickDiscovery, now, last) == last;
+        }
+
+        private static OpResult TransactQuick(string pid, int tid, byte cls, byte id, byte[] args, int size, out byte[] respArgs)
+        {
+            respArgs = null;
+            ProtocolFrame frame;
+            try { frame = ProtocolFrame.Request(tid, cls, id, args, size); }
+            catch { return OpResult.Failed; }
+            if (!HidTransport.TryPidValue(pid, out ushort pv)) return OpResult.Failed;
+
+            OpResult result = OpResult.Failed;
+            string cached = null;
+            try { cached = HidTransport.GetCachedPath(pid); } catch { }
+            if (!string.IsNullOrEmpty(cached))
+            {
+                lock (Gate)
+                {
+                    try { result = TryCachedPathOnce(pid, pv, frame, cached, out respArgs); }
+                    catch { result = OpResult.Failed; respArgs = null; }
+                }
+            }
+            if (result != OpResult.Ok && QuickDiscoveryAllowed())
+            {
+                result = TransactCore(pid, tid, cls, id, args, size, out respArgs);
+            }
+            if (ProtocolTrace.Enabled)
+            {
+                try { ProtocolTrace.Record(pid, tid, cls, id, args, size, result, respArgs); }
+                catch { }
+            }
+            return result;
+        }
+
         private static OpResult TransactCore(string pid, int tid, byte cls, byte id, byte[] args, int size, out byte[] respArgs)
         {
             respArgs = null;
@@ -308,6 +349,23 @@ namespace LaserSnaps.Services.Device
             catch { return OpResult.Failed; }
         }
 
+        private static OpResult TryCachedPathOnce(string pid, ushort pv, ProtocolFrame frame, string path, out byte[] respArgs)
+        {
+            respArgs = null;
+            try
+            {
+                if (string.IsNullOrEmpty(path)) return OpResult.Failed;
+                foreach (bool strict in StrictFirst)
+                {
+                    ExchangeOutcome outcome = ExchangeAt(path, pv, strict, frame, out byte[] resp);
+                    if (outcome == ExchangeOutcome.Ok) { respArgs = resp; return OpResult.Ok; }
+                    if (outcome == ExchangeOutcome.Busy) return OpResult.Failed;
+                }
+                return OpResult.Failed;
+            }
+            catch { return OpResult.Failed; }
+        }
+
         private static OpResult TryCachedPath(string pid, ushort pv, ProtocolFrame frame, string path, out byte[] respArgs)
         {
             respArgs = null;
@@ -346,13 +404,27 @@ namespace LaserSnaps.Services.Device
 
         public static bool TryGetDpi(string pid, int tid, out int x, out int y)
         {
+            return TryGetDpiCore(pid, tid, false, out x, out y);
+        }
+
+        public static bool TryGetDpiQuick(string pid, int tid, out int x, out int y)
+        {
+            return TryGetDpiCore(pid, tid, true, out x, out y);
+        }
+
+        private static bool TryGetDpiCore(string pid, int tid, bool quick, out int x, out int y)
+        {
             x = 0;
             y = 0;
             try
             {
                 byte[] a = new byte[80];
                 a[0] = StorePersist;
-                if (Transact(pid, tid, 0x04, 0x85, a, 7, out byte[] r) != OpResult.Ok) return false;
+                byte[] r = null;
+                OpResult result = quick
+                    ? TransactQuick(pid, tid, 0x04, 0x85, a, 7, out r)
+                    : Transact(pid, tid, 0x04, 0x85, a, 7, out r);
+                if (result != OpResult.Ok) return false;
                 x = r[1] * 256 + r[2];
                 y = r[3] * 256 + r[4];
                 int max = MaxDpiFor(pid);

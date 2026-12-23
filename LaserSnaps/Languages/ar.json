@@ -12,6 +12,7 @@
   "about.license_continue": "قبول ومتابعة",
   "menu.delete": "حذف",
   "menu.mouse": "الإعدادات",
+  "menu.update": "تحديث",
   "menu.home": "الرئيسية",
   "menu.language": "اللغة",
   "menu.exit": "خروج",
@@ -267,9 +268,12 @@
   "fx.static": "ثابت",
   "fx.breath": "تنفّس",
   "fx.spectrum": "دورة الطيف",
+  "fx.wave": "موجة",
   "fx.reactive": "تفاعلي",
   "speed.slow": "بطيء",
   "speed.fast": "سريع",
+  "osd.macro_running": "الماكرو قيد التشغيل",
+  "osd.macro_stopped": "تم إيقاف الماكرو",
   "settings.osd": "مدة إشعار DPI",
   "settings.osd_unit": "ثوانٍ",
   "settings.osd_pos": "موضع إشعار DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "إنهاء وإنشاء السجل",
   "calib.close": "إغلاق",
   "calib.device_known": "هذا الطراز معرّف في devices.json.",
-  "calib.device_unknown": "هذا الطراز غير معرّف في devices.json."
+  "settings.updates": "التحديثات التلقائية",   "update.title": "تحديث البرنامج",   "update.interval_6h": "كل 6 ساعات",   "update.interval_12h": "كل 12 ساعة",   "update.interval_24h": "كل 24 ساعة",   "update.interval_3d": "كل 3 أيام",   "update.interval_7d": "كل 7 أيام",   "update.current": "الإصدار المثبت: {0}",   "update.available": "التحديث جاهز. هل تريد تثبيته الآن؟",   "update.install": "التحديث الآن",   "update.later": "إلغاء",   "update.cancel": "إلغاء",   "update.close": "إغلاق",   "update.failed": "فشل التحديث:",   "update.phase_check": "جارٍ البحث عن تحديثات",   "update.phase_download": "جارٍ تنزيل الحزمة",   "update.phase_verify": "جارٍ التحقق من الحزمة",   "update.phase_extract": "جارٍ استخراج الملفات",   "update.phase_apply": "جارٍ تثبيت الملفات",   "update.phase_error": "فشل التحديث",   "calib.device_unknown": "هذا الطراز غير معرّف في devices.json."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Asantiñ ha kenderc'hel",
   "menu.delete": "Dilemel",
   "menu.mouse": "Arventennoù",
+  "menu.update": "Hizivadenn",
   "menu.home": "Degemer",
   "menu.language": "Yezh",
   "menu.exit": "Kuitaat",
@@ -267,9 +268,12 @@
   "fx.static": "Stadiek",
   "fx.breath": "Analadur",
   "fx.spectrum": "Kelc'hiad spektr",
+  "fx.wave": "Gwagenn",
   "fx.reactive": "Kengoadus",
   "speed.slow": "Goustad",
   "speed.fast": "Buan",
+  "osd.macro_running": "An makro a red",
+  "osd.macro_stopped": "Ar makro a zo paouezet",
   "settings.osd": "Padelezh ar c'hemenn DPI",
   "settings.osd_unit": "eilenn",
   "settings.osd_pos": "Lec'hiadur ar c'hemenn DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Echuiñ ha krouiñ ar roll",
   "calib.close": "Serriñ",
   "calib.device_known": "Ar patrom-mañ zo termenet e devices.json.",
-  "calib.device_unknown": "Ar patrom-mañ n'eo ket termenet e devices.json."
+  "settings.updates": "Hizivadennoù emgefreek",   "update.title": "Hizivadenn meziant",   "update.interval_6h": "Bep 6 eur",   "update.interval_12h": "Bep 12 eur",   "update.interval_24h": "Bep 24 eur",   "update.interval_3d": "Bep 3 devezh",   "update.interval_7d": "Bep 7 devezh",   "update.current": "Stumm staliet: {0}",   "update.available": "An hizivadenn a zo prest. Staliañ bremañ?",   "update.install": "Hizivaat bremañ",   "update.later": "Nullañ",   "update.cancel": "Nullañ",   "update.close": "Serriñ",   "update.failed": "C'hwitet eo an hizivadenn:",   "update.phase_check": "O klask hizivadennoù",   "update.phase_download": "O pellgargañ ar pakad",   "update.phase_verify": "O wiriañ ar pakad",   "update.phase_extract": "O tennañ restroù",   "update.phase_apply": "O staliañ restroù",   "update.phase_error": "C'hwitet eo an hizivadenn",   "calib.device_unknown": "Ar patrom-mañ n'eo ket termenet e devices.json."
 }

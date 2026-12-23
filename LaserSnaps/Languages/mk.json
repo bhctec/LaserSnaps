@@ -12,6 +12,7 @@
   "about.license_continue": "Прифати и продолжи",
   "menu.delete": "Избриши",
   "menu.mouse": "Поставки",
+  "menu.update": "Ажурирање",
   "menu.home": "Почетна",
   "menu.language": "Јазик",
   "menu.exit": "Излез",
@@ -267,9 +268,12 @@
   "fx.static": "Статично",
   "fx.breath": "Дишење",
   "fx.spectrum": "Спектрален циклус",
+  "fx.wave": "Бран",
   "fx.reactive": "Реактивно",
   "speed.slow": "Бавно",
   "speed.fast": "Брзо",
+  "osd.macro_running": "Макрото се извршува",
+  "osd.macro_stopped": "Макрото е запрено",
   "settings.osd": "Времетраење на известувањето за DPI",
   "settings.osd_unit": "секунди",
   "settings.osd_pos": "Позиција на известувањето за DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Заврши и создај лог",
   "calib.close": "Затвори",
   "calib.device_known": "Овој модел е дефиниран во devices.json.",
-  "calib.device_unknown": "Овој модел не е дефиниран во devices.json."
+  "settings.updates": "Автоматски ажурирања",   "update.title": "Ажурирање на софтверот",   "update.interval_6h": "На секои 6 часа",   "update.interval_12h": "На секои 12 часа",   "update.interval_24h": "На секои 24 часа",   "update.interval_3d": "На секои 3 дена",   "update.interval_7d": "На секои 7 дена",   "update.current": "Инсталирана верзија: {0}",   "update.available": "Ажурирањето е подготвено. Да се инсталира сега?",   "update.install": "Ажурирај сега",   "update.later": "Откажи",   "update.cancel": "Откажи",   "update.close": "Затвори",   "update.failed": "Ажурирањето не успеа:",   "update.phase_check": "Проверка на ажурирања",   "update.phase_download": "Преземање на пакетот",   "update.phase_verify": "Проверка на пакетот",   "update.phase_extract": "Извлекување на датотеки",   "update.phase_apply": "Инсталирање на датотеки",   "update.phase_error": "Ажурирањето не успеа",   "calib.device_unknown": "Овој модел не е дефиниран во devices.json."
 }

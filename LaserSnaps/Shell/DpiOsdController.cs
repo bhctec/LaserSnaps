@@ -36,6 +36,18 @@ namespace LaserSnaps.Shell
             _position = position;
         }
 
+        internal void Prepare()
+        {
+            try
+            {
+                EnsureWindow();
+                if (_window == null) return;
+                var helper = new WindowInteropHelper(_window);
+                helper.EnsureHandle();
+            }
+            catch { }
+        }
+
         [DllImport("user32.dll", SetLastError = true)]
         private static extern int GetWindowLong(IntPtr hWnd, int nIndex);
 
@@ -44,26 +56,42 @@ namespace LaserSnaps.Shell
 
         internal void Show(int dpi, string profile)
         {
+            if (dpi < MouseSettingsService.MinDpi || dpi > MouseSettingsService.MaxDpi) return;
+            string note = (profile ?? string.Empty).Trim();
+            if (note.Length > 32) note = note.Substring(0, 32);
+            ShowCore(dpi + " DPI", note, 34);
+        }
+
+        internal void ShowText(string primary, string secondary, double fontSize)
+        {
+            string title = (primary ?? string.Empty).Trim();
+            if (title.Length > 20) title = title.Substring(0, 20);
+            string note = (secondary ?? string.Empty).Trim();
+            if (note.Length > 32) note = note.Substring(0, 32);
+            ShowCore(title, note, fontSize);
+        }
+
+        private void ShowCore(string primary, string secondary, double fontSize)
+        {
             try
             {
                 if (_isClosed != null && _isClosed()) return;
-                if (dpi < MouseSettingsService.MinDpi || dpi > MouseSettingsService.MaxDpi) return;
                 if (!_dispatcher.CheckAccess())
                 {
-                    int copyDpi = dpi;
-                    string copyProfile = profile;
-                    try { _dispatcher.BeginInvoke(new Action(() => Show(copyDpi, copyProfile))); } catch { }
+                    string copyPrimary = primary;
+                    string copySecondary = secondary;
+                    double copySize = fontSize;
+                    try { _dispatcher.BeginInvoke(new Action(() => ShowCore(copyPrimary, copySecondary, copySize))); } catch { }
                     return;
                 }
 
                 EnsureWindow();
                 if (_window == null || _dpiText == null || _profileText == null || _timer == null) return;
 
-                _dpiText.Text = dpi + " DPI";
-                string note = (profile ?? string.Empty).Trim();
-                if (note.Length > 32) note = note.Substring(0, 32);
-                _profileText.Text = note;
-                _profileText.Visibility = string.IsNullOrEmpty(note) ? Visibility.Collapsed : Visibility.Visible;
+                _dpiText.Text = primary;
+                _dpiText.FontSize = fontSize <= 0 ? 34 : fontSize;
+                _profileText.Text = secondary;
+                _profileText.Visibility = string.IsNullOrEmpty(secondary) ? Visibility.Collapsed : Visibility.Visible;
                 try { _window.UpdateLayout(); } catch { }
 
                 PositionWindow();

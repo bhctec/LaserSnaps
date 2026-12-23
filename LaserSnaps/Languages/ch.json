@@ -12,6 +12,7 @@
   "about.license_continue": "Aget ya kontinua",
   "menu.delete": "Funas",
   "menu.mouse": "Areglo",
+  "menu.update": "Tinilaika",
   "menu.home": "Gima'",
   "menu.language": "Lengguåhe",
   "menu.exit": "Fana'an",
@@ -267,9 +268,12 @@
   "fx.static": "Eståtiku",
   "fx.breath": "Finina'",
   "fx.spectrum": "Siklu espektro",
+  "fx.wave": "Onda",
   "fx.reactive": "Reaktibu",
   "speed.slow": "Lento",
   "speed.fast": "Råpidu",
+  "osd.macro_running": "Mama'ta'lo makro",
+  "osd.macro_stopped": "Påra makro",
   "settings.osd": "Tiempu notifikasion DPI",
   "settings.osd_unit": "sekondus",
   "settings.osd_pos": "Lugåt notifikasion DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fina'tåftåf yan fatinas log",
   "calib.close": "Serra",
   "calib.device_known": "Este na mådel ma difina gi devices.json.",
-  "calib.device_unknown": "Este na mådel ti ma difina gi devices.json."
+  "settings.updates": "Automatik na tinilaika",   "update.title": "Tinilaika software",   "update.interval_6h": "Kada 6 ora",   "update.interval_12h": "Kada 12 ora",   "update.interval_24h": "Kada 24 ora",   "update.interval_3d": "Kada 3 dias",   "update.interval_7d": "Kada 7 dias",   "update.current": "Na'instala na bersion: {0}",   "update.available": "Listo i tinilaika. Ininstala pa'go?",   "update.install": "Tinilaika pa'go",   "update.later": "Kansela",   "update.cancel": "Kansela",   "update.close": "Huchom",   "update.failed": "Ti manmalagu tinilaika:",   "update.phase_check": "Manaliligao tinilaika",   "update.phase_download": "Manadadaan pakete",   "update.phase_verify": "Manabista pakete",   "update.phase_extract": "Mana'goggue fayilo",   "update.phase_apply": "Mana'instala fayilo",   "update.phase_error": "Ti manmalagu tinilaika",   "calib.device_unknown": "Este na mådel ti ma difina gi devices.json."
 }

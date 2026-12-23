@@ -12,6 +12,7 @@
   "about.license_continue": "Pieņemt un turpināt",
   "menu.delete": "Dzēst",
   "menu.mouse": "Iestatījumi",
+  "menu.update": "Atjauninājums",
   "menu.home": "Sākums",
   "menu.language": "Valoda",
   "menu.exit": "Iziet",
@@ -267,9 +268,12 @@
   "fx.static": "Statisks",
   "fx.breath": "Elpošana",
   "fx.spectrum": "Spektra cikls",
+  "fx.wave": "Vilnis",
   "fx.reactive": "Reaģējošs",
   "speed.slow": "Lēns",
   "speed.fast": "Ātrs",
+  "osd.macro_running": "Makro darbojas",
+  "osd.macro_stopped": "Makro apturēts",
   "settings.osd": "DPI paziņojuma ilgums",
   "settings.osd_unit": "sekundes",
   "settings.osd_pos": "DPI paziņojuma novietojums",
@@ -302,5 +306,5 @@
   "calib.finish": "Pabeigt un izveidot žurnālu",
   "calib.close": "Aizvērt",
   "calib.device_known": "Šis modelis ir definēts failā devices.json.",
-  "calib.device_unknown": "Šis modelis nav definēts failā devices.json."
+  "settings.updates": "Automātiskie atjauninājumi",   "update.title": "Programmatūras atjauninājums",   "update.interval_6h": "Ik pēc 6 stundām",   "update.interval_12h": "Ik pēc 12 stundām",   "update.interval_24h": "Ik pēc 24 stundām",   "update.interval_3d": "Ik pēc 3 dienām",   "update.interval_7d": "Ik pēc 7 dienām",   "update.current": "Instalētā versija: {0}",   "update.available": "Atjauninājums ir gatavs. Instalēt tagad?",   "update.install": "Atjaunināt tagad",   "update.later": "Atcelt",   "update.cancel": "Atcelt",   "update.close": "Aizvērt",   "update.failed": "Atjaunināšana neizdevās:",   "update.phase_check": "Notiek atjauninājumu pārbaude",   "update.phase_download": "Notiek pakotnes lejupielāde",   "update.phase_verify": "Notiek pakotnes pārbaude",   "update.phase_extract": "Notiek failu izvilkšana",   "update.phase_apply": "Notiek failu instalēšana",   "update.phase_error": "Atjaunināšana neizdevās",   "calib.device_unknown": "Šis modelis nav definēts failā devices.json."
 }

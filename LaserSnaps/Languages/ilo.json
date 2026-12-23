@@ -12,6 +12,7 @@
   "about.license_continue": "Awen ket agtuloy",
   "menu.delete": "Ikkaten",
   "menu.mouse": "Dagiti Setting",
+  "menu.update": "Update",
   "menu.home": "Balay",
   "menu.language": "Pagsasao",
   "menu.exit": "Rummuar",
@@ -267,9 +268,12 @@
   "fx.static": "Statiko",
   "fx.breath": "Panaganges",
   "fx.spectrum": "Siklo ti spectrum",
+  "fx.wave": "Alon",
   "fx.reactive": "Reaktibo",
   "speed.slow": "Nabuntog",
   "speed.fast": "Napardas",
+  "osd.macro_running": "Agtartaray ti macro",
+  "osd.macro_stopped": "Nagsardeng ti macro",
   "settings.osd": "Kabayag ti pakaammo ti DPI",
   "settings.osd_unit": "segundo",
   "settings.osd_pos": "Lugar ti pakaammo ti DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Leppasen ken mangaramid ti log",
   "calib.close": "Irikep",
   "calib.device_known": "Nailista daytoy a modelo iti devices.json.",
-  "calib.device_unknown": "Saan a nailista daytoy a modelo iti devices.json."
+  "settings.updates": "Automatiko a pannaka-update",   "update.title": "Pannaka-update ti software",   "update.interval_6h": "Tunggal 6 nga oras",   "update.interval_12h": "Tunggal 12 nga oras",   "update.interval_24h": "Tunggal 24 nga oras",   "update.interval_3d": "Tunggal 3 nga aldaw",   "update.interval_7d": "Tunggal 7 nga aldaw",   "update.current": "Naisaad a bersion: {0}",   "update.available": "Nakasagana ti update. Isaad ita?",   "update.install": "I-update ita",   "update.later": "Ikansela",   "update.cancel": "Ikansela",   "update.close": "Irikep",   "update.failed": "Napaay ti pannaka-update:",   "update.phase_check": "Sipsiputan dagiti update",   "update.phase_download": "Ag-download ti pakete",   "update.phase_verify": "Ag-verify ti pakete",   "update.phase_extract": "Agburas ti papeles",   "update.phase_apply": "Agisaad ti papeles",   "update.phase_error": "Napaay ti pannaka-update",   "calib.device_unknown": "Saan a nailista daytoy a modelo iti devices.json."
 }

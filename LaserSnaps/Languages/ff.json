@@ -12,6 +12,7 @@
   "about.license_continue": "Jaɓ e jokku",
   "menu.delete": "Momtu",
   "menu.mouse": "Teelte",
+  "menu.update": "Jaawgol",
   "menu.home": "Galle",
   "menu.language": "Ɗemngal",
   "menu.exit": "Yaltu",
@@ -267,9 +268,12 @@
   "fx.static": "Darndo",
   "fx.breath": "Fuuɗngo",
   "fx.spectrum": "Yahrgol noone",
+  "fx.wave": "Ndoggu",
   "fx.reactive": "Jaabiiɗo",
   "speed.slow": "Hoyno",
   "speed.fast": "Jaaw",
+  "osd.macro_running": "Makiro e doga",
+  "osd.macro_stopped": "Makiro ultii",
   "settings.osd": "Juutgol hollirde DPI",
   "settings.osd_unit": "sekont",
   "settings.osd_pos": "Nokku hollirde DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Gayn e waɗ log",
   "calib.close": "Uddu",
   "calib.device_known": "Model oo ina hollitaa nder devices.json.",
-  "calib.device_unknown": "Model oo hollaaka nder devices.json."
+  "settings.updates": "Jaawgol otomatik",   "update.title": "Jaawgol porogaraam",   "update.interval_6h": "Kala waktuuji 6",   "update.interval_12h": "Kala waktuuji 12",   "update.interval_24h": "Kala waktuuji 24",   "update.interval_3d": "Kala balɗe 3",   "update.interval_7d": "Kala balɗe 7",   "update.current": "Version teskaangol: {0}",   "update.available": "Jaawgol woodi. Teskaa jooni?",   "update.install": "Jaawtu jooni",   "update.later": "Haaytu",   "update.cancel": "Haaytu",   "update.close": "Uddu",   "update.failed": "Jaawgol nastaani:",   "update.phase_check": "Wona e ndaarnde jaawɗe",   "update.phase_download": "Pakete e jippii",   "update.phase_verify": "Pakete e habbittee",   "update.phase_extract": "Fiit e ndewaa",   "update.phase_apply": "Fiit e naatnaa",   "update.phase_error": "Jaawgol nastaani",   "calib.device_unknown": "Model oo hollaaka nder devices.json."
 }

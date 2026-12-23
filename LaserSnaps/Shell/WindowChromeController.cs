@@ -81,20 +81,24 @@ namespace LaserSnaps.Shell
 
         internal void ApplySystemTitleBarTheme()
         {
+            ApplyImmersiveDarkMode(_window);
+            ApplyTitleBarColors();
+        }
+
+        internal static void ApplyImmersiveDarkMode(Window window)
+        {
             try
             {
-                IntPtr hwnd = new WindowInteropHelper(_window).Handle;
-                if (hwnd != IntPtr.Zero)
-                {
-                    int dark = IsSystemDarkTheme() ? 1 : 0;
-                    int size = 4;
-                    int hr = DwmSetWindowAttribute(hwnd, DwmwaUseImmersiveDarkMode, ref dark, size);
-                    if (hr != 0)
-                        DwmSetWindowAttribute(hwnd, DwmwaUseImmersiveDarkModeOld, ref dark, size);
-                }
+                if (window == null) return;
+                IntPtr hwnd = new WindowInteropHelper(window).Handle;
+                if (hwnd == IntPtr.Zero) return;
+                int dark = IsSystemDarkTheme() ? 1 : 0;
+                int size = 4;
+                int hr = DwmSetWindowAttribute(hwnd, DwmwaUseImmersiveDarkMode, ref dark, size);
+                if (hr != 0)
+                    DwmSetWindowAttribute(hwnd, DwmwaUseImmersiveDarkModeOld, ref dark, size);
             }
             catch { }
-            ApplyTitleBarColors();
         }
 
         internal void ApplyNativeTitleBarMetrics()

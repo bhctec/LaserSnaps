@@ -12,6 +12,7 @@
   "about.license_continue": "Qabıl etiw hám dawam etiw",
   "menu.delete": "Óshiriw",
   "menu.mouse": "Sazlamalar",
+  "menu.update": "Jańalaw",
   "menu.home": "Bas bet",
   "menu.language": "Til",
   "menu.exit": "Shıǵıw",
@@ -267,9 +268,12 @@
   "fx.static": "Turaqlı",
   "fx.breath": "Dem alıs",
   "fx.spectrum": "Spektr cikli",
+  "fx.wave": "Tolqın",
   "fx.reactive": "Reaktiv",
   "speed.slow": "Aqırın",
   "speed.fast": "Tez",
+  "osd.macro_running": "Makro islep atır",
+  "osd.macro_stopped": "Makro toqtadı",
   "settings.osd": "DPI bildiriwiniń dawamlılıǵı",
   "settings.osd_unit": "sekund",
   "settings.osd_pos": "DPI bildiriwiniń ornı",
@@ -302,5 +306,5 @@
   "calib.finish": "Tamamlaw hám log jaratıw",
   "calib.close": "Jabıw",
   "calib.device_known": "Bul model devices.json ishinde anıqlanǵan.",
-  "calib.device_unknown": "Bul model devices.json ishinde anıqlanbaǵan."
+  "settings.updates": "Avtomatik jańalawlar",   "update.title": "Baǵdarlamanı jańalaw",   "update.interval_6h": "Hár 6 saatta",   "update.interval_12h": "Hár 12 saatta",   "update.interval_24h": "Hár 24 saatta",   "update.interval_3d": "Hár 3 kúnde",   "update.interval_7d": "Hár 7 kúnde",   "update.current": "Ornatılǵan versiya: {0}",   "update.available": "Jańalaw tayın. Házir ornatılsın ba?",   "update.install": "Házir jańala",   "update.later": "Biykarlaw",   "update.cancel": "Biykarlaw",   "update.close": "Jabıw",   "update.failed": "Jańalaw áwmetli bolmadı:",   "update.phase_check": "Jańalawlar tekseriledi",   "update.phase_download": "Paket júklenip atır",   "update.phase_verify": "Paket tekserilip atır",   "update.phase_extract": "Fayllar shıǵarılıp atır",   "update.phase_apply": "Fayllar ornatılıp atır",   "update.phase_error": "Jańalaw áwmetli bolmadı",   "calib.device_unknown": "Bul model devices.json ishinde anıqlanbaǵan."
 }

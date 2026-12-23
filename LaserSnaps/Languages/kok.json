@@ -12,6 +12,7 @@
   "about.license_continue": "स्वीकार करून फुडें वच्चें",
   "menu.delete": "काडचें",
   "menu.mouse": "सेटिंगां",
+  "menu.update": "अपडेट",
   "menu.home": "घर",
   "menu.language": "भास",
   "menu.exit": "भायर सरचें",
@@ -267,9 +268,12 @@
   "fx.static": "स्थिर",
   "fx.breath": "श्वास",
   "fx.spectrum": "स्पेक्ट्रम सायकल",
+  "fx.wave": "लाट",
   "fx.reactive": "प्रतिक्रियाशील",
   "speed.slow": "सुस्त",
   "speed.fast": "भरपूर",
+  "osd.macro_running": "मॅक्रो चलता",
+  "osd.macro_stopped": "मॅक्रो थांबलो",
   "settings.osd": "DPI सूचना कालावधी",
   "settings.osd_unit": "सेकंद",
   "settings.osd_pos": "DPI सूचना जागो",
@@ -302,5 +306,5 @@
   "calib.finish": "पुराय करून लॉग तयार करचो",
   "calib.close": "बंद करचें",
   "calib.device_known": "ही मॉडेल devices.jsonांत परिभाशित आसा.",
-  "calib.device_unknown": "ही मॉडेल devices.jsonांत परिभाशित ना."
+  "settings.updates": "स्वयंचलित अपडेट",   "update.title": "सॉफ्टवेअर अपडेट",   "update.interval_6h": "दर 6 वरांनी",   "update.interval_12h": "दर 12 वरांनी",   "update.interval_24h": "दर 24 वरांनी",   "update.interval_3d": "दर 3 दिसांनी",   "update.interval_7d": "दर 7 दिसांनी",   "update.current": "स्थापीत आवृत्ती: {0}",   "update.available": "अपडेट तयार आसा. आताच स्थापीत करचें?",   "update.install": "आताच अपडेट करचें",   "update.later": "रद्द करचें",   "update.cancel": "रद्द करचें",   "update.close": "बंद करचें",   "update.failed": "अपडेट अपयशी:",   "update.phase_check": "अपडेट तपासतात",   "update.phase_download": "पॅकेज डाउनलोड जाता",   "update.phase_verify": "पॅकेज तपासतात",   "update.phase_extract": "फायली काडटात",   "update.phase_apply": "फायली स्थापीत करतात",   "update.phase_error": "अपडेट अपयशी",   "calib.device_unknown": "ही मॉडेल devices.jsonांत परिभाशित ना."
 }

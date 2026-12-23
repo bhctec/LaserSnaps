@@ -12,6 +12,7 @@
   "about.license_continue": "Aprevim na go het",
   "menu.delete": "Rausim",
   "menu.mouse": "Setings",
+  "menu.update": "Apdet",
   "menu.home": "Hom",
   "menu.language": "Tok",
   "menu.exit": "Lusim",
@@ -267,9 +268,12 @@
   "fx.static": "Statik",
   "fx.breath": "Bret",
   "fx.spectrum": "Spektrum saikel",
+  "fx.wave": "Wef",
   "fx.reactive": "Riativ",
   "speed.slow": "Isi",
   "speed.fast": "Kwik",
+  "osd.macro_running": "Makro i ran",
+  "osd.macro_stopped": "Makro i stop",
   "settings.osd": "Hamas taim notis bilong DPI i stap",
   "settings.osd_unit": "sekond",
   "settings.osd_pos": "Ples bilong notis bilong DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Pinisim na wokim log",
   "calib.close": "Pasin",
   "calib.device_known": "Dispela model i stap insait long devices.json.",
-  "calib.device_unknown": "Dispela model i no stap insait long devices.json."
+  "settings.updates": "Otomatik apdet",   "update.title": "Apdet bilong sofwe",   "update.interval_6h": "Olgeta 6 aua",   "update.interval_12h": "Olgeta 12 aua",   "update.interval_24h": "Olgeta 24 aua",   "update.interval_3d": "Olgeta 3 de",   "update.interval_7d": "Olgeta 7 de",   "update.current": "Vesen i stap pinis: {0}",   "update.available": "Apdet i redi. Instol nau?",   "update.install": "Apdet nau",   "update.later": "Kanselem",   "update.cancel": "Kanselem",   "update.close": "Pasim",   "update.failed": "Apdet i no wok:",   "update.phase_check": "I lukautim ol apdet",   "update.phase_download": "I daunlodim paket",   "update.phase_verify": "I sekim paket",   "update.phase_extract": "I kisim ol fail",   "update.phase_apply": "I instolim ol fail",   "update.phase_error": "Apdet i no wok",   "calib.device_unknown": "Dispela model i no stap insait long devices.json."
 }

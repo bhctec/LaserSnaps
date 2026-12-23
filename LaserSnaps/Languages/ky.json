@@ -12,6 +12,7 @@
   "about.license_continue": "Кабыл алып улантуу",
   "menu.delete": "Жок кылуу",
   "menu.mouse": "Жөндөөлөр",
+  "menu.update": "Жаңыртуу",
   "menu.home": "Башкы бет",
   "menu.language": "Тил",
   "menu.exit": "Чыгуу",
@@ -267,9 +268,12 @@
   "fx.static": "Статикалык",
   "fx.breath": "Дем алуу",
   "fx.spectrum": "Спектр цикли",
+  "fx.wave": "Толкун",
   "fx.reactive": "Реактивдүү",
   "speed.slow": "Жай",
   "speed.fast": "Тез",
+  "osd.macro_running": "Макро иштеп жатат",
+  "osd.macro_stopped": "Макро токтоду",
   "settings.osd": "DPI эскертүү узактыгы",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "DPI эскертүү жайгашкан жери",
@@ -302,5 +306,5 @@
   "calib.finish": "Бүтүрүп, журнал түзүү",
   "calib.close": "Жабуу",
   "calib.device_known": "Бул модель devices.json файлында аныкталган.",
-  "calib.device_unknown": "Бул модель devices.json файлында аныкталган эмес."
+  "settings.updates": "Автоматтык жаңыртуулар",   "update.title": "Программаны жаңыртуу",   "update.interval_6h": "Ар 6 саатта",   "update.interval_12h": "Ар 12 саатта",   "update.interval_24h": "Ар 24 саатта",   "update.interval_3d": "Ар 3 күндө",   "update.interval_7d": "Ар 7 күндө",   "update.current": "Орнотулган версия: {0}",   "update.available": "Жаңыртуу даяр. Азыр орнотулсунбу?",   "update.install": "Азыр жаңыртуу",   "update.later": "Жокко чыгаруу",   "update.cancel": "Жокко чыгаруу",   "update.close": "Жабуу",   "update.failed": "Жаңыртуу ишке ашкан жок:",   "update.phase_check": "Жаңыртуулар текшерилүүдө",   "update.phase_download": "Пакет жүктөлүүдө",   "update.phase_verify": "Пакет текшерилүүдө",   "update.phase_extract": "Файлдар чыгарылууда",   "update.phase_apply": "Файлдар орнотулууда",   "update.phase_error": "Жаңыртуу ишке ашкан жок",   "calib.device_unknown": "Бул модель devices.json файлында аныкталган эмес."
 }

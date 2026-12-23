@@ -106,6 +106,7 @@ namespace LaserSnaps.Pages
             try
             {
                 if (MacroPicker == null) return;
+                if (!_activated) return;
                 var all = MacroStore.All();
                 string keep = preferredId;
                 if (string.IsNullOrEmpty(keep)) keep = _macroSelectedId;

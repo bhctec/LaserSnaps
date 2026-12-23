@@ -12,6 +12,7 @@
   "about.license_continue": "Déggal te wéy",
   "menu.delete": "Far",
   "menu.mouse": "Tënk",
+  "menu.update": "Yeesal",
   "menu.home": "Kër gi",
   "menu.language": "Làkk",
   "menu.exit": "Génn",
@@ -267,9 +268,12 @@
   "fx.static": "Estatik",
   "fx.breath": "Noppalu",
   "fx.spectrum": "Siklou spektar",
+  "fx.wave": "Ndar",
   "fx.reactive": "Reaktif",
   "speed.slow": "Ndank",
   "speed.fast": "Gaaw",
+  "osd.macro_running": "Makro mi ngi daw",
+  "osd.macro_stopped": "Makro mi taxaw",
   "settings.osd": "Waxtu wone xibaaru DPI",
   "settings.osd_unit": "segoŋ",
   "settings.osd_pos": "Bérabu xibaaru DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Jeexal te sos jurnal",
   "calib.close": "Tëj",
   "calib.device_known": "Model bii ñu koy wone ci devices.json.",
-  "calib.device_unknown": "Model bii ñu koy wonewul ci devices.json."
+  "settings.updates": "Yeesal yu otomatik",   "update.title": "Yeesal jëwrin",   "update.interval_6h": "Lu ëpp 6 waxtu",   "update.interval_12h": "Lu ëpp 12 waxtu",   "update.interval_24h": "Lu ëpp 24 waxtu",   "update.interval_3d": "Lu ëpp 3 fan",   "update.interval_7d": "Lu ëpp 7 fan",   "update.current": "Xeet bi ñu dugal: {0}",   "update.available": "Yeesal bi pare na. Dugal léegi?",   "update.install": "Yeesal léegi",   "update.later": "Neenal",   "update.cancel": "Neenal",   "update.close": "Tëj",   "update.failed": "Yeesal bi antuwul:",   "update.phase_check": "Mi ngi seet yeesal yi",   "update.phase_download": "Mi ngi yeb paket bi",   "update.phase_verify": "Mi ngi seet paket bi",   "update.phase_extract": "Mi ngi génne fichye yi",   "update.phase_apply": "Mi ngi dugal fichye yi",   "update.phase_error": "Yeesal bi antuwul",   "calib.device_unknown": "Model bii ñu koy wonewul ci devices.json."
 }

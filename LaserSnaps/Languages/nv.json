@@ -12,6 +12,7 @@
   "about.license_continue": "Tʼáá ákótʼée doo, áádóó náás",
   "menu.delete": "Yóóʼáʼįįh",
   "menu.mouse": "Bee hazʼáanii",
+  "menu.update": "Ályaa",
   "menu.home": "Hooghan",
   "menu.language": "Saad",
   "menu.exit": "Chʼínáádááh",
@@ -267,9 +268,12 @@
   "fx.static": "Tʼáá bízhání",
   "fx.breath": "Nídaʼniłtʼįįh",
   "fx.spectrum": "Nidaashchʼąąʼ náás",
+  "fx.wave": "Tó yilkʼooł",
   "fx.reactive": "Bílaʼ yił nídaʼneeł",
   "speed.slow": "Hazhóʼó",
   "speed.fast": "Bízhání",
+  "osd.macro_running": "Mákro naalnish",
+  "osd.macro_stopped": "Mákro kʼidízįįh",
   "settings.osd": "DPI béésh baa haneʼ biiʼ hą́ą́h",
   "settings.osd_unit": "ahidííná",
   "settings.osd_pos": "DPI béésh baa haneʼ hainiiʼá",
@@ -302,5 +306,5 @@
   "calib.finish": "Kʼéédoolyaa dóó naaltsoos ályaa",
   "calib.close": "Kʼéédoolyaa",
   "calib.device_known": "Díí béésh devices.json biiʼ ályaago.",
-  "calib.device_unknown": "Díí béésh devices.json biiʼ doo ályaago da."
+  "settings.updates": "Agháago ályaago",   "update.title": "Chidí bee naʼanishí ályaa",   "update.interval_6h": "Tʼáá 6 ahééʼílkid",   "update.interval_12h": "Tʼáá 12 ahééʼílkid",   "update.interval_24h": "Tʼáá 24 ahééʼílkid",   "update.interval_3d": "Tʼáá 3 yiską́",   "update.interval_7d": "Tʼáá 7 yiską́",   "update.current": "Áyiiłʼįįh versión: {0}",   "update.available": "Ályaa. Kʼad ádíílííł?",   "update.install": "Kʼad ályaa",   "update.later": "Doo ádíílííł da",   "update.cancel": "Doo ádíílííł da",   "update.close": "Sézįįh",   "update.failed": "Ályaa doo ádíílííł da:",   "update.phase_check": "Agháago ályaa néiʼąąh",   "update.phase_download": "Pakét néidlóóh",   "update.phase_verify": "Pakét néiyéélʼįįh",   "update.phase_extract": "Naaltsoos néíkaah",   "update.phase_apply": "Naaltsoos néidlééh",   "update.phase_error": "Ályaa doo ádíílííł da",   "calib.device_unknown": "Díí béésh devices.json biiʼ doo ályaago da."
 }

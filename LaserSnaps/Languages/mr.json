@@ -12,6 +12,7 @@
   "about.license_continue": "स्वीकारा आणि सुरू ठेवा",
   "menu.delete": "हटवा",
   "menu.mouse": "सेटिंग्ज",
+  "menu.update": "अद्यतन",
   "menu.home": "मुख्यपृष्ठ",
   "menu.language": "भाषा",
   "menu.exit": "बाहेर पडा",
@@ -267,9 +268,12 @@
   "fx.static": "स्थिर",
   "fx.breath": "श्वास",
   "fx.spectrum": "स्पेक्ट्रम चक्र",
+  "fx.wave": "लहर",
   "fx.reactive": "प्रतिक्रियाशील",
   "speed.slow": "हळू",
   "speed.fast": "वेगवान",
+  "osd.macro_running": "मॅक्रो चालू आहे",
+  "osd.macro_stopped": "मॅक्रो थांबले",
   "settings.osd": "DPI सूचना कालावधी",
   "settings.osd_unit": "सेकंद",
   "settings.osd_pos": "DPI सूचना स्थान",
@@ -302,5 +306,5 @@
   "calib.finish": "पूर्ण करा आणि लॉग तयार करा",
   "calib.close": "बंद करा",
   "calib.device_known": "हे मॉडेल devices.json मध्ये परिभाषित आहे.",
-  "calib.device_unknown": "हे मॉडेल devices.json मध्ये परिभाषित नाही."
+  "settings.updates": "स्वयंचलित अद्यतने",   "update.title": "सॉफ्टवेअर अद्यतन",   "update.interval_6h": "दर 6 तासांनी",   "update.interval_12h": "दर 12 तासांनी",   "update.interval_24h": "दर 24 तासांनी",   "update.interval_3d": "दर 3 दिवसांनी",   "update.interval_7d": "दर 7 दिवसांनी",   "update.current": "स्थापित आवृत्ती: {0}",   "update.available": "अद्यतन तयार आहे. आता स्थापित करायचे?",   "update.install": "आता अद्यतनित करा",   "update.later": "रद्द करा",   "update.cancel": "रद्द करा",   "update.close": "बंद करा",   "update.failed": "अद्यतन अयशस्वी:",   "update.phase_check": "अद्यतने तपासली जात आहेत",   "update.phase_download": "पॅकेज डाउनलोड होत आहे",   "update.phase_verify": "पॅकेज तपासले जात आहे",   "update.phase_extract": "फाइल्स काढल्या जात आहेत",   "update.phase_apply": "फाइल्स स्थापित होत आहेत",   "update.phase_error": "अद्यतन अयशस्वी",   "calib.device_unknown": "हे मॉडेल devices.json मध्ये परिभाषित नाही."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "स्वीकार करें और जारी रखें",
   "menu.delete": "हटाएँ",
   "menu.mouse": "सेटिंग्स",
+  "menu.update": "अपडेट",
   "menu.home": "होम",
   "menu.language": "भाषा",
   "menu.exit": "बाहर निकलें",
@@ -267,9 +268,12 @@
   "fx.static": "स्थिर",
   "fx.breath": "श्वसन",
   "fx.spectrum": "स्पेक्ट्रम चक्र",
+  "fx.wave": "तरंग",
   "fx.reactive": "प्रतिक्रियाशील",
   "speed.slow": "धीमा",
   "speed.fast": "तेज़",
+  "osd.macro_running": "मैक्रो चल रहा है",
+  "osd.macro_stopped": "मैक्रो रुका",
   "settings.osd": "DPI सूचना अवधि",
   "settings.osd_unit": "सेकंड",
   "settings.osd_pos": "DPI सूचना स्थिति",
@@ -302,5 +306,5 @@
   "calib.finish": "समाप्त करें और लॉग बनाएँ",
   "calib.close": "बंद करें",
   "calib.device_known": "यह मॉडल devices.json में परिभाषित है।",
-  "calib.device_unknown": "यह मॉडल devices.json में परिभाषित नहीं है।"
+  "settings.updates": "स्वचालित अपडेट",   "update.title": "सॉफ़्टवेयर अपडेट",   "update.interval_6h": "हर 6 घंटे",   "update.interval_12h": "हर 12 घंटे",   "update.interval_24h": "हर 24 घंटे",   "update.interval_3d": "हर 3 दिन",   "update.interval_7d": "हर 7 दिन",   "update.current": "स्थापित संस्करण: {0}",   "update.available": "अपडेट तैयार है। अभी इंस्टॉल करें?",   "update.install": "अभी अपडेट करें",   "update.later": "रद्द करें",   "update.cancel": "रद्द करें",   "update.close": "बंद करें",   "update.failed": "अपडेट विफल:",   "update.phase_check": "अपडेट जाँचे जा रहे हैं",   "update.phase_download": "पैकेज डाउनलोड हो रहा है",   "update.phase_verify": "पैकेज सत्यापित हो रहा है",   "update.phase_extract": "फ़ाइलें निकाली जा रही हैं",   "update.phase_apply": "फ़ाइलें इंस्टॉल हो रही हैं",   "update.phase_error": "अपडेट विफल",   "calib.device_unknown": "यह मॉडल devices.json में परिभाषित नहीं है।"
 }

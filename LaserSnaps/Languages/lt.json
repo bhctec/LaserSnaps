@@ -12,6 +12,7 @@
   "about.license_continue": "Priimti ir tęsti",
   "menu.delete": "Šalinti",
   "menu.mouse": "Nustatymai",
+  "menu.update": "Naujinimas",
   "menu.home": "Pagrindinis",
   "menu.language": "Kalba",
   "menu.exit": "Išeiti",
@@ -267,9 +268,12 @@
   "fx.static": "Statinis",
   "fx.breath": "Kvėpavimas",
   "fx.spectrum": "Spektro ciklas",
+  "fx.wave": "Banga",
   "fx.reactive": "Reaktyvusis",
   "speed.slow": "Lėtas",
   "speed.fast": "Greitas",
+  "osd.macro_running": "Makrokomanda vykdoma",
+  "osd.macro_stopped": "Makrokomanda sustabdyta",
   "settings.osd": "DPI pranešimo trukmė",
   "settings.osd_unit": "sekundės",
   "settings.osd_pos": "DPI pranešimo vieta",
@@ -302,5 +306,5 @@
   "calib.finish": "Užbaigti ir sukurti žurnalą",
   "calib.close": "Užverti",
   "calib.device_known": "Šis modelis apibrėžtas faile devices.json.",
-  "calib.device_unknown": "Šis modelis neapibrėžtas faile devices.json."
+  "settings.updates": "Automatiniai naujinimai",   "update.title": "Programinės įrangos naujinimas",   "update.interval_6h": "Kas 6 valandas",   "update.interval_12h": "Kas 12 valandų",   "update.interval_24h": "Kas 24 valandas",   "update.interval_3d": "Kas 3 dienas",   "update.interval_7d": "Kas 7 dienas",   "update.current": "Įdiegta versija: {0}",   "update.available": "Naujinimas paruoštas. Įdiegti dabar?",   "update.install": "Naujinti dabar",   "update.later": "Atšaukti",   "update.cancel": "Atšaukti",   "update.close": "Uždaryti",   "update.failed": "Naujinimas nepavyko:",   "update.phase_check": "Tikrinami naujinimai",   "update.phase_download": "Atsiunčiamas paketas",   "update.phase_verify": "Tikrinamas paketas",   "update.phase_extract": "Išskleidžiami failai",   "update.phase_apply": "Diegiami failai",   "update.phase_error": "Naujinimas nepavyko",   "calib.device_unknown": "Šis modelis neapibrėžtas faile devices.json."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Bvuma uye enderera mberi",
   "menu.delete": "Dzima",
   "menu.mouse": "Zvirongwa",
+  "menu.update": "Kuvandudza",
   "menu.home": "Kumba",
   "menu.language": "Mutauro",
   "menu.exit": "Buda",
@@ -267,9 +268,12 @@
   "fx.static": "Yakamira",
   "fx.breath": "Kufema",
   "fx.spectrum": "Kutenderera kwemavara",
+  "fx.wave": "Mafungu",
   "fx.reactive": "Kupindura",
   "speed.slow": "Kunonoka",
   "speed.fast": "Kukurumidza",
+  "osd.macro_running": "Makro iri kumhanya",
+  "osd.macro_stopped": "Makro yamira",
   "settings.osd": "Nguva yechiziviso cheDPI",
   "settings.osd_unit": "masekondi",
   "settings.osd_pos": "Nzvimbo yechiziviso cheDPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Pedzisa uye gadzira rekodhi",
   "calib.close": "Vhara",
   "calib.device_known": "Mhando iyi inotsanangurwa mu devices.json.",
-  "calib.device_unknown": "Mhando iyi haina kutsanangurwa mu devices.json."
+  "settings.updates": "Kuvandudza otomatiki",   "update.title": "Kuvandudza software",   "update.interval_6h": "Maawa 6 ega ega",   "update.interval_12h": "Maawa 12 ega ega",   "update.interval_24h": "Maawa 24 ega ega",   "update.interval_3d": "Mazuva 3 ega ega",   "update.interval_7d": "Mazuva 7 ega ega",   "update.current": "Shanduro yakaiswa: {0}",   "update.available": "Kuvandudza kwagadzirira. Isa izvozvi?",   "update.install": "Vandudza izvozvi",   "update.later": "Kanzura",   "update.cancel": "Kanzura",   "update.close": "Vhara",   "update.failed": "Kuvandudza kwakundikana:",   "update.phase_check": "Kuri kutarisa kuvandudza",   "update.phase_download": "Kuri kudhaunirodha pasuru",   "update.phase_verify": "Kuri kusimbisa pasuru",   "update.phase_extract": "Kuri kubudisa mafaira",   "update.phase_apply": "Kuri kuisa mafaira",   "update.phase_error": "Kuvandudza kwakundikana",   "calib.device_unknown": "Mhando iyi haina kutsanangurwa mu devices.json."
 }

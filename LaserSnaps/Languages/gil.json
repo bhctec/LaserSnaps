@@ -12,6 +12,7 @@
   "about.license_continue": "Butimwaei ao nako",
   "menu.delete": "Tiringia",
   "menu.mouse": "Kabarabara",
+  "menu.update": "Te bitaki",
   "menu.home": "Umwa",
   "menu.language": "Taeka",
   "menu.exit": "Nako",
@@ -267,9 +268,12 @@
   "fx.static": "E tu",
   "fx.breath": "Te niim",
   "fx.spectrum": "Kakaaea n kara",
+  "fx.wave": "Na",
   "fx.reactive": "E kaeka",
   "speed.slow": "E aki vave",
   "speed.fast": "E vave",
+  "osd.macro_running": "E oki te makoro",
+  "osd.macro_stopped": "E a tia te makoro",
   "settings.osd": "Taiman n kaota n DPI",
   "settings.osd_unit": "sekone",
   "settings.osd_pos": "Tabo n kaota n DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Kaoti ao karaoa te rikiran",
   "calib.close": "Kairiki",
   "calib.device_known": "A kaotaki te modeli aei i devices.json.",
-  "calib.device_unknown": "A aki kaotaki te modeli aei i devices.json."
+  "settings.updates": "Te bitaki ae korakora",   "update.title": "Bitakin te tarekita",   "update.interval_6h": "Iaan 6 aoa",   "update.interval_12h": "Iaan 12 aoa",   "update.interval_24h": "Iaan 24 aoa",   "update.interval_3d": "Iaan 3 bong",   "update.interval_7d": "Iaan 7 bong",   "update.current": "Te bwai ae kakorakoraki: {0}",   "update.available": "E mena te bitaki. Kona ni bitaki n aei?",   "update.install": "Bitakia n aei",   "update.later": "Ukotaki",   "update.cancel": "Ukotaki",   "update.close": "Kati",   "update.failed": "A aki rabwa te bitaki:",   "update.phase_check": "E tarai te bitaki",   "update.phase_download": "E ao te pake",   "update.phase_verify": "E rabakau te pake",   "update.phase_extract": "E oreaki aika irian",   "update.phase_apply": "E bitaki aika irian",   "update.phase_error": "A aki rabwa te bitaki",   "calib.device_unknown": "A aki kaotaki te modeli aei i devices.json."
 }

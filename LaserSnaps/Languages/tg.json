@@ -12,6 +12,7 @@
   "about.license_continue": "Қабул ва идома",
   "menu.delete": "Нест кардан",
   "menu.mouse": "Танзимот",
+  "menu.update": "Навсозӣ",
   "menu.home": "Асосӣ",
   "menu.language": "Забон",
   "menu.exit": "Баромад",
@@ -267,9 +268,12 @@
   "fx.static": "Статикӣ",
   "fx.breath": "Нафаскашӣ",
   "fx.spectrum": "Давраи спектр",
+  "fx.wave": "Мавҷ",
   "fx.reactive": "Реактивӣ",
   "speed.slow": "Оҳиста",
   "speed.fast": "Тез",
+  "osd.macro_running": "Макрос иҷро мешавад",
+  "osd.macro_stopped": "Макрос қатъ шуд",
   "settings.osd": "Давомнокии огоҳии DPI",
   "settings.osd_unit": "сония",
   "settings.osd_pos": "Ҷойгиршавии огоҳии DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Анҷом ва эҷоди журнал",
   "calib.close": "Пӯшидан",
   "calib.device_known": "Ин модел дар devices.json муайян шудааст.",
-  "calib.device_unknown": "Ин модел дар devices.json муайян нашудааст."
+  "settings.updates": "Навсозиҳои худкор",   "update.title": "Навсозии барнома",   "update.interval_6h": "Ҳар 6 соат",   "update.interval_12h": "Ҳар 12 соат",   "update.interval_24h": "Ҳар 24 соат",   "update.interval_3d": "Ҳар 3 рӯз",   "update.interval_7d": "Ҳар 7 рӯз",   "update.current": "Нусхаи насбшуда: {0}",   "update.available": "Навсозӣ омода аст. Ҳозир насб шавад?",   "update.install": "Ҳозир навсозӣ кун",   "update.later": "Бекор кардан",   "update.cancel": "Бекор кардан",   "update.close": "Пӯшидан",   "update.failed": "Навсозӣ ноком шуд:",   "update.phase_check": "Навсозиҳо тафтиш мешаванд",   "update.phase_download": "Баста боргирӣ мешавад",   "update.phase_verify": "Баста тафтиш мешавад",   "update.phase_extract": "Файлҳо ҷудо мешаванд",   "update.phase_apply": "Файлҳо насб мешаванд",   "update.phase_error": "Навсозӣ ноком шуд",   "calib.device_unknown": "Ин модел дар devices.json муайян нашудааст."
 }

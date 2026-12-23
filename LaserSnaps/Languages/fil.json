@@ -12,6 +12,7 @@
   "about.license_continue": "Tanggapin at magpatuloy",
   "menu.delete": "Burahin",
   "menu.mouse": "Mga setting",
+  "menu.update": "Update",
   "menu.home": "Home",
   "menu.language": "Wika",
   "menu.exit": "Lumabas",
@@ -267,9 +268,12 @@
   "fx.static": "Static",
   "fx.breath": "Breathing",
   "fx.spectrum": "Spectrum cycle",
+  "fx.wave": "Alon",
   "fx.reactive": "Reactive",
   "speed.slow": "Mabagal",
   "speed.fast": "Mabilis",
+  "osd.macro_running": "Tumatakbo ang macro",
+  "osd.macro_stopped": "Huminto ang macro",
   "settings.osd": "Tagal ng DPI notification",
   "settings.osd_unit": "segundo",
   "settings.osd_pos": "Posisyon ng DPI notification",
@@ -302,5 +306,5 @@
   "calib.finish": "Tapusin at gumawa ng log",
   "calib.close": "Isara",
   "calib.device_known": "Ang modelong ito ay tinukoy sa devices.json.",
-  "calib.device_unknown": "Ang modelong ito ay hindi tinukoy sa devices.json."
+  "settings.updates": "Mga awtomatikong update",   "update.title": "Update ng software",   "update.interval_6h": "Bawat 6 na oras",   "update.interval_12h": "Bawat 12 na oras",   "update.interval_24h": "Bawat 24 na oras",   "update.interval_3d": "Bawat 3 araw",   "update.interval_7d": "Bawat 7 araw",   "update.current": "Naka-install na bersyon: {0}",   "update.available": "Ready na ang update. I-install na ba?",   "update.install": "I-update ngayon",   "update.later": "Kanselahin",   "update.cancel": "Kanselahin",   "update.close": "Isara",   "update.failed": "Nabigo ang update:",   "update.phase_check": "Sinusuri ang mga update",   "update.phase_download": "Dina-download ang package",   "update.phase_verify": "Bine-verify ang package",   "update.phase_extract": "Kinukuha ang mga file",   "update.phase_apply": "Ini-install ang mga file",   "update.phase_error": "Nabigo ang update",   "calib.device_unknown": "Ang modelong ito ay hindi tinukoy sa devices.json."
 }

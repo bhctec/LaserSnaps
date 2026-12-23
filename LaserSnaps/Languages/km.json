@@ -12,6 +12,7 @@
   "about.license_continue": "ទទួលយក និងបន្ត",
   "menu.delete": "លុប",
   "menu.mouse": "ការកំណត់",
+  "menu.update": "បច្ចុប្បន្នភាព",
   "menu.home": "ដើម",
   "menu.language": "ភាសា",
   "menu.exit": "ចាកចេញ",
@@ -267,9 +268,12 @@
   "fx.static": "ថេរ",
   "fx.breath": "ដកដង្ហើម",
   "fx.spectrum": "វដ្តវិសាលគម",
+  "fx.wave": "រលក",
   "fx.reactive": "ប្រតិកម្ម",
   "speed.slow": "យឺត",
   "speed.fast": "លឿន",
+  "osd.macro_running": "ម៉ាក្រូកំពុងដំណើរការ",
+  "osd.macro_stopped": "ម៉ាក្រូឈប់",
   "settings.osd": "រយៈពេលជូនដំណឹង DPI",
   "settings.osd_unit": "វិនាទី",
   "settings.osd_pos": "ទីតាំងជូនដំណឹង DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "បញ្ចប់ និងបង្កើតកំណត់ហេតុ",
   "calib.close": "បិទ",
   "calib.device_known": "ម៉ូដែលនេះត្រូវបានកំណត់ក្នុង devices.json។",
-  "calib.device_unknown": "ម៉ូដែលនេះមិនត្រូវបានកំណត់ក្នុង devices.jsonទេ។"
+  "settings.updates": "ការធ្វើបច្ចុប្បន្នភាពស្វ័យប្រវត្តិ",   "update.title": "បច្ចុប្បន្នភាពកម្មវិធី",   "update.interval_6h": "រៀងរាល់ 6 ម៉ោង",   "update.interval_12h": "រៀងរាល់ 12 ម៉ោង",   "update.interval_24h": "រៀងរាល់ 24 ម៉ោង",   "update.interval_3d": "រៀងរាល់ 3 ថ្ងៃ",   "update.interval_7d": "រៀងរាល់ 7 ថ្ងៃ",   "update.current": "កំណែដែលបានដំឡើង: {0}",   "update.available": "បច្ចុប្បន្នភាពរួចរាល់ហើយ។ ដំឡើងឥឡូវនេះ?",   "update.install": "ធ្វើបច្ចុប្បន្នភាពឥឡូវនេះ",   "update.later": "បោះបង់",   "update.cancel": "បោះបង់",   "update.close": "បិទ",   "update.failed": "ការធ្វើបច្ចុប្បន្នភាពបរាជ័យ:",   "update.phase_check": "កំពុងពិនិត្យបច្ចុប្បន្នភាព",   "update.phase_download": "កំពុងទាញយកកញ្ចប់",   "update.phase_verify": "កំពុងផ្ទៀងផ្ទាត់កញ្ចប់",   "update.phase_extract": "កំពុងពន្លាឯកសារ",   "update.phase_apply": "កំពុងដំឡើងឯកសារ",   "update.phase_error": "ការធ្វើបច្ចុប្បន្នភាពបរាជ័យ",   "calib.device_unknown": "ម៉ូដែលនេះមិនត្រូវបានកំណត់ក្នុង devices.jsonទេ។"
 }

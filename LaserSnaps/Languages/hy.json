@@ -12,6 +12,7 @@
   "about.license_continue": "Ընդունել և շարունակել",
   "menu.delete": "Ջնջել",
   "menu.mouse": "Կարգավորումներ",
+  "menu.update": "Թարմացում",
   "menu.home": "Գլխավոր էջ",
   "menu.language": "Լեզու",
   "menu.exit": "Դուրս գալ",
@@ -267,9 +268,12 @@
   "fx.static": "Ստատիկ",
   "fx.breath": "Շնչառություն",
   "fx.spectrum": "Սպեկտրի ցիկլ",
+  "fx.wave": "Ալիք",
   "fx.reactive": "Ռեակտիվ",
   "speed.slow": "Դանդաղ",
   "speed.fast": "Արագ",
+  "osd.macro_running": "Մակրոն աշխատում է",
+  "osd.macro_stopped": "Մակրոն կանգնեց",
   "settings.osd": "DPI ծանուցման տևողություն",
   "settings.osd_unit": "վայրկյան",
   "settings.osd_pos": "DPI ծանուցման դիրք",
@@ -302,5 +306,5 @@
   "calib.finish": "Ավարտել և ստեղծել մատյան",
   "calib.close": "Փակել",
   "calib.device_known": "Այս մոդելը սահմանված է devices.json-ում։",
-  "calib.device_unknown": "Այս մոդելը սահմանված չէ devices.json-ում։"
+  "settings.updates": "Ավտոմատ թարմացումներ",   "update.title": "Ծրագրի թարմացում",   "update.interval_6h": "Ամեն 6 ժամը",   "update.interval_12h": "Ամեն 12 ժամը",   "update.interval_24h": "Ամեն 24 ժամը",   "update.interval_3d": "Ամեն 3 օրը",   "update.interval_7d": "Ամեն 7 օրը",   "update.current": "Տեղադրված տարբերակը՝ {0}",   "update.available": "Թարմացումը պատրաստ է։ Տեղադրե՞լ հիմա։",   "update.install": "Թարմացնել հիմա",   "update.later": "Չեղարկել",   "update.cancel": "Չեղարկել",   "update.close": "Փակել",   "update.failed": "Թարմացումը ձախողվեց՝",   "update.phase_check": "Ստուգվում են թարմացումները",   "update.phase_download": "Ներբեռնվում է փաթեթը",   "update.phase_verify": "Ստուգվում է փաթեթը",   "update.phase_extract": "Քաղվում են ֆայլերը",   "update.phase_apply": "Տեղադրվում են ֆայլերը",   "update.phase_error": "Թարմացումը ձախողվեց",   "calib.device_unknown": "Այս մոդելը սահմանված չէ devices.json-ում։"
 }

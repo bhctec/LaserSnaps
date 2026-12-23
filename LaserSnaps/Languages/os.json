@@ -12,6 +12,7 @@
   "about.license_continue": "Бакæс æмæ дарддæр",
   "menu.delete": "Схафын",
   "menu.mouse": "Иуагъдтæ",
+  "menu.update": "Ногдзинад",
   "menu.home": "Сæйраг",
   "menu.language": "Æвзаг",
   "menu.exit": "Рацæуын",
@@ -267,9 +268,12 @@
   "fx.static": "Статикон",
   "fx.breath": "Улæфт",
   "fx.spectrum": "Спектры цикл",
+  "fx.wave": "Уылӕн",
   "fx.reactive": "Реактивон",
   "speed.slow": "Сабыр",
   "speed.fast": "Тагъд",
+  "osd.macro_running": "Макро кусы",
+  "osd.macro_stopped": "Макро сӕрӕй сӕвӕрд",
   "settings.osd": "DPI хъусынгæнæны дæргъ",
   "settings.osd_unit": "секундтæ",
   "settings.osd_pos": "DPI хъусынгæнæны бынат",
@@ -302,5 +306,5 @@
   "calib.finish": "Æххæст кæнын æмæ лог саразын",
   "calib.close": "Сæхгæнын",
   "calib.device_known": "Ацы модель сбæрæггонд у devices.json-ы.",
-  "calib.device_unknown": "Ацы модель нæ сбæрæггонд у devices.json-ы."
+  "settings.updates": "Автоматон ногдзинадтӕ",   "update.title": "Программӕйы ногдзинад",   "update.interval_6h": "Алы 6 сахаты",   "update.interval_12h": "Алы 12 сахаты",   "update.interval_24h": "Алы 24 сахаты",   "update.interval_3d": "Алы 3 боны",   "update.interval_7d": "Алы 7 боны",   "update.current": "Ӕвӕрд верси: {0}",   "update.available": "Ногдзинад цæттæ у. Ныр ӕвӕрӕм?",   "update.install": "Ныр ног кӕн",   "update.later": "Аиуварс кӕн",   "update.cancel": "Аиуварс кӕн",   "update.close": "Сӕхгӕн",   "update.failed": "Ногдзинад нӕ рауад:",   "update.phase_check": "Ногдзинадтӕ сгӕр кӕнынц",   "update.phase_download": "Пакет ӕввахс кӕнынц",   "update.phase_verify": "Пакет бӕрӕг кӕнынц",   "update.phase_extract": "Файлтӕ ракӕнынц",   "update.phase_apply": "Файлтӕ ӕвӕрынц",   "update.phase_error": "Ногдзинад нӕ рауад",   "calib.device_unknown": "Ацы модель нæ сбæрæггонд у devices.json-ы."
 }

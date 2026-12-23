@@ -12,6 +12,7 @@
   "about.license_continue": "ยอมรับและดำเนินการต่อ",
   "menu.delete": "ลบ",
   "menu.mouse": "การตั้งค่า",
+  "menu.update": "อัปเดต",
   "menu.home": "หน้าหลัก",
   "menu.language": "ภาษา",
   "menu.exit": "ออก",
@@ -267,9 +268,12 @@
   "fx.static": "คงที่",
   "fx.breath": "หายใจ",
   "fx.spectrum": "วนสเปกตรัม",
+  "fx.wave": "คลื่น",
   "fx.reactive": "ตอบสนอง",
   "speed.slow": "ช้า",
   "speed.fast": "เร็ว",
+  "osd.macro_running": "กำลังเรียกใช้มาโคร",
+  "osd.macro_stopped": "มาโครหยุดแล้ว",
   "settings.osd": "ระยะเวลาการแจ้งเตือน DPI",
   "settings.osd_unit": "วินาที",
   "settings.osd_pos": "ตำแหน่งการแจ้งเตือน DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "เสร็จสิ้นและสร้างบันทึก",
   "calib.close": "ปิด",
   "calib.device_known": "รุ่นนี้กำหนดไว้ใน devices.json",
-  "calib.device_unknown": "รุ่นนี้ไม่ได้กำหนดไว้ใน devices.json"
+  "settings.updates": "อัปเดตอัตโนมัติ",   "update.title": "อัปเดตซอฟต์แวร์",   "update.interval_6h": "ทุก 6 ชั่วโมง",   "update.interval_12h": "ทุก 12 ชั่วโมง",   "update.interval_24h": "ทุก 24 ชั่วโมง",   "update.interval_3d": "ทุก 3 วัน",   "update.interval_7d": "ทุก 7 วัน",   "update.current": "เวอร์ชันที่ติดตั้ง: {0}",   "update.available": "อัปเดตพร้อมแล้ว ติดตั้งตอนนี้หรือไม่",   "update.install": "อัปเดตตอนนี้",   "update.later": "ยกเลิก",   "update.cancel": "ยกเลิก",   "update.close": "ปิด",   "update.failed": "อัปเดตล้มเหลว:",   "update.phase_check": "กำลังตรวจสอบอัปเดต",   "update.phase_download": "กำลังดาวน์โหลดแพ็กเกจ",   "update.phase_verify": "กำลังตรวจสอบแพ็กเกจ",   "update.phase_extract": "กำลังแตกไฟล์",   "update.phase_apply": "กำลังติดตั้งไฟล์",   "update.phase_error": "อัปเดตล้มเหลว",   "calib.device_unknown": "รุ่นนี้ไม่ได้กำหนดไว้ใน devices.json"
 }

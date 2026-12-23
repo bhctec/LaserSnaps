@@ -12,6 +12,7 @@
   "about.license_continue": "Yemukela bese uyachubeka",
   "menu.delete": "Susa",
   "menu.mouse": "Tilungiselelo",
+  "menu.update": "Tichumanisi",
   "menu.home": "Ekhaya",
   "menu.language": "Lulwimi",
   "menu.exit": "Phuma",
@@ -267,9 +268,12 @@
   "fx.static": "Kumile",
   "fx.breath": "Kuphefumula",
   "fx.spectrum": "Umjikeleto we-spectrum",
+  "fx.wave": "Ligagasi",
   "fx.reactive": "Kusabelako",
   "speed.slow": "Kancane",
   "speed.fast": "Ngekushesha",
+  "osd.macro_running": "Imakro iyagijima",
+  "osd.macro_stopped": "Imakro imile",
   "settings.osd": "Sikhatsi sesaziso se-DPI",
   "settings.osd_unit": "imizuzwana",
   "settings.osd_pos": "Indzawo yesaziso se-DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Cedza bese udala ilogi",
   "calib.close": "Vala",
   "calib.device_known": "Leli modeli lichaziwe ku-devices.json.",
-  "calib.device_unknown": "Leli modeli alichazwanga ku-devices.json."
+  "settings.updates": "Tichumanisi letizenzekelako",   "update.title": "Tichumanisi te-software",   "update.interval_6h": "Ngemva kwemahora la-6",   "update.interval_12h": "Ngemva kwemahora la-12",   "update.interval_24h": "Ngemva kwemahora la-24",   "update.interval_3d": "Ngemva kwemalanga la-3",   "update.interval_7d": "Ngemva kwemalanga la-7",   "update.current": "Ingucu lesifakiwe: {0}",   "update.available": "Tichumanisi setilungele. Faka nyalo?",   "update.install": "Chumanisa nyalo",   "update.later": "Khansela",   "update.cancel": "Khansela",   "update.close": "Vala",   "update.failed": "Kuchumanisa kwehlulekile:",   "update.phase_check": "Kubhekwa tichumanisi",   "update.phase_download": "Kulayishwa liphakethe",   "update.phase_verify": "Kuqinisekiswa liphakethe",   "update.phase_extract": "Kukhiciwa tifayela",   "update.phase_apply": "Kufakwa tifayela",   "update.phase_error": "Kuchumanisa kwehlulekile",   "calib.device_unknown": "Leli modeli alichazwanga ku-devices.json."
 }

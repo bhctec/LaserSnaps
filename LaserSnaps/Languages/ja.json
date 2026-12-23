@@ -12,6 +12,7 @@
   "about.license_continue": "同意して続行",
   "menu.delete": "削除",
   "menu.mouse": "設定",
+  "menu.update": "更新",
   "menu.home": "ホーム",
   "menu.language": "言語",
   "menu.exit": "終了",
@@ -267,9 +268,12 @@
   "fx.static": "静的",
   "fx.breath": "ブリージング",
   "fx.spectrum": "スペクトラム サイクル",
+  "fx.wave": "波形",
   "fx.reactive": "リアクティブ",
   "speed.slow": "低速",
   "speed.fast": "高速",
+  "osd.macro_running": "マクロ実行中",
+  "osd.macro_stopped": "マクロ停止",
   "settings.osd": "DPI 通知の表示時間",
   "settings.osd_unit": "秒",
   "settings.osd_pos": "DPI 通知の位置",
@@ -302,5 +306,5 @@
   "calib.finish": "終了してログを作成",
   "calib.close": "閉じる",
   "calib.device_known": "このモデルは devices.json で定義されています。",
-  "calib.device_unknown": "このモデルは devices.json で定義されていません。"
+  "settings.updates": "自動更新",   "update.title": "ソフトウェアの更新",   "update.interval_6h": "6 時間ごと",   "update.interval_12h": "12 時間ごと",   "update.interval_24h": "24 時間ごと",   "update.interval_3d": "3 日ごと",   "update.interval_7d": "7 日ごと",   "update.current": "インストール済みのバージョン: {0}",   "update.available": "更新の準備ができました。今すぐインストールしますか？",   "update.install": "今すぐ更新",   "update.later": "キャンセル",   "update.cancel": "キャンセル",   "update.close": "閉じる",   "update.failed": "更新に失敗しました:",   "update.phase_check": "更新を確認しています",   "update.phase_download": "パッケージをダウンロードしています",   "update.phase_verify": "パッケージを検証しています",   "update.phase_extract": "ファイルを展開しています",   "update.phase_apply": "ファイルをインストールしています",   "update.phase_error": "更新に失敗しました",   "calib.device_unknown": "このモデルは devices.json で定義されていません。"
 }

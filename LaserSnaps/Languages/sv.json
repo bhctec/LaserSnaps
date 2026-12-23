@@ -12,6 +12,7 @@
   "about.license_continue": "Acceptera och fortsätt",
   "menu.delete": "Ta bort",
   "menu.mouse": "Inställningar",
+  "menu.update": "Uppdatering",
   "menu.home": "Start",
   "menu.language": "Språk",
   "menu.exit": "Avsluta",
@@ -267,9 +268,12 @@
   "fx.static": "Statisk",
   "fx.breath": "Andning",
   "fx.spectrum": "Spektrumcykel",
+  "fx.wave": "Våg",
   "fx.reactive": "Reaktiv",
   "speed.slow": "Långsam",
   "speed.fast": "Snabb",
+  "osd.macro_running": "Makro körs",
+  "osd.macro_stopped": "Makro stoppat",
   "settings.osd": "Visningstid för DPI-avisering",
   "settings.osd_unit": "sekunder",
   "settings.osd_pos": "Placering av DPI-avisering",
@@ -302,5 +306,5 @@
   "calib.finish": "Slutför och skapa logg",
   "calib.close": "Stäng",
   "calib.device_known": "Den här modellen är definierad i devices.json.",
-  "calib.device_unknown": "Den här modellen är inte definierad i devices.json."
+  "settings.updates": "Automatiska uppdateringar",   "update.title": "Programuppdatering",   "update.interval_6h": "Var 6:e timme",   "update.interval_12h": "Var 12:e timme",   "update.interval_24h": "Var 24:e timme",   "update.interval_3d": "Var 3:e dag",   "update.interval_7d": "Var 7:e dag",   "update.current": "Installerad version: {0}",   "update.available": "Uppdateringen är klar. Installera nu?",   "update.install": "Uppdatera nu",   "update.later": "Avbryt",   "update.cancel": "Avbryt",   "update.close": "Stäng",   "update.failed": "Uppdateringen misslyckades:",   "update.phase_check": "Söker efter uppdateringar",   "update.phase_download": "Hämtar paketet",   "update.phase_verify": "Verifierar paketet",   "update.phase_extract": "Packar upp filer",   "update.phase_apply": "Installerar filer",   "update.phase_error": "Uppdateringen misslyckades",   "calib.device_unknown": "Den här modellen är inte definierad i devices.json."
 }

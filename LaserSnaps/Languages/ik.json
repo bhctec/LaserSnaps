@@ -12,6 +12,7 @@
   "about.license_continue": "Piqatigigiñ suli aŋaluaqtuq",
   "menu.delete": "Delete",
   "menu.mouse": "Naunŋuŋni",
+  "menu.update": "Nutaqqivik",
   "menu.home": "Aŋalguuq",
   "menu.language": "Uqaġniq",
   "menu.exit": "Aniñ",
@@ -267,9 +268,12 @@
   "fx.static": "Aŋnaġitchuq",
   "fx.breath": "Anġaġniq",
   "fx.spectrum": "Aġnam qunġaġniq",
+  "fx.wave": "Maliġï",
   "fx.reactive": "Tukkuġniq",
   "speed.slow": "Sukkaḷlaŋitchuq",
   "speed.fast": "Sukkaqtuq",
+  "osd.macro_running": "Makro aqtuaqtuq",
+  "osd.macro_stopped": "Makro unittuq",
   "settings.osd": "DPI iḷisimautaa qaŋa",
   "settings.osd_unit": "sikunnit",
   "settings.osd_pos": "DPI iḷisimautaa ini",
@@ -302,5 +306,5 @@
   "calib.finish": "Aŋaluguk suli allaaq sanaġuk",
   "calib.close": "Matuiguk",
   "calib.device_known": "Una maligaaq devices.json iḷuani naunaqtuq.",
-  "calib.device_unknown": "Una maligaaq devices.json iḷuani naunaŋitchuq."
+  "settings.updates": "Nutaqqavik atuqtuuraq",   "update.title": "Atuqtuuraq nutaqqivik",   "update.interval_6h": "Iglu 6 uvlu",   "update.interval_12h": "Iglu 12 uvlu",   "update.interval_24h": "Iglu 24 uvlu",   "update.interval_3d": "Iglu 3 uvluq",   "update.interval_7d": "Iglu 7 uvluq",   "update.current": "Atuqtaqaq niqipkaq: {0}",   "update.available": "Nutaqqivik ittuq. Nutaaqaiġit?",   "update.install": "Nutaqqiġit",   "update.later": "Aŋulaaġit",   "update.cancel": "Aŋulaaġit",   "update.close": "Matumik",   "update.failed": "Nutaqqivik aŋuqtuq:",   "update.phase_check": "Nutaqqivik niġḷaaqtuq",   "update.phase_download": "Pakki aatchuqtuq",   "update.phase_verify": "Pakki iḷisimaaqtuq",   "update.phase_extract": "Faillat aatchuqtuat",   "update.phase_apply": "Faillat nutaqqiviat",   "update.phase_error": "Nutaqqivik aŋuqtuq",   "calib.device_unknown": "Una maligaaq devices.json iḷuani naunaŋitchuq."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Dawaton ug padayonon",
   "menu.delete": "Papason",
   "menu.mouse": "Mga Setting",
+  "menu.update": "Update",
   "menu.home": "Home",
   "menu.language": "Pinulongan",
   "menu.exit": "Gawas",
@@ -267,9 +268,12 @@
   "fx.static": "Static",
   "fx.breath": "Pagginhawa",
   "fx.spectrum": "Siklo sa spectrum",
+  "fx.wave": "Balod",
   "fx.reactive": "Reactive",
   "speed.slow": "Hinay",
   "speed.fast": "Paspas",
+  "osd.macro_running": "Nagdagan ang macro",
+  "osd.macro_stopped": "Mihunong ang macro",
   "settings.osd": "Gidugayon sa notification sa DPI",
   "settings.osd_unit": "segundo",
   "settings.osd_pos": "Posisyon sa notification sa DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Tapuson ug paghimo og log",
   "calib.close": "Sirado",
   "calib.device_known": "Kini nga modelo gihubit sa devices.json.",
-  "calib.device_unknown": "Kini nga modelo wala gihubit sa devices.json."
+  "settings.updates": "Awtomatikong mga update",   "update.title": "Update sa software",   "update.interval_6h": "Matag 6 ka oras",   "update.interval_12h": "Matag 12 ka oras",   "update.interval_24h": "Matag 24 ka oras",   "update.interval_3d": "Matag 3 ka adlaw",   "update.interval_7d": "Matag 7 ka adlaw",   "update.current": "Na-install nga bersyon: {0}",   "update.available": "Andam na ang update. I-install karon?",   "update.install": "I-update karon",   "update.later": "Kansel",   "update.cancel": "Kansel",   "update.close": "Sirado",   "update.failed": "Napakyas ang update:",   "update.phase_check": "Nagtuon sa mga update",   "update.phase_download": "Nag-download sa pakete",   "update.phase_verify": "Nag-verify sa pakete",   "update.phase_extract": "Nagkuha sa mga file",   "update.phase_apply": "Nag-install sa mga file",   "update.phase_error": "Napakyas ang update",   "calib.device_unknown": "Kini nga modelo wala gihubit sa devices.json."
 }

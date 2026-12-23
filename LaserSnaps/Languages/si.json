@@ -12,6 +12,7 @@
   "about.license_continue": "පිළිගෙන ඉදිරියට යන්න",
   "menu.delete": "මකන්න",
   "menu.mouse": "සැකසීම්",
+  "menu.update": "යාවත්කාලීනය",
   "menu.home": "මුල් පිටුව",
   "menu.language": "භාෂාව",
   "menu.exit": "පිටවන්න",
@@ -267,9 +268,12 @@
   "fx.static": "ස්ථිතික",
   "fx.breath": "හුස්ම",
   "fx.spectrum": "වර්ණාවලි චක්‍රය",
+  "fx.wave": "තරංගය",
   "fx.reactive": "ප්‍රතික්‍රියාශීලී",
   "speed.slow": "මන්දගාමී",
   "speed.fast": "වේගවත්",
+  "osd.macro_running": "මැක්‍රෝ ක්‍රියාත්මක වෙමින්",
+  "osd.macro_stopped": "මැක්‍රෝ නැවතුණි",
   "settings.osd": "DPI දැනුම්දීමේ කාලය",
   "settings.osd_unit": "තත්පර",
   "settings.osd_pos": "DPI දැනුම්දීමේ පිහිටීම",
@@ -302,5 +306,5 @@
   "calib.finish": "අවසන් කර ලොගය සාදන්න",
   "calib.close": "වසන්න",
   "calib.device_known": "මෙම ආකෘතිය devices.json තුළ අර්ථ දක්වා ඇත.",
-  "calib.device_unknown": "මෙම ආකෘතිය devices.json තුළ අර්ථ දක්වා නැත."
+  "settings.updates": "ස්වයංක්‍රීය යාවත්කාලීන",   "update.title": "මෘදුකාංග යාවත්කාලීනය",   "update.interval_6h": "සෑම පැය 6කට වරක්",   "update.interval_12h": "සෑම පැය 12කට වරක්",   "update.interval_24h": "සෑම පැය 24කට වරක්",   "update.interval_3d": "සෑම දින 3කට වරක්",   "update.interval_7d": "සෑම දින 7කට වරක්",   "update.current": "ස්ථාපිත අනුවාදය: {0}",   "update.available": "යාවත්කාලීනය සූදානම්. දැන් ස්ථාපනය කරන්නද?",   "update.install": "දැන් යාවත්කාලීන කරන්න",   "update.later": "අවලංගු කරන්න",   "update.cancel": "අවලංගු කරන්න",   "update.close": "වසන්න",   "update.failed": "යාවත්කාලීනය අසාර්ථක විය:",   "update.phase_check": "යාවත්කාලීන සොයමින්",   "update.phase_download": "පැකේජය බාගනිමින්",   "update.phase_verify": "පැකේජය තහවුරු කරමින්",   "update.phase_extract": "ගොනු වෙන් කරමින්",   "update.phase_apply": "ගොනු ස්ථාපනය කරමින්",   "update.phase_error": "යාවත්කාලීනය අසාර්ථක විය",   "calib.device_unknown": "මෙම ආකෘතිය devices.json තුළ අර්ථ දක්වා නැත."
 }

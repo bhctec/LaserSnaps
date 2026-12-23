@@ -12,6 +12,7 @@
   "about.license_continue": "Degemer ha pesya",
   "menu.delete": "Dilea",
   "menu.mouse": "Settyansow",
+  "menu.update": "Nowedhyans",
   "menu.home": "Tre",
   "menu.language": "Yeth",
   "menu.exit": "Kwytya",
@@ -267,9 +268,12 @@
   "fx.static": "Statek",
   "fx.breath": "Anadla",
   "fx.spectrum": "Trobmenn spektrum",
+  "fx.wave": "Gwagenn",
   "fx.reactive": "Gorthybadow",
   "speed.slow": "Lent",
   "speed.fast": "Skav",
+  "osd.macro_running": "An makro a res",
+  "osd.macro_stopped": "An makro a hedhis",
   "settings.osd": "Hirder gwarnyans DPI",
   "settings.osd_unit": "sekondys",
   "settings.osd_pos": "Le gwarnyans DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Gorfenn ha gwra kovnot",
   "calib.close": "Dege",
   "calib.device_known": "An model ma yw styrys yn devices.json.",
-  "calib.device_unknown": "Ny yw an model ma styrys yn devices.json."
+  "settings.updates": "Nowedhyansow awtomatek",   "update.title": "Nowedhyans medhelweyth",   "update.interval_6h": "Pub 6 our",   "update.interval_12h": "Pub 12 our",   "update.interval_24h": "Pub 24 our",   "update.interval_3d": "Pub 3 dydh",   "update.interval_7d": "Pub 7 dydh",   "update.current": "Versyon ynstallys: {0}",   "update.available": "An nowedhyans yw parys. Ynstallya lemmyn?",   "update.install": "Nowedhi lemmyn",   "update.later": "Dilea",   "update.cancel": "Dilea",   "update.close": "Degea",   "update.failed": "Nowedhyans a fyllis:",   "update.phase_check": "Ow hwilia nowedhyansow",   "update.phase_download": "Ow iskarga an pakk",   "update.phase_verify": "Ow thystyans an pakk",   "update.phase_extract": "Ow tenna fylennow",   "update.phase_apply": "Ow ynstallya fylennow",   "update.phase_error": "Nowedhyans a fyllis",   "calib.device_unknown": "Ny yw an model ma styrys yn devices.json."
 }

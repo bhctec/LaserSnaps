@@ -12,6 +12,7 @@
   "about.license_continue": "Kubali na uendelee",
   "menu.delete": "Futa",
   "menu.mouse": "Mapangilio",
+  "menu.update": "Mabadiliko",
   "menu.home": "Kaya",
   "menu.language": "Lugha",
   "menu.exit": "Lawa",
@@ -267,9 +268,12 @@
   "fx.static": "Tuli",
   "fx.breath": "Kupumua",
   "fx.spectrum": "Mzunguko wa rangi",
+  "fx.wave": "Wimbi",
   "fx.reactive": "Inayoitikia",
   "speed.slow": "Polepole",
   "speed.fast": "Haraka",
+  "osd.macro_running": "Makro inaendesha",
+  "osd.macro_stopped": "Makro imesimama",
   "settings.osd": "Muda wa arifa ya DPI",
   "settings.osd_unit": "sekunde",
   "settings.osd_pos": "Mahali pa arifa ya DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Maliza na unda faili ya kumbukumbu",
   "calib.close": "Funga",
   "calib.device_known": "Modeli hii imefafanuliwa katika devices.json.",
-  "calib.device_unknown": "Modeli hii haijafafanuliwa katika devices.json."
+  "settings.updates": "Mabadiliko ya otomatiki",   "update.title": "Mabadiliko ya softwe",   "update.interval_6h": "Kila masaa 6",   "update.interval_12h": "Kila masaa 12",   "update.interval_24h": "Kila masaa 24",   "update.interval_3d": "Kila siku 3",   "update.interval_7d": "Kila siku 7",   "update.current": "Versio iliyowekwa: {0}",   "update.available": "Mabadiliko yako tayari. Weka sasa?",   "update.install": "Badilisha sasa",   "update.later": "Batilisha",   "update.cancel": "Batilisha",   "update.close": "Funga",   "update.failed": "Mabadiliko yameshindikana:",   "update.phase_check": "Inaangalia mabadiliko",   "update.phase_download": "Inapakua kifurushi",   "update.phase_verify": "Inathibitisha kifurushi",   "update.phase_extract": "Inatoa faili",   "update.phase_apply": "Inaweka faili",   "update.phase_error": "Mabadiliko yameshindikana",   "calib.device_unknown": "Modeli hii haijafafanuliwa katika devices.json."
 }

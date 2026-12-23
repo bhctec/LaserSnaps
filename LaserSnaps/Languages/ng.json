@@ -12,6 +12,7 @@
   "about.license_continue": "Okutambula nokutsikila",
   "menu.delete": "Okudhima",
   "menu.mouse": "Omilandu",
+  "menu.update": "Iinikano",
   "menu.home": "Egumbo",
   "menu.language": "Elaka",
   "menu.exit": "Okupita mo",
@@ -267,9 +268,12 @@
   "fx.static": "Kwa kalama",
   "fx.breath": "Okufuula",
   "fx.spectrum": "Ondjilipaleke yomilalo",
+  "fx.wave": "Efuta",
   "fx.reactive": "Okugalukila",
   "speed.slow": "Kanona",
   "speed.fast": "Omupyi",
+  "osd.macro_running": "Makro ota enene",
+  "osd.macro_stopped": "Makro oma",
   "settings.osd": "Ethimbo lyondjiviso yoDPI",
   "settings.osd_unit": "iisekondi",
   "settings.osd_pos": "Omukunda gwondjiviso yoDPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Manitha notunga enyolo",
   "calib.close": "Okudhita",
   "calib.device_known": "Omutipo nguka ogu hololwa mudevices.json.",
-  "calib.device_unknown": "Omutipo nguka kagu hololwa mudevices.json."
+  "settings.updates": "Iinikano yotango",   "update.title": "Iinikano yo software",   "update.interval_6h": "Oka 6 keshe",   "update.interval_12h": "Oka 12 keshe",   "update.interval_24h": "Oka 24 keshe",   "update.interval_3d": "Efiku 3 keshe",   "update.interval_7d": "Efiku 7 keshe",   "update.current": "Ombika yokutula: {0}",   "update.available": "Iinikano oyi li. Tula ngashingeyi?",   "update.install": "Iinika ngashingeyi",   "update.later": "Ethini",   "update.cancel": "Ethini",   "update.close": "Makitha",   "update.failed": "Iinikano ina li:",   "update.phase_check": "Ota konakona iinikano",   "update.phase_download": "Ota kufa pakete",   "update.phase_verify": "Ota makitha pakete",   "update.phase_extract": "Ota kufa omafayili",   "update.phase_apply": "Ota tula omafayili",   "update.phase_error": "Iinikano ina li",   "calib.device_unknown": "Omutipo nguka kagu hololwa mudevices.json."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Иаара иацҵатәуп",
   "menu.delete": "Ианыхтәуп",
   "menu.mouse": "Анапҟьашьа",
+  "menu.update": "Аҿыцра",
   "menu.home": "Ашытах",
   "menu.language": "Абызшәа",
   "menu.exit": "Ассра",
@@ -267,9 +268,12 @@
   "fx.static": "Иаҟәыҭу",
   "fx.breath": "Аԥсыԥгара",
   "fx.spectrum": "Аспектр ацикл",
+  "fx.wave": "Аҵъа",
   "fx.reactive": "Иареагиау",
   "speed.slow": "Иласу",
   "speed.fast": "Ирласны",
+  "osd.macro_running": "Амакро аҵоуп",
+  "osd.macro_stopped": "Амакро аанкылоуп",
   "settings.osd": "DPI адырра аамҭа",
   "settings.osd_unit": "асекунд",
   "settings.osd_pos": "DPI адырра аҭыԥ",
@@ -302,5 +306,5 @@
   "calib.finish": "Иаҵа анаҩс алог аԥҵара",
   "calib.close": "Аркра",
   "calib.device_known": "Ари амодель devices.json аҟны иаԥшьаауп.",
-  "calib.device_unknown": "Ари амодель devices.json аҟны иаԥшьааӡам."
+  "settings.updates": "Автоматтә рҿыцрақәа",   "update.title": "Апрограмма рҿыцра",   "update.interval_6h": "6 сааҭк ала",   "update.interval_12h": "12 сааҭк ала",   "update.interval_24h": "24 сааҭк ала",   "update.interval_3d": "3 мш ала",   "update.interval_7d": "7 мш ала",   "update.current": "Ишҭырҵәаз версиа: {0}",   "update.available": "Аҿыцра иҧшуеит. Иацышҭырҵәоума?",   "update.install": "Иацырҿыц",   "update.later": "Аҭыхра",   "update.cancel": "Аҭыхра",   "update.close": "Аркра",   "update.failed": "Аҭыҧра алымшеит:",   "update.phase_check": "Аҭыҧрақәа шьаҭас иаҵоуп",   "update.phase_download": "Апакет аҭыҧуеит",   "update.phase_verify": "Апакет шьаҭас иаҵоуп",   "update.phase_extract": "Афаилқәа ргылоуп",   "update.phase_apply": "Афаилқәа шҭырҵәоуп",   "update.phase_error": "Аҭыҧра алымшеит",   "calib.device_unknown": "Ари амодель devices.json аҟны иаԥшьааӡам."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Nõustu ja jätka",
   "menu.delete": "Kustuta",
   "menu.mouse": "Seaded",
+  "menu.update": "Värskendus",
   "menu.home": "Avaleht",
   "menu.language": "Keel",
   "menu.exit": "Välju",
@@ -267,9 +268,12 @@
   "fx.static": "Staatiline",
   "fx.breath": "Hingamine",
   "fx.spectrum": "Spektri tsükkel",
+  "fx.wave": "Laine",
   "fx.reactive": "Reaktiivne",
   "speed.slow": "Aeglane",
   "speed.fast": "Kiire",
+  "osd.macro_running": "Makro töötab",
+  "osd.macro_stopped": "Makro peatatud",
   "settings.osd": "DPI teate kestus",
   "settings.osd_unit": "sekundit",
   "settings.osd_pos": "DPI teate asukoht",
@@ -302,5 +306,5 @@
   "calib.finish": "Lõpeta ja loo logi",
   "calib.close": "Sulge",
   "calib.device_known": "See mudel on määratletud failis devices.json.",
-  "calib.device_unknown": "Seda mudelit ei ole failis devices.json määratletud."
+  "settings.updates": "Automaatsed värskendused",   "update.title": "Tarkvara värskendus",   "update.interval_6h": "Iga 6 tunni järel",   "update.interval_12h": "Iga 12 tunni järel",   "update.interval_24h": "Iga 24 tunni järel",   "update.interval_3d": "Iga 3 päeva järel",   "update.interval_7d": "Iga 7 päeva järel",   "update.current": "Installitud versioon: {0}",   "update.available": "Värskendus on valmis. Kas installida kohe?",   "update.install": "Värskenda kohe",   "update.later": "Loobu",   "update.cancel": "Loobu",   "update.close": "Sulge",   "update.failed": "Värskendamine ebaõnnestus:",   "update.phase_check": "Värskenduste otsimine",   "update.phase_download": "Paketi allalaadimine",   "update.phase_verify": "Paketi kontrollimine",   "update.phase_extract": "Failide lahtipakkimine",   "update.phase_apply": "Failide installimine",   "update.phase_error": "Värskendamine ebaõnnestus",   "calib.device_unknown": "Seda mudelit ei ole failis devices.json määratletud."
 }

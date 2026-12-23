@@ -12,6 +12,7 @@
   "about.license_continue": "Sprejmi in nadaljuj",
   "menu.delete": "Izbriši",
   "menu.mouse": "Nastavitve",
+  "menu.update": "Posodobitev",
   "menu.home": "Domov",
   "menu.language": "Jezik",
   "menu.exit": "Izhod",
@@ -267,9 +268,12 @@
   "fx.static": "Statično",
   "fx.breath": "Dihanje",
   "fx.spectrum": "Ciklični spekter",
+  "fx.wave": "Val",
   "fx.reactive": "Odzivno",
   "speed.slow": "Počasi",
   "speed.fast": "Hitro",
+  "osd.macro_running": "Makro se izvaja",
+  "osd.macro_stopped": "Makro se je ustavil",
   "settings.osd": "Trajanje obvestila DPI",
   "settings.osd_unit": "sekund",
   "settings.osd_pos": "Položaj obvestila DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Dokončaj in ustvari dnevnik",
   "calib.close": "Zapri",
   "calib.device_known": "Ta model je opredeljen v devices.json.",
-  "calib.device_unknown": "Ta model ni opredeljen v devices.json."
+  "settings.updates": "Samodejne posodobitve",   "update.title": "Posodobitev programske opreme",   "update.interval_6h": "Vsakih 6 ur",   "update.interval_12h": "Vsakih 12 ur",   "update.interval_24h": "Vsakih 24 ur",   "update.interval_3d": "Vsake 3 dni",   "update.interval_7d": "Vsakih 7 dni",   "update.current": "Nameščena različica: {0}",   "update.available": "Posodobitev je pripravljena. Namesti zdaj?",   "update.install": "Posodobi zdaj",   "update.later": "Prekliči",   "update.cancel": "Prekliči",   "update.close": "Zapri",   "update.failed": "Posodobitev ni uspela:",   "update.phase_check": "Preverjanje posodobitev",   "update.phase_download": "Prenašanje paketa",   "update.phase_verify": "Preverjanje paketa",   "update.phase_extract": "Razširjanje datotek",   "update.phase_apply": "Nameščanje datotek",   "update.phase_error": "Posodobitev ni uspela",   "calib.device_unknown": "Ta model ni opredeljen v devices.json."
 }

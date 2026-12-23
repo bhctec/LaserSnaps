@@ -12,6 +12,7 @@
   "about.license_continue": "Qabul et ve devam et",
   "menu.delete": "Sil",
   "menu.mouse": "Ayarlar",
+  "menu.update": "Yañartuv",
   "menu.home": "Baş saife",
   "menu.language": "Til",
   "menu.exit": "Çıqış",
@@ -267,9 +268,12 @@
   "fx.static": "Sabit",
   "fx.breath": "Nefes",
   "fx.spectrum": "Spektrum devri",
+  "fx.wave": "Dalğa",
   "fx.reactive": "Tepkisel",
   "speed.slow": "Yavaş",
   "speed.fast": "Tez",
+  "osd.macro_running": "Makro işley",
+  "osd.macro_stopped": "Makro toqtadı",
   "settings.osd": "DPI bildirüviniñ müddeti",
   "settings.osd_unit": "saniye",
   "settings.osd_pos": "DPI bildirüviniñ yeri",
@@ -302,5 +306,5 @@
   "calib.finish": "Bitir ve log yarat",
   "calib.close": "Qapat",
   "calib.device_known": "Bu model devices.json içinde tarif etilgen.",
-  "calib.device_unknown": "Bu model devices.json içinde tarif etilmegen."
+  "settings.updates": "Avtomatik yañartuvlar",   "update.title": "Programma yañartuvı",   "update.interval_6h": "Er 6 saatte",   "update.interval_12h": "Er 12 saatte",   "update.interval_24h": "Er 24 saatte",   "update.interval_3d": "Er 3 kün",   "update.interval_7d": "Er 7 kün",   "update.current": "Qurulğan versiya: {0}",   "update.available": "Yañartuv azır. Şimdi qurulsun mı?",   "update.install": "Şimdi yañart",   "update.later": "Lâğu etme",   "update.cancel": "Lâğu etme",   "update.close": "Qapamaq",   "update.failed": "Yañartuv olmadı:",   "update.phase_check": "Yañartuvlar teşkerile",   "update.phase_download": "Paket yüklenile",   "update.phase_verify": "Paket teşkerile",   "update.phase_extract": "Fayllar çıqarıla",   "update.phase_apply": "Fayllar qurula",   "update.phase_error": "Yañartuv olmadı",   "calib.device_unknown": "Bu model devices.json içinde tarif etilmegen."
 }

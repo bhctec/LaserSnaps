@@ -12,6 +12,7 @@
   "about.license_continue": "Қабылдау және жалғастыру",
   "menu.delete": "Жою",
   "menu.mouse": "Параметрлер",
+  "menu.update": "Жаңарту",
   "menu.home": "Басты бет",
   "menu.language": "Тіл",
   "menu.exit": "Шығу",
@@ -267,9 +268,12 @@
   "fx.static": "Статикалық",
   "fx.breath": "Тыныс алу",
   "fx.spectrum": "Спектр циклі",
+  "fx.wave": "Толқын",
   "fx.reactive": "Реактивті",
   "speed.slow": "Баяу",
   "speed.fast": "Жылдам",
+  "osd.macro_running": "Макрос орындалуда",
+  "osd.macro_stopped": "Макрос тоқтатылды",
   "settings.osd": "DPI хабарламасының ұзақтығы",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "DPI хабарламасының орны",
@@ -302,5 +306,5 @@
   "calib.finish": "Аяқтау және журнал жасау",
   "calib.close": "Жабу",
   "calib.device_known": "Бұл модель devices.json ішінде анықталған.",
-  "calib.device_unknown": "Бұл модель devices.json ішінде анықталмаған."
+  "settings.updates": "Автоматты жаңартулар",   "update.title": "Бағдарламаны жаңарту",   "update.interval_6h": "Әр 6 сағат сайын",   "update.interval_12h": "Әр 12 сағат сайын",   "update.interval_24h": "Әр 24 сағат сайын",   "update.interval_3d": "Әр 3 күн сайын",   "update.interval_7d": "Әр 7 күн сайын",   "update.current": "Орнатылған нұсқа: {0}",   "update.available": "Жаңарту дайын. Қазір орнатылсын ба?",   "update.install": "Қазір жаңарту",   "update.later": "Бас тарту",   "update.cancel": "Бас тарту",   "update.close": "Жабу",   "update.failed": "Жаңарту сәтсіз аяқталды:",   "update.phase_check": "Жаңартулар тексерілуде",   "update.phase_download": "Пакет жүктелуде",   "update.phase_verify": "Пакет тексерілуде",   "update.phase_extract": "Файлдар шығарылуда",   "update.phase_apply": "Файлдар орнатылуда",   "update.phase_error": "Жаңарту сәтсіз аяқталды",   "calib.device_unknown": "Бұл модель devices.json ішінде анықталмаған."
 }

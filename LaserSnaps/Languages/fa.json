@@ -12,6 +12,7 @@
   "about.license_continue": "پذیرش و ادامه",
   "menu.delete": "حذف",
   "menu.mouse": "تنظیمات",
+  "menu.update": "به‌روزرسانی",
   "menu.home": "خانه",
   "menu.language": "زبان",
   "menu.exit": "خروج",
@@ -267,9 +268,12 @@
   "fx.static": "ثابت",
   "fx.breath": "تنفس",
   "fx.spectrum": "چرخه طیف",
+  "fx.wave": "موج",
   "fx.reactive": "واکنشی",
   "speed.slow": "کند",
   "speed.fast": "تند",
+  "osd.macro_running": "ماکرو در حال اجراست",
+  "osd.macro_stopped": "ماکرو متوقف شد",
   "settings.osd": "مدت اعلان DPI",
   "settings.osd_unit": "ثانیه",
   "settings.osd_pos": "موقعیت اعلان DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "پایان و ایجاد گزارش",
   "calib.close": "بستن",
   "calib.device_known": "این مدل در devices.json تعریف شده است.",
-  "calib.device_unknown": "این مدل در devices.json تعریف نشده است."
+  "settings.updates": "به‌روزرسانی‌های خودکار",   "update.title": "به‌روزرسانی نرم‌افزار",   "update.interval_6h": "هر ۶ ساعت",   "update.interval_12h": "هر ۱۲ ساعت",   "update.interval_24h": "هر ۲۴ ساعت",   "update.interval_3d": "هر ۳ روز",   "update.interval_7d": "هر ۷ روز",   "update.current": "نسخه نصب‌شده: {0}",   "update.available": "به‌روزرسانی آماده است. اکنون نصب شود؟",   "update.install": "اکنون به‌روزرسانی کن",   "update.later": "لغو",   "update.cancel": "لغو",   "update.close": "بستن",   "update.failed": "به‌روزرسانی ناموفق:",   "update.phase_check": "در حال بررسی به‌روزرسانی‌ها",   "update.phase_download": "در حال دانلود بسته",   "update.phase_verify": "در حال بررسی بسته",   "update.phase_extract": "در حال استخراج فایل‌ها",   "update.phase_apply": "در حال نصب فایل‌ها",   "update.phase_error": "به‌روزرسانی ناموفق",   "calib.device_unknown": "این مدل در devices.json تعریف نشده است."
 }

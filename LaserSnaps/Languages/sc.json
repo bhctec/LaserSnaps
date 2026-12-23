@@ -12,6 +12,7 @@
   "about.license_continue": "Acheta e sighi",
   "menu.delete": "Cantzella",
   "menu.mouse": "Impostatziones",
+  "menu.update": "Agiornamentu",
   "menu.home": "Pàgina printzipale",
   "menu.language": "Limba",
   "menu.exit": "Bessida",
@@ -267,9 +268,12 @@
   "fx.static": "Fissu",
   "fx.breath": "Respiru",
   "fx.spectrum": "Ciclu de ispetru",
+  "fx.wave": "Onda",
   "fx.reactive": "Reativu",
   "speed.slow": "Lentu",
   "speed.fast": "Lestru",
+  "osd.macro_running": "Sa macro est in esecutzione",
+  "osd.macro_stopped": "Sa macro est firmada",
   "settings.osd": "Durata de sa notìfica de DPI",
   "settings.osd_unit": "segundos",
   "settings.osd_pos": "Positzione de sa notìfica de DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Acaba e crea su registru",
   "calib.close": "Serra",
   "calib.device_known": "Custu modellu est definidu in devices.json.",
-  "calib.device_unknown": "Custu modellu non est definidu in devices.json."
+  "settings.updates": "Agiornamentos automàticos",   "update.title": "Agiornamentu de su software",   "update.interval_6h": "Ogni 6 oras",   "update.interval_12h": "Ogni 12 oras",   "update.interval_24h": "Ogni 24 oras",   "update.interval_3d": "Ogni 3 dies",   "update.interval_7d": "Ogni 7 dies",   "update.current": "Versione installada: {0}",   "update.available": "S'agiornamentu est prontu. Installare como?",   "update.install": "Agiorna como",   "update.later": "Annulla",   "update.cancel": "Annulla",   "update.close": "Serra",   "update.failed": "S'agiornamentu est fallidu:",   "update.phase_check": "Chirca de agiornamentos",   "update.phase_download": "Iscarrigamentu de su pachete",   "update.phase_verify": "Verìfica de su pachete",   "update.phase_extract": "Estrazione de is archìvios",   "update.phase_apply": "Installatzione de is archìvios",   "update.phase_error": "S'agiornamentu est fallidu",   "calib.device_unknown": "Custu modellu non est definidu in devices.json."
 }

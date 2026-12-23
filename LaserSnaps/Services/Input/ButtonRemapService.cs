@@ -176,7 +176,7 @@ namespace LaserSnaps.Services.Input
         {
             get
             {
-                try { lock (Gate) return _hook != IntPtr.Zero; }
+                try { return Volatile.Read(ref _hook) != IntPtr.Zero; }
                 catch { return false; }
             }
         }
@@ -262,6 +262,7 @@ namespace LaserSnaps.Services.Input
         {
             try
             {
+                try { Thread.CurrentThread.Priority = ThreadPriority.Highest; } catch { }
                 MSG msg;
                 try { PeekMessage(out msg, IntPtr.Zero, 0, 0, PM_NOREMOVE); } catch { }
 
@@ -275,10 +276,7 @@ namespace LaserSnaps.Services.Input
                     hook = SetWindowsHookEx(WH_MOUSE_LL, _proc, mod, 0);
                 }
                 catch { }
-                lock (Gate)
-                {
-                    _hook = hook;
-                }
+                Interlocked.Exchange(ref _hook, hook);
             }
             catch { }
             finally
@@ -300,12 +298,7 @@ namespace LaserSnaps.Services.Input
             catch { }
             finally
             {
-                IntPtr h;
-                lock (Gate)
-                {
-                    h = _hook;
-                    _hook = IntPtr.Zero;
-                }
+                IntPtr h = Interlocked.Exchange(ref _hook, IntPtr.Zero);
                 if (h != IntPtr.Zero) { try { UnhookWindowsHookEx(h); } catch { } }
             }
         }
@@ -323,8 +316,7 @@ namespace LaserSnaps.Services.Input
                 uint tid;
                 lock (Gate)
                 {
-                    h = _hook;
-                    _hook = IntPtr.Zero;
+                    h = Interlocked.Exchange(ref _hook, IntPtr.Zero);
                     t = _hookThread;
                     tid = _hookThreadId;
                     _hookThread = null;
@@ -401,6 +393,15 @@ namespace LaserSnaps.Services.Input
             catch { return false; }
         }
 
+        public static bool IsButtonDown(string button)
+        {
+            try
+            {
+                lock (Gate) { return DownHeld.Contains(button); }
+            }
+            catch { return false; }
+        }
+
         private static IntPtr MouseHookCallback(int code, IntPtr wParam, IntPtr lParam)
         {
             try
@@ -449,6 +450,9 @@ namespace LaserSnaps.Services.Input
                                 {
                                     if (ReleaseDown(button))
                                     {
+                                        string macroAction;
+                                        if (TryGetMacroAction(button, out macroAction))
+                                            MacroTrigger.Release(macroAction);
                                         string released = button;
                                         ThreadPool.QueueUserWorkItem(delegate { RaiseReleased(released); });
                                     }
@@ -462,9 +466,7 @@ namespace LaserSnaps.Services.Input
             catch { }
             try
             {
-                IntPtr h;
-                lock (Gate) { h = _hook; }
-                return CallNextHookEx(h, code, wParam, lParam);
+                return CallNextHookEx(Volatile.Read(ref _hook), code, wParam, lParam);
             }
             catch { return (IntPtr)0; }
         }

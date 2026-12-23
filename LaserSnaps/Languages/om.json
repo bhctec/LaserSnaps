@@ -12,6 +12,7 @@
   "about.license_continue": "Fudhadhu itti fufi",
   "menu.delete": "Haqi",
   "menu.mouse": "Qindaa'ina",
+  "menu.update": "Haaromsa",
   "menu.home": "Jalqaba",
   "menu.language": "Afaan",
   "menu.exit": "Ba'i",
@@ -267,9 +268,12 @@
   "fx.static": "Dhaabbataa",
   "fx.breath": "Hargansuu",
   "fx.spectrum": "Marsaa bifa",
+  "fx.wave": "Battaluma",
   "fx.reactive": "Deebii kennu",
   "speed.slow": "Suuta",
   "speed.fast": "Saffisaa",
+  "osd.macro_running": "Maakroo hojjechaa jira",
+  "osd.macro_stopped": "Maakroo dhaabbate",
   "settings.osd": "Yeroo beeksisa DPI",
   "settings.osd_unit": "sekondii",
   "settings.osd_pos": "Bakka beeksisa DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Xumuriitii galmee uumi",
   "calib.close": "Cufi",
   "calib.device_known": "Gosni kun devices.json keessatti ibsameera.",
-  "calib.device_unknown": "Gosni kun devices.json keessatti hin ibsamne."
+  "settings.updates": "Haaromsaa ofumaan",   "update.title": "Haaromsa softweerii",   "update.interval_6h": "Sa'aatii 6 hunda",   "update.interval_12h": "Sa'aatii 12 hunda",   "update.interval_24h": "Sa'aatii 24 hunda",   "update.interval_3d": "Guyyaa 3 hunda",   "update.interval_7d": "Guyyaa 7 hunda",   "update.current": "Fooyya'iinsa fe'ame: {0}",   "update.available": "Haaromsi qophaa'eera. Amma fe'uu?",   "update.install": "Amma haaromsi",   "update.later": "Haqi",   "update.cancel": "Haqi",   "update.close": "Cufi",   "update.failed": "Haaromsi hin milkoofne:",   "update.phase_check": "Haaromsa sakatta'a jira",   "update.phase_download": "Paakejii buufataa jira",   "update.phase_verify": "Paakejii mirkaneessa jira",   "update.phase_extract": "Faayilota baasaa jira",   "update.phase_apply": "Faayilota fe'aa jira",   "update.phase_error": "Haaromsi hin milkoofne",   "calib.device_unknown": "Gosni kun devices.json keessatti hin ibsamne."
 }

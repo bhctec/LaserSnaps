@@ -12,6 +12,7 @@
   "about.license_continue": "Принять и продолжить",
   "menu.delete": "Удалить",
   "menu.mouse": "Настройки",
+  "menu.update": "Обновление",
   "menu.home": "Главная",
   "menu.language": "Язык",
   "menu.exit": "Выход",
@@ -267,9 +268,12 @@
   "fx.static": "Статический",
   "fx.breath": "Дыхание",
   "fx.spectrum": "Циклическая смена спектра",
+  "fx.wave": "Волна",
   "fx.reactive": "Реактивный",
   "speed.slow": "Медленно",
   "speed.fast": "Быстро",
+  "osd.macro_running": "Макрос выполняется",
+  "osd.macro_stopped": "Макрос остановлен",
   "settings.osd": "Длительность уведомления DPI",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "Положение уведомления DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Завершить и создать журнал",
   "calib.close": "Закрыть",
   "calib.device_known": "Эта модель определена в devices.json.",
-  "calib.device_unknown": "Эта модель не определена в devices.json."
+  "settings.updates": "Автоматические обновления",   "update.title": "Обновление программы",   "update.interval_6h": "Каждые 6 часов",   "update.interval_12h": "Каждые 12 часов",   "update.interval_24h": "Каждые 24 часа",   "update.interval_3d": "Каждые 3 дня",   "update.interval_7d": "Каждые 7 дней",   "update.current": "Установленная версия: {0}",   "update.available": "Обновление готово. Установить сейчас?",   "update.install": "Обновить сейчас",   "update.later": "Отмена",   "update.cancel": "Отмена",   "update.close": "Закрыть",   "update.failed": "Не удалось обновить:",   "update.phase_check": "Проверка обновлений",   "update.phase_download": "Загрузка пакета",   "update.phase_verify": "Проверка пакета",   "update.phase_extract": "Распаковка файлов",   "update.phase_apply": "Установка файлов",   "update.phase_error": "Не удалось обновить",   "calib.device_unknown": "Эта модель не определена в devices.json."
 }

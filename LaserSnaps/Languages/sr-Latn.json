@@ -12,6 +12,7 @@
   "about.license_continue": "Prihvati i nastavi",
   "menu.delete": "Obriši",
   "menu.mouse": "Podešavanja",
+  "menu.update": "Ažuriranje",
   "menu.home": "Početna",
   "menu.language": "Jezik",
   "menu.exit": "Izađi",
@@ -267,9 +268,12 @@
   "fx.static": "Statično",
   "fx.breath": "Disanje",
   "fx.spectrum": "Ciklus spektra",
+  "fx.wave": "Talas",
   "fx.reactive": "Reaktivno",
   "speed.slow": "Sporo",
   "speed.fast": "Brzo",
+  "osd.macro_running": "Makro se izvršava",
+  "osd.macro_stopped": "Makro je zaustavljen",
   "settings.osd": "Trajanje DPI obaveštenja",
   "settings.osd_unit": "sekundi",
   "settings.osd_pos": "Pozicija DPI obaveštenja",
@@ -302,5 +306,5 @@
   "calib.finish": "Završi i napravi dnevnik",
   "calib.close": "Zatvori",
   "calib.device_known": "Ovaj model je definisan u devices.json.",
-  "calib.device_unknown": "Ovaj model nije definisan u devices.json."
+  "settings.updates": "Automatska ažuriranja",   "update.title": "Ažuriranje softvera",   "update.interval_6h": "Svakih 6 sati",   "update.interval_12h": "Svakih 12 sati",   "update.interval_24h": "Svakih 24 sata",   "update.interval_3d": "Svaka 3 dana",   "update.interval_7d": "Svakih 7 dana",   "update.current": "Instalirana verzija: {0}",   "update.available": "Ažuriranje je spremno. Instalirati sada?",   "update.install": "Ažuriraj sada",   "update.later": "Otkaži",   "update.cancel": "Otkaži",   "update.close": "Zatvori",   "update.failed": "Ažuriranje nije uspelo:",   "update.phase_check": "Provera ažuriranja",   "update.phase_download": "Preuzimanje paketa",   "update.phase_verify": "Provera paketa",   "update.phase_extract": "Raspakivanje datoteka",   "update.phase_apply": "Instaliranje datoteka",   "update.phase_error": "Ažuriranje nije uspelo",   "calib.device_unknown": "Ovaj model nije definisan u devices.json."
 }

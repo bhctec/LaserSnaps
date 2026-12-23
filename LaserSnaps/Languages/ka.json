@@ -12,6 +12,7 @@
   "about.license_continue": "მიღება და გაგრძელება",
   "menu.delete": "წაშლა",
   "menu.mouse": "პარამეტრები",
+  "menu.update": "განახლება",
   "menu.home": "მთავარი",
   "menu.language": "ენა",
   "menu.exit": "გასვლა",
@@ -267,9 +268,12 @@
   "fx.static": "სტატიკური",
   "fx.breath": "სუნთქვა",
   "fx.spectrum": "სპექტრის ციკლი",
+  "fx.wave": "ტალღა",
   "fx.reactive": "რეაქტიული",
   "speed.slow": "ნელი",
   "speed.fast": "სწრაფი",
+  "osd.macro_running": "მაკრო მუშაობს",
+  "osd.macro_stopped": "მაკრო შეჩერდა",
   "settings.osd": "DPI შეტყობინების ხანგრძლივობა",
   "settings.osd_unit": "წამი",
   "settings.osd_pos": "DPI შეტყობინების პოზიცია",
@@ -302,5 +306,5 @@
   "calib.finish": "დასრულება და ლოგის შექმნა",
   "calib.close": "დახურვა",
   "calib.device_known": "ეს მოდელი განსაზღვრულია devices.json-ში.",
-  "calib.device_unknown": "ეს მოდელი არ არის განსაზღვრული devices.json-ში."
+  "settings.updates": "ავტომატური განახლებები",   "update.title": "პროგრამის განახლება",   "update.interval_6h": "ყოველ 6 საათში",   "update.interval_12h": "ყოველ 12 საათში",   "update.interval_24h": "ყოველ 24 საათში",   "update.interval_3d": "ყოველ 3 დღეში",   "update.interval_7d": "ყოველ 7 დღეში",   "update.current": "დაყენებული ვერსია: {0}",   "update.available": "განახლება მზადაა. ახლა დავაყენო?",   "update.install": "განახლება ახლა",   "update.later": "გაუქმება",   "update.cancel": "გაუქმება",   "update.close": "დახურვა",   "update.failed": "განახლება ვერ მოხერხდა:",   "update.phase_check": "მიმდინარეობს განახლებების შემოწმება",   "update.phase_download": "მიმდინარეობს პაკეტის ჩამოტვირთვა",   "update.phase_verify": "მიმდინარეობს პაკეტის შემოწმება",   "update.phase_extract": "მიმდინარეობს ფაილების ამოღება",   "update.phase_apply": "მიმდინარეობს ფაილების დაყენება",   "update.phase_error": "განახლება ვერ მოხერხდა",   "calib.device_unknown": "ეს მოდელი არ არის განსაზღვრული devices.json-ში."
 }

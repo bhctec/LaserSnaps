@@ -12,6 +12,7 @@
   "about.license_continue": "Onartu eta jarraitu",
   "menu.delete": "Ezabatu",
   "menu.mouse": "Ezarpenak",
+  "menu.update": "Eguneratzea",
   "menu.home": "Hasiera",
   "menu.language": "Hizkuntza",
   "menu.exit": "Irten",
@@ -267,9 +268,12 @@
   "fx.static": "Estatiko",
   "fx.breath": "Arnasketa",
   "fx.spectrum": "Espektru-zikloa",
+  "fx.wave": "Uhin",
   "fx.reactive": "Erreaktibo",
   "speed.slow": "Motela",
   "speed.fast": "Azkarra",
+  "osd.macro_running": "Makroa exekutatzen ari da",
+  "osd.macro_stopped": "Makroa gelditu da",
   "settings.osd": "DPI jakinarazpenaren iraupena",
   "settings.osd_unit": "segundo",
   "settings.osd_pos": "DPI jakinarazpenaren kokapena",
@@ -302,5 +306,5 @@
   "calib.finish": "Amaitu eta sortu egunkaria",
   "calib.close": "Itxi",
   "calib.device_known": "Modelo hau devices.json fitxategian definituta dago.",
-  "calib.device_unknown": "Modelo hau ez dago devices.json fitxategian definituta."
+  "settings.updates": "Eguneratze automatikoak",   "update.title": "Softwarearen eguneratzea",   "update.interval_6h": "6 orduro",   "update.interval_12h": "12 orduro",   "update.interval_24h": "24 orduro",   "update.interval_3d": "3 egunero",   "update.interval_7d": "7 egunero",   "update.current": "Instalatutako bertsioa: {0}",   "update.available": "Eguneratzea prest dago. Orain instalatu?",   "update.install": "Eguneratu orain",   "update.later": "Utzi",   "update.cancel": "Utzi",   "update.close": "Itxi",   "update.failed": "Eguneratzeak huts egin du:",   "update.phase_check": "Eguneratzeak bilatzen",   "update.phase_download": "Paketea deskargatzen",   "update.phase_verify": "Paketea egiaztatzen",   "update.phase_extract": "Fitxategiak ateratzen",   "update.phase_apply": "Fitxategiak instalatzen",   "update.phase_error": "Eguneratzeak huts egin du",   "calib.device_unknown": "Modelo hau ez dago devices.json fitxategian definituta."
 }

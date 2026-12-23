@@ -12,6 +12,7 @@
   "about.license_continue": "Góðtak og hald fram",
   "menu.delete": "Strika",
   "menu.mouse": "Stillingar",
+  "menu.update": "Dagføring",
   "menu.home": "Heim",
   "menu.language": "Mál",
   "menu.exit": "Far út",
@@ -267,9 +268,12 @@
   "fx.static": "Støðugt",
   "fx.breath": "Andadráttur",
   "fx.spectrum": "Spektrumssyklus",
+  "fx.wave": "Alda",
   "fx.reactive": "Reaktivt",
   "speed.slow": "Sein",
   "speed.fast": "Skjót",
+  "osd.macro_running": "Makro koyrir",
+  "osd.macro_stopped": "Makro steðgað",
   "settings.osd": "Varanleiki á DPI-boði",
   "settings.osd_unit": "sekund",
   "settings.osd_pos": "Staðseting DPI-boðs",
@@ -302,5 +306,5 @@
   "calib.finish": "Enda og stovna logg",
   "calib.close": "Lat aftur",
   "calib.device_known": "Hetta modellið er definerað í devices.json.",
-  "calib.device_unknown": "Hetta modellið er ikki definerað í devices.json."
+  "settings.updates": "Sjálvvirkandi dagføringar",   "update.title": "Software dagføring",   "update.interval_6h": "Hvør 6 tímar",   "update.interval_12h": "Hvør 12 tímar",   "update.interval_24h": "Hvør 24 tímar",   "update.interval_3d": "Hvør 3 dagar",   "update.interval_7d": "Hvør 7 dagar",   "update.current": "Innstallerað versjón: {0}",   "update.available": "Dagføringin er klár. Innstallera nú?",   "update.install": "Dagfør nú",   "update.later": "Avlýs",   "update.cancel": "Avlýs",   "update.close": "Lat aftur",   "update.failed": "Dagføring miseydnaðist:",   "update.phase_check": "Leitar eftir dagføringum",   "update.phase_download": "Heintar pakkan",   "update.phase_verify": "Váttar pakkan",   "update.phase_extract": "Pakkar út fílur",   "update.phase_apply": "Innstallerar fílur",   "update.phase_error": "Dagføring miseydnaðist",   "calib.device_unknown": "Hetta modellið er ikki definerað í devices.json."
 }

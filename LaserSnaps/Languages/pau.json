@@ -12,6 +12,7 @@
   "about.license_continue": "Ongetmokl e mo",
   "menu.delete": "Omsub",
   "menu.mouse": "Klemerang",
+  "menu.update": "Ousisech",
   "menu.home": "Blai",
   "menu.language": "Tekoi",
   "menu.exit": "Merael",
@@ -267,9 +268,12 @@
   "fx.static": "Statik",
   "fx.breath": "Ngoso",
   "fx.spectrum": "Spektrum",
+  "fx.wave": "Daob",
   "fx.reactive": "Reaktif",
   "speed.slow": "Meduk",
   "speed.fast": "Meked",
+  "osd.macro_running": "Makro a ochosech",
+  "osd.macro_stopped": "Makro a ngar",
   "settings.osd": "Taem er a OSD er a DPI",
   "settings.osd_unit": "sekond",
   "settings.osd_pos": "Beluu er a OSD er a DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Mekud e omekedong a log",
   "calib.close": "Mekir",
   "calib.device_known": "A tia el model a ngar er a devices.json.",
-  "calib.device_unknown": "A tia el model a diak el ngar er a devices.json."
+  "settings.updates": "Ousisech otomatik",   "update.title": "Ousisech software",   "update.interval_6h": "Er 6 choklad",   "update.interval_12h": "Er 12 choklad",   "update.interval_24h": "Er 24 choklad",   "update.interval_3d": "Er 3 klebesei",   "update.interval_7d": "Er 7 klebesei",   "update.current": "Version elolem: {0}",   "update.available": "Ousisech a ngii. Ousisech er a?",   "update.install": "Ousisech er a",   "update.later": "Diak",   "update.cancel": "Diak",   "update.close": "Ruk",   "update.failed": "Ousisech a diak:",   "update.phase_check": "Kemedeng ousisech",   "update.phase_download": "Ousisech paket",   "update.phase_verify": "Milekait paket",   "update.phase_extract": "Ngerel a fail",   "update.phase_apply": "Ngare a fail",   "update.phase_error": "Ousisech a diak",   "calib.device_unknown": "A tia el model a diak el ngar er a devices.json."
 }

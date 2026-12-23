@@ -12,6 +12,7 @@
   "about.license_continue": "Amohela gomme o tšwele pele",
   "menu.delete": "Phumola",
   "menu.mouse": "Ditlhopho",
+  "menu.update": "Ntlhabololo",
   "menu.home": "Gae",
   "menu.language": "Polelo",
   "menu.exit": "Tšwa",
@@ -267,9 +268,12 @@
   "fx.static": "E emile",
   "fx.breath": "Go hema",
   "fx.spectrum": "Potoloho ya mebala",
+  "fx.wave": "Lephoto",
   "fx.reactive": "E arabelago",
   "speed.slow": "Ka go nanya",
   "speed.fast": "Ka pela",
+  "osd.macro_running": "Makro e a kitima",
+  "osd.macro_stopped": "Makro e eme",
   "settings.osd": "Nako ya tsebišo ya DPI",
   "settings.osd_unit": "metsotswana",
   "settings.osd_pos": "Boemo bja tsebišo ya DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fetša gomme o hlame log",
   "calib.close": "Tswalela",
   "calib.device_known": "Mohuta wo o hlalositšwe ka devices.json.",
-  "calib.device_unknown": "Mohuta wo ga se wa hlaloswa ka devices.json."
+  "settings.updates": "Dintlhabololo tša othomathiki",   "update.title": "Ntlhabololo ya software",   "update.interval_6h": "Ka morago ga diiri tše 6",   "update.interval_12h": "Ka morago ga diiri tše 12",   "update.interval_24h": "Ka morago ga diiri tše 24",   "update.interval_3d": "Ka morago ga matšatši a 3",   "update.interval_7d": "Ka morago ga matšatši a 7",   "update.current": "Mofuta wo o kentswego: {0}",   "update.available": "Ntlhabololo e itokile. Kenya bjale?",   "update.install": "Ntlhabolola bjale",   "update.later": "Khansela",   "update.cancel": "Khansela",   "update.close": "Tswalela",   "update.failed": "Ntlhabololo e fetsegile:",   "update.phase_check": "Go hlahlobiwa dintlhabololo",   "update.phase_download": "Go laišwa sephuthelwana",   "update.phase_verify": "Go netefatšwa sephuthelwana",   "update.phase_extract": "Go ntšhwa difaele",   "update.phase_apply": "Go kengwa difaele",   "update.phase_error": "Ntlhabololo e fetsile",   "calib.device_unknown": "Mohuta wo ga se wa hlaloswa ka devices.json."
 }

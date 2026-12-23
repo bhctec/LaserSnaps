@@ -12,6 +12,7 @@
   "about.license_continue": "Dohkket ja joatkke",
   "menu.delete": "Sihko",
   "menu.mouse": "Heivehusat",
+  "menu.update": "Ođasmahttin",
   "menu.home": "Ruoktu",
   "menu.language": "Giella",
   "menu.exit": "Olggos",
@@ -267,9 +268,12 @@
   "fx.static": "Stáhtalaš",
   "fx.breath": "Vuoiŋŋan",
   "fx.spectrum": "Spektrakiiklu",
+  "fx.wave": "Bárru",
   "fx.reactive": "Reaktiivvalaš",
   "speed.slow": "Njozet",
   "speed.fast": "Lekti",
+  "osd.macro_running": "Makro vuolgá",
+  "osd.macro_stopped": "Makro bisánii",
   "settings.osd": "DPI-dieđuidasteami guhkkodat",
   "settings.osd_unit": "sekundda",
   "settings.osd_pos": "DPI-dieđuidasteami sajádat",
@@ -302,5 +306,5 @@
   "calib.finish": "Ollet ja ráhkat logga",
   "calib.close": "Gidde",
   "calib.device_known": "Dát málle lea meroštuvvon devices.json.",
-  "calib.device_unknown": "Dát málle ii leat meroštuvvon devices.json."
+  "settings.updates": "Automatihkalaš ođasmahttimat",   "update.title": "Prográmmma ođasmahttin",   "update.interval_6h": "Juohke 6 diimmu",   "update.interval_12h": "Juohke 12 diimmu",   "update.interval_24h": "Juohke 24 diimmu",   "update.interval_3d": "Juohke 3 beaivve",   "update.interval_7d": "Juohke 7 beaivve",   "update.current": "Installerujuvvon veršuvdna: {0}",   "update.available": "Ođasmahttin lea gárvvis. Installeret dál?",   "update.install": "Ođasmahte dál",   "update.later": "Gaskkalduhte",   "update.cancel": "Gaskkalduhte",   "update.close": "Gidde",   "update.failed": "Ođasmahttin ii lihkostuvvan:",   "update.phase_check": "Ođasmahttimiid ohcamin",   "update.phase_download": "Láhttemin pakketa",   "update.phase_verify": "Duođaštemin pakketa",   "update.phase_extract": "Šearbmamin fiillaid",   "update.phase_apply": "Installeremin fiillaid",   "update.phase_error": "Ođasmahttin ii lihkostuvvan",   "calib.device_unknown": "Dát málle ii leat meroštuvvon devices.json."
 }

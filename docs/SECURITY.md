@@ -17,9 +17,9 @@ Do not report security issues publicly. Report a vulnerability through the
 [form](https://github.com/bhctec/LaserSnaps/security/advisories/new) under
 **Security > Report a vulnerability** on GitHub.
 
-Include the **/LaserSnaps/general.log** file and a detailed description of the
-problem. Do not attach logs that contain passwords, keys, personal data, device
-serial numbers, or full paths.
+Include the **general.log** file from the program folder and a detailed
+description of the problem. Do not attach logs that contain passwords, keys,
+personal data, device serial numbers, or full paths.
 
 ## Scope
 
@@ -29,6 +29,11 @@ In scope:
 - Privilege escalation, arbitrary file writes, or abuse of persistence at startup
 - Unwanted network access or telemetry
 - Macro or remapping behavior that exceeds the documented protections
+
+Update checks to `api.github.com` and package downloads from GitHub releases are
+expected network access. The updater verifies the package SHA-256 against GitHub's
+asset digest; it does not verify a detached publisher signature. Report only
+unexpected connections.
 
 Out of scope:
 

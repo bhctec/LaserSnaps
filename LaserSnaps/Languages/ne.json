@@ -12,6 +12,7 @@
   "about.license_continue": "स्वीकार गरी जारी राख्नुहोस्",
   "menu.delete": "मेटाउनुहोस्",
   "menu.mouse": "सेटिङहरू",
+  "menu.update": "अद्यावधिक",
   "menu.home": "गृह",
   "menu.language": "भाषा",
   "menu.exit": "बाहिर निस्कनुहोस्",
@@ -267,9 +268,12 @@
   "fx.static": "स्थिर",
   "fx.breath": "श्वास",
   "fx.spectrum": "स्पेक्ट्रम चक्र",
+  "fx.wave": "तरङ्ग",
   "fx.reactive": "प्रतिक्रियात्मक",
   "speed.slow": "ढिलो",
   "speed.fast": "छिटो",
+  "osd.macro_running": "म्याक्रो चल्दै छ",
+  "osd.macro_stopped": "म्याक्रो रोकियो",
   "settings.osd": "DPI सूचना अवधि",
   "settings.osd_unit": "सेकेन्ड",
   "settings.osd_pos": "DPI सूचना स्थान",
@@ -302,5 +306,5 @@
   "calib.finish": "समाप्त गरी लग बनाउनुहोस्",
   "calib.close": "बन्द गर्नुहोस्",
   "calib.device_known": "यो मोडेल devices.json मा परिभाषित छ।",
-  "calib.device_unknown": "यो मोडेल devices.json मा परिभाषित छैन।"
+  "settings.updates": "स्वचालित अद्यावधिक",   "update.title": "सफ्टवेयर अद्यावधिक",   "update.interval_6h": "हरेक ६ घण्टामा",   "update.interval_12h": "हरेक १२ घण्टामा",   "update.interval_24h": "हरेक २४ घण्टामा",   "update.interval_3d": "हरेक ३ दिनमा",   "update.interval_7d": "हरेक ७ दिनमा",   "update.current": "स्थापित संस्करण: {0}",   "update.available": "अद्यावधिक तयार छ। अहिले स्थापना गर्ने?",   "update.install": "अहिले अद्यावधिक गर्नुहोस्",   "update.later": "रद्द गर्नुहोस्",   "update.cancel": "रद्द गर्नुहोस्",   "update.close": "बन्द गर्नुहोस्",   "update.failed": "अद्यावधिक असफल भयो:",   "update.phase_check": "अद्यावधिक जाँच गर्दै",   "update.phase_download": "प्याकेज डाउनलोड गर्दै",   "update.phase_verify": "प्याकेज प्रमाणित गर्दै",   "update.phase_extract": "फाइलहरू निकाल्दै",   "update.phase_apply": "फाइलहरू स्थापना गर्दै",   "update.phase_error": "अद्यावधिक असफल भयो",   "calib.device_unknown": "यो मोडेल devices.json मा परिभाषित छैन।"
 }

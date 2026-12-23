@@ -12,6 +12,7 @@
   "about.license_continue": "Прийняти й продовжити",
   "menu.delete": "Видалити",
   "menu.mouse": "Налаштування",
+  "menu.update": "Оновлення",
   "menu.home": "Головна",
   "menu.language": "Мова",
   "menu.exit": "Вихід",
@@ -267,9 +268,12 @@
   "fx.static": "Статичний",
   "fx.breath": "Дихання",
   "fx.spectrum": "Цикл спектра",
+  "fx.wave": "Хвиля",
   "fx.reactive": "Реактивний",
   "speed.slow": "Повільно",
   "speed.fast": "Швидко",
+  "osd.macro_running": "Макрос виконується",
+  "osd.macro_stopped": "Макрос зупинено",
   "settings.osd": "Тривалість сповіщення про DPI",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "Положення сповіщення про DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Завершити й створити журнал",
   "calib.close": "Закрити",
   "calib.device_known": "Цю модель визначено в devices.json.",
-  "calib.device_unknown": "Цю модель не визначено в devices.json."
+  "settings.updates": "Автоматичні оновлення",   "update.title": "Оновлення програми",   "update.interval_6h": "Кожні 6 годин",   "update.interval_12h": "Кожні 12 годин",   "update.interval_24h": "Кожні 24 години",   "update.interval_3d": "Кожні 3 дні",   "update.interval_7d": "Кожні 7 днів",   "update.current": "Встановлена версія: {0}",   "update.available": "Оновлення готове. Встановити зараз?",   "update.install": "Оновити зараз",   "update.later": "Скасувати",   "update.cancel": "Скасувати",   "update.close": "Закрити",   "update.failed": "Не вдалося оновити:",   "update.phase_check": "Перевірка оновлень",   "update.phase_download": "Завантаження пакета",   "update.phase_verify": "Перевірка пакета",   "update.phase_extract": "Розпакування файлів",   "update.phase_apply": "Встановлення файлів",   "update.phase_error": "Не вдалося оновити",   "calib.device_unknown": "Цю модель не визначено в devices.json."
 }

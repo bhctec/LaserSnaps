@@ -12,6 +12,7 @@
   "about.license_continue": "ಒಪ್ಪಿ ಮುಂದುವರಿಸು",
   "menu.delete": "ಅಳಿಸು",
   "menu.mouse": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+  "menu.update": "ನವೀಕರಣ",
   "menu.home": "ಮುಖಪುಟ",
   "menu.language": "ಭಾಷೆ",
   "menu.exit": "ನಿರ್ಗಮಿಸು",
@@ -267,9 +268,12 @@
   "fx.static": "ಸ್ಥಿರ",
   "fx.breath": "ಉಸಿರಾಟ",
   "fx.spectrum": "ಸ್ಪೆಕ್ಟ್ರಮ್ ಚಕ್ರ",
+  "fx.wave": "ಅಲೆ",
   "fx.reactive": "ಪ್ರತಿಕ್ರಿಯಾತ್ಮಕ",
   "speed.slow": "ನಿಧಾನ",
   "speed.fast": "ವೇಗ",
+  "osd.macro_running": "ಮ್ಯಾಕ್ರೋ ಚಲಿಸುತ್ತಿದೆ",
+  "osd.macro_stopped": "ಮ್ಯಾಕ್ರೋ ನಿಂತಿದೆ",
   "settings.osd": "DPI ಅಧಿಸೂಚನೆ ಅವಧಿ",
   "settings.osd_unit": "ಸೆಕೆಂಡುಗಳು",
   "settings.osd_pos": "DPI ಅಧಿಸೂಚನೆ ಸ್ಥಾನ",
@@ -302,5 +306,5 @@
   "calib.finish": "ಮುಗಿಸಿ ಮತ್ತು ಲಾಗ್ ರಚಿಸಿ",
   "calib.close": "ಮುಚ್ಚು",
   "calib.device_known": "ಈ ಮಾದರಿಯನ್ನು devices.json ನಲ್ಲಿ ವ್ಯಾಖ್ಯಾನಿಸಲಾಗಿದೆ.",
-  "calib.device_unknown": "ಈ ಮಾದರಿಯನ್ನು devices.json ನಲ್ಲಿ ವ್ಯಾಖ್ಯಾನಿಸಲಾಗಿಲ್ಲ."
+  "settings.updates": "ಸ್ವಯಂಚಾಲಿತ ನವೀಕರಣಗಳು",   "update.title": "ಸಾಫ್ಟ್‌ವೇರ್ ನವೀಕರಣ",   "update.interval_6h": "ಪ್ರತಿ 6 ಗಂಟೆಗೆ",   "update.interval_12h": "ಪ್ರತಿ 12 ಗಂಟೆಗೆ",   "update.interval_24h": "ಪ್ರತಿ 24 ಗಂಟೆಗೆ",   "update.interval_3d": "ಪ್ರತಿ 3 ದಿನಕ್ಕೆ",   "update.interval_7d": "ಪ್ರತಿ 7 ದಿನಕ್ಕೆ",   "update.current": "ಸ್ಥಾಪಿತ ಆವೃತ್ತಿ: {0}",   "update.available": "ನವೀಕರಣ ಸಿದ್ಧವಾಗಿದೆ. ಈಗ ಸ್ಥಾಪಿಸುವುದೇ?",   "update.install": "ಈಗ ನವೀಕರಿಸಿ",   "update.later": "ರದ್ದುಮಾಡಿ",   "update.cancel": "ರದ್ದುಮಾಡಿ",   "update.close": "ಮುಚ್ಚಿ",   "update.failed": "ನವೀಕರಣ ವಿಫಲವಾಗಿದೆ:",   "update.phase_check": "ನವೀಕರಣಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ",   "update.phase_download": "ಪ್ಯಾಕೇಜ್ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ",   "update.phase_verify": "ಪ್ಯಾಕೇಜ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ",   "update.phase_extract": "ಫೈಲ್‌ಗಳನ್ನು ಹೊರತೆಗೆಯಲಾಗುತ್ತಿದೆ",   "update.phase_apply": "ಫೈಲ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ",   "update.phase_error": "ನವೀಕರಣ ವಿಫಲವಾಗಿದೆ",   "calib.device_unknown": "ಈ ಮಾದರಿಯನ್ನು devices.json ನಲ್ಲಿ ವ್ಯಾಖ್ಯಾನಿಸಲಾಗಿಲ್ಲ."
 }

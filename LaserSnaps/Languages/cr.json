@@ -12,6 +12,7 @@
   "about.license_continue": "pēyihtamowin mina mācī-itohtēwin",
   "menu.delete": "kāsihkēwin",
   "menu.mouse": "itōtamākēwina",
+  "menu.update": "ᐊᐋᓴᒫᐦᑳᑎᓯᐎᐣ",
   "menu.home": "wīkiwin",
   "menu.language": "pīkiskwēwin",
   "menu.exit": "sipwēhtēwin",
@@ -267,9 +268,12 @@
   "fx.static": "kā-pēyako-itākwan",
   "fx.breath": "pēhtāwin",
   "fx.spectrum": "kakīkway-itākowin-kīkīhcikēwin",
+  "fx.wave": "ᐊᐋᑲᐧ",
   "fx.reactive": "kā-nātotamākwan",
   "speed.slow": "āyikāw-kīsitēwin",
   "speed.fast": "kīkī-kīsitēwin",
+  "osd.macro_running": "ᒪᑯ ᐱᒥᐱᑕ",
+  "osd.macro_stopped": "ᒪᑯ ᓂᐱᐦᐊᑯᐣ",
   "settings.osd": "DPI-ācimowin-āyikāwin",
   "settings.osd_unit": "isīhcikēsisa",
   "settings.osd_pos": "DPI-ācimowin-itēwin",
@@ -302,5 +306,5 @@
   "calib.finish": "kīsihtāwin ēkwa ācimowin-masinahikan osihtāwin",
   "calib.close": "kipahowin",
   "calib.device_known": "ōma isihtāwin kī-masinahikātēw devices.json isi.",
-  "calib.device_unknown": "ōma isihtāwin mōy kī-masinahikātēw devices.json isi."
+  "settings.updates": "ᑲᔦᐦ ᐋᓴᒫᐦᑳᑎᓯᐎᓇ",   "update.title": "ᐊᐋᓴᒫᐦᑳᑎᓯᐎᐣ ᐱᒥᐸᔨᐦᑎᒼ",   "update.interval_6h": "ᑲᑭᓇ 6 ᑭᔑᑳᐣ",   "update.interval_12h": "ᑲᑭᓇ 12 ᑭᔑᑳᐣ",   "update.interval_24h": "ᑲᑭᓇ 24 ᑭᔑᑳᐣ",   "update.interval_3d": "ᑲᑭᓇ 3 ᑭᔑᑲᐣ",   "update.interval_7d": "ᑲᑭᓇ 7 ᑭᔑᑲᐣ",   "update.current": "ᑭᓭᔭᒼ ᐊᔭᒥᐦᐊᒼ: {0}",   "update.available": "ᐊᐋᓴᒫᐦᑳᑎᓯᐎᐣ ᑭᓭᔭᒼ ᐊᔭᐘᐣ. ᑭᓭᔭᒼ ᐊᓄᐦᒑ?",   "update.install": "ᑭᓭᔭᒼ ᐊᓄᐦᒑ",   "update.later": "ᑲᑭᒥᓈ",   "update.cancel": "ᑲᑭᒥᓈ",   "update.close": "ᑭᐱᐦᑕᐦᐊᒼ",   "update.failed": "ᑲᑭᔭᐋᔭᐠ ᐋᓴᒫᐦᑳᑎᓯᐎᐣ:",   "update.phase_check": "ᓃᑳᓂ ᐊᔭᒥᐦᐊᒼ",   "update.phase_download": "ᒪᓯᓇᐦᐃᑲᓐ ᐹᑲᐦᑖᑯᐣ",   "update.phase_verify": "ᐹᑲᐦᑖᑯᐣ ᓇᓇᑕᐧᐁᐦᑎᒧᐣ",   "update.phase_extract": "ᒪᓯᓇᐦᐃᑲᓇ ᒪᐧᐊᒋᓭᐣ",   "update.phase_apply": "ᒪᓯᓇᐦᐃᑲᓇ ᐊᔭᒥᐦᐊᐧᐊᐠ",   "update.phase_error": "ᑲᑭᔭᐋᔭᐠ ᐋᓴᒫᐦᑳᑎᓯᐎᐣ",   "calib.device_unknown": "ōma isihtāwin mōy kī-masinahikātēw devices.json isi."
 }

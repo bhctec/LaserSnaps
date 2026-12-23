@@ -12,6 +12,7 @@
   "about.license_continue": "Accepter et continuer",
   "menu.delete": "Supprimer",
   "menu.mouse": "Paramètres",
+  "menu.update": "Mise à jour",
   "menu.home": "Accueil",
   "menu.language": "Langue",
   "menu.exit": "Quitter",
@@ -267,9 +268,12 @@
   "fx.static": "Statique",
   "fx.breath": "Respiration",
   "fx.spectrum": "Cycle spectral",
+  "fx.wave": "Vague",
   "fx.reactive": "Réactif",
   "speed.slow": "Lent",
   "speed.fast": "Rapide",
+  "osd.macro_running": "Macro en cours",
+  "osd.macro_stopped": "Macro arrêtée",
   "settings.osd": "Durée de la notification DPI",
   "settings.osd_unit": "secondes",
   "settings.osd_pos": "Position de la notification DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Terminer et créer le journal",
   "calib.close": "Fermer",
   "calib.device_known": "Ce modèle est défini dans devices.json.",
-  "calib.device_unknown": "Ce modèle n'est pas défini dans devices.json."
+  "settings.updates": "Mises à jour automatiques",   "update.title": "Mise à jour du logiciel",   "update.interval_6h": "Toutes les 6 heures",   "update.interval_12h": "Toutes les 12 heures",   "update.interval_24h": "Toutes les 24 heures",   "update.interval_3d": "Tous les 3 jours",   "update.interval_7d": "Tous les 7 jours",   "update.current": "Version installée : {0}",   "update.available": "La mise à jour est prête. L'installer maintenant ?",   "update.install": "Mettre à jour maintenant",   "update.later": "Annuler",   "update.cancel": "Annuler",   "update.close": "Fermer",   "update.failed": "Échec de la mise à jour :",   "update.phase_check": "Recherche de mises à jour",   "update.phase_download": "Téléchargement du paquet",   "update.phase_verify": "Vérification du paquet",   "update.phase_extract": "Extraction des fichiers",   "update.phase_apply": "Installation des fichiers",   "update.phase_error": "Échec de la mise à jour",   "calib.device_unknown": "Ce modèle n'est pas défini dans devices.json."
 }

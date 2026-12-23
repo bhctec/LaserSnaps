@@ -12,6 +12,7 @@
   "about.license_continue": "સ્વીકારો અને ચાલુ રાખો",
   "menu.delete": "કાઢી નાખો",
   "menu.mouse": "સેટિંગ્સ",
+  "menu.update": "અપડેટ",
   "menu.home": "હોમ",
   "menu.language": "ભાષા",
   "menu.exit": "બહાર નીકળો",
@@ -267,9 +268,12 @@
   "fx.static": "સ્થિર",
   "fx.breath": "શ્વાસ",
   "fx.spectrum": "સ્પેક્ટ્રમ ચક્ર",
+  "fx.wave": "તરંગ",
   "fx.reactive": "પ્રતિક્રિયાશીલ",
   "speed.slow": "ધીમું",
   "speed.fast": "ઝડપી",
+  "osd.macro_running": "મેક્રો ચાલી રહ્યું છે",
+  "osd.macro_stopped": "મેક્રો અટક્યું",
   "settings.osd": "DPI સૂચના અવધિ",
   "settings.osd_unit": "સેકન્ડ",
   "settings.osd_pos": "DPI સૂચના સ્થાન",
@@ -302,5 +306,5 @@
   "calib.finish": "પૂર્ણ કરો અને લોગ બનાવો",
   "calib.close": "બંધ કરો",
   "calib.device_known": "આ મોડેલ devices.json માં વ્યાખ્યાયિત છે.",
-  "calib.device_unknown": "આ મોડેલ devices.json માં વ્યાખ્યાયિત નથી."
+  "settings.updates": "સ્વયં અપડેટ",   "update.title": "સોફ્ટવેર અપડેટ",   "update.interval_6h": "દર 6 કલાકે",   "update.interval_12h": "દર 12 કલાકે",   "update.interval_24h": "દર 24 કલાકે",   "update.interval_3d": "દર 3 દિવસે",   "update.interval_7d": "દર 7 દિવસે",   "update.current": "સ્થાપિત આવૃત્તિ: {0}",   "update.available": "અપડેટ તૈયાર છે. હમણાં ઇન્સ્ટોલ કરવું?",   "update.install": "હમણાં અપડેટ કરો",   "update.later": "રદ કરો",   "update.cancel": "રદ કરો",   "update.close": "બંધ કરો",   "update.failed": "અપડેટ નિષ્ફળ:",   "update.phase_check": "અપડેટ તપાસાઈ રહ્યાં છે",   "update.phase_download": "પેકેજ ડાઉનલોડ થઈ રહ્યું છે",   "update.phase_verify": "પેકેજ ચકાસાઈ રહ્યું છે",   "update.phase_extract": "ફાઇલો કાઢવામાં આવી રહી છે",   "update.phase_apply": "ફાઇલો ઇન્સ્ટોલ થઈ રહી છે",   "update.phase_error": "અપડેટ નિષ્ફળ",   "calib.device_unknown": "આ મોડેલ devices.json માં વ્યાખ્યાયિત નથી."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Ылын уонна салгыы",
   "menu.delete": "Соторуу",
   "menu.mouse": "Туруоруулар",
+  "menu.update": "Саҥардыы",
   "menu.home": "Сүрүн сирэй",
   "menu.language": "Тыл",
   "menu.exit": "Тахсыы",
@@ -267,9 +268,12 @@
   "fx.static": "Статическай",
   "fx.breath": "Тыынааһын",
   "fx.spectrum": "Спектр циклэ",
+  "fx.wave": "Долгун",
   "fx.reactive": "Реактивнай",
   "speed.slow": "Бытаан",
   "speed.fast": "Түргэн",
+  "osd.macro_running": "Макрос үлэлиир",
+  "osd.macro_stopped": "Макрос тохтоото",
   "settings.osd": "DPI биллэриитин уһуна",
   "settings.osd_unit": "сөкүүндэ",
   "settings.osd_pos": "DPI биллэриитин миэстэтэ",
@@ -302,5 +306,5 @@
   "calib.finish": "Бүтэр уонна суруйуу оҥор",
   "calib.close": "Сабыы",
   "calib.device_known": "Бу модель devices.json иһигэр быһаарыллыбыт.",
-  "calib.device_unknown": "Бу модель devices.json иһигэр быһаарыллыбатах."
+  "settings.updates": "Автомат саҥардыылар",   "update.title": "Программаны саҥардыы",   "update.interval_6h": "6 чаастаах аайы",   "update.interval_12h": "12 чаастаах аайы",   "update.interval_24h": "24 чаастаах аайы",   "update.interval_3d": "3 күн аайы",   "update.interval_7d": "7 күн аайы",   "update.current": "Олохтоммут барыл: {0}",   "update.available": "Саҥардыы бэлэм. Билигин олохтуохха?",   "update.install": "Билигин саҥарт",   "update.later": "Салҕаа",   "update.cancel": "Салҕаа",   "update.close": "Сар",   "update.failed": "Саҥардыы табыллыбата:",   "update.phase_check": "Саҥардыылары бэрэбиэркэлииллэр",   "update.phase_download": "Бакыаты хачайдыыллар",   "update.phase_verify": "Бакыаты бэрэбиэркэлииллэр",   "update.phase_extract": "Билэлэри таһаараллар",   "update.phase_apply": "Билэлэри олохтууллар",   "update.phase_error": "Саҥардыы табыллыбата",   "calib.device_unknown": "Бу модель devices.json иһигэр быһаарыллыбатах."
 }

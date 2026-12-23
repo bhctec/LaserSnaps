@@ -12,6 +12,7 @@
   "about.license_continue": "Oku tambula noku twala komesho",
   "menu.delete": "Oku dipaa",
   "menu.mouse": "Oipango",
+  "menu.update": "Eenyolwamo",
   "menu.home": "Eumbo",
   "menu.language": "Elaka",
   "menu.exit": "Oku fuma",
@@ -267,9 +268,12 @@
   "fx.static": "Inai lunduluka",
   "fx.breath": "Okufefa",
   "fx.spectrum": "Oitukulwa yela",
+  "fx.wave": "Efuta",
   "fx.reactive": "Oku itavela",
   "speed.slow": "Kanini",
   "speed.fast": "Mbwikimi",
+  "osd.macro_running": "Makro ota enda",
+  "osd.macro_stopped": "Makro oma",
   "settings.osd": "Efimbo loku ulika DPI",
   "settings.osd_unit": "osekunde",
   "settings.osd_pos": "Onhele yoku ulika DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Oku mana noku shita elog",
   "calib.close": "Oku idifa",
   "calib.device_known": "Omukalo ou wa shiivikilwa mo devices.json.",
-  "calib.device_unknown": "Omukalo ou inau shiivikilwa mo devices.json."
+  "settings.updates": "Eenyolwamo yokomukumo",   "update.title": "Eenyolwamo lyo software",   "update.interval_6h": "Otjitaima 6 keshe",   "update.interval_12h": "Otjitaima 12 keshe",   "update.interval_24h": "Otjitaima 24 keshe",   "update.interval_3d": "Efiku 3 keshe",   "update.interval_7d": "Efiku 7 keshe",   "update.current": "Oshifima shayo: {0}",   "update.available": "Eenyolwamo olyo. Tula nena?",   "update.install": "Yolwamo nena",   "update.later": "Efa",   "update.cancel": "Efa",   "update.close": "Vala",   "update.failed": "Eenyolwamo kaya li:",   "update.phase_check": "Ota kona eenyolwamo",   "update.phase_download": "Ota kufa pakete",   "update.phase_verify": "Ota tala pakete",   "update.phase_extract": "Ota kufa omafayili",   "update.phase_apply": "Ota tula omafayili",   "update.phase_error": "Eenyolwamo kaya li",   "calib.device_unknown": "Omukalo ou inau shiivikilwa mo devices.json."
 }

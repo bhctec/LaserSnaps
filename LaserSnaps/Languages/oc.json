@@ -12,6 +12,7 @@
   "about.license_continue": "Acceptar e contunhar",
   "menu.delete": "Suprimir",
   "menu.mouse": "Paramètres",
+  "menu.update": "Actualizacion",
   "menu.home": "Acuèlh",
   "menu.language": "Lenga",
   "menu.exit": "Quitar",
@@ -267,9 +268,12 @@
   "fx.static": "Estatic",
   "fx.breath": "Respiracion",
   "fx.spectrum": "Cicle d'espèctre",
+  "fx.wave": "Onda",
   "fx.reactive": "Reactiu",
   "speed.slow": "Lent",
   "speed.fast": "Rapid",
+  "osd.macro_running": "La macro s'executa",
+  "osd.macro_stopped": "La macro s'es arrestada",
   "settings.osd": "Durada de la notificacion DPI",
   "settings.osd_unit": "segondas",
   "settings.osd_pos": "Posicion de la notificacion DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Acabar e crear lo jornal",
   "calib.close": "Tampar",
   "calib.device_known": "Aqueste modèl es definit dins devices.json.",
-  "calib.device_unknown": "Aqueste modèl es pas definit dins devices.json."
+  "settings.updates": "Actualizacions automaticas",   "update.title": "Actualizacion del logicial",   "update.interval_6h": "Cada 6 oras",   "update.interval_12h": "Cada 12 oras",   "update.interval_24h": "Cada 24 oras",   "update.interval_3d": "Cada 3 jorns",   "update.interval_7d": "Cada 7 jorns",   "update.current": "Version installada: {0}",   "update.available": "L'actualizacion es prèsta. Installar ara?",   "update.install": "Actualizar ara",   "update.later": "Anullar",   "update.cancel": "Anullar",   "update.close": "Tampar",   "update.failed": "L'actualizacion a fracassat:",   "update.phase_check": "Recèrca d'actualizacions",   "update.phase_download": "Telecargament del paquet",   "update.phase_verify": "Verificacion del paquet",   "update.phase_extract": "Extraccion dels fichièrs",   "update.phase_apply": "Installacion dels fichièrs",   "update.phase_error": "L'actualizacion a fracassat",   "calib.device_unknown": "Aqueste modèl es pas definit dins devices.json."
 }

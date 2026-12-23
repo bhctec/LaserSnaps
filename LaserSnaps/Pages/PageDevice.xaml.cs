@@ -4,9 +4,15 @@ using LaserSnaps;
 
 namespace LaserSnaps.Pages
 {
-    public partial class DevicePage : UserControl
+    public partial class DevicePage : UserControl, IPage
     {
         internal MainWindow Shell;
+
+        public void OnActivated() { }
+
+        public void OnDeactivated() { }
+
+        public void RefreshTexts() { }
 
         public DevicePage()
         {

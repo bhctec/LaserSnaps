@@ -12,6 +12,7 @@
   "about.license_continue": "Прыняць і працягнуць",
   "menu.delete": "Выдаліць",
   "menu.mouse": "Налады",
+  "menu.update": "Абнаўленне",
   "menu.home": "Галоўная",
   "menu.language": "Мова",
   "menu.exit": "Выхад",
@@ -267,9 +268,12 @@
   "fx.static": "Статычна",
   "fx.breath": "Дыханне",
   "fx.spectrum": "Цыкл спектра",
+  "fx.wave": "Хваля",
   "fx.reactive": "Рэактыўна",
   "speed.slow": "Павольна",
   "speed.fast": "Хутка",
+  "osd.macro_running": "Макрас выконваецца",
+  "osd.macro_stopped": "Макрас спынены",
   "settings.osd": "Працягласць апавяшчэння DPI",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "Пазіцыя апавяшчэння DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Завяршыць і стварыць журнал",
   "calib.close": "Закрыць",
   "calib.device_known": "Гэта мадэль вызначана ў devices.json.",
-  "calib.device_unknown": "Гэта мадэль не вызначана ў devices.json."
+  "settings.updates": "Аўтаматычныя абнаўленні",   "update.title": "Абнаўленне праграмы",   "update.interval_6h": "Кожныя 6 гадзін",   "update.interval_12h": "Кожныя 12 гадзін",   "update.interval_24h": "Кожныя 24 гадзіны",   "update.interval_3d": "Кожныя 3 дні",   "update.interval_7d": "Кожныя 7 дзён",   "update.current": "Усталяваная версія: {0}",   "update.available": "Абнаўленне гатовае. Усталяваць цяпер?",   "update.install": "Абнавіць цяпер",   "update.later": "Скасаваць",   "update.cancel": "Скасаваць",   "update.close": "Закрыць",   "update.failed": "Не ўдалося абнавіць:",   "update.phase_check": "Праверка абнаўленняў",   "update.phase_download": "Загрузка пакета",   "update.phase_verify": "Праверка пакета",   "update.phase_extract": "Распакоўка файлаў",   "update.phase_apply": "Усталяванне файлаў",   "update.phase_error": "Не ўдалося абнавіць",   "calib.device_unknown": "Гэта мадэль не вызначана ў devices.json."
 }

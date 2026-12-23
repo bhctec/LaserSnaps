@@ -12,6 +12,7 @@
   "about.license_continue": "Nyinhnaeuz caeuq baenaj",
   "menu.delete": "Cawz",
   "menu.mouse": "Gij dingh",
+  "menu.update": "Ruanjgienj",
   "menu.home": "Gijgong",
   "menu.language": "Vah",
   "menu.exit": "Ok bae",
@@ -267,9 +268,12 @@
   "fx.static": "Dingh",
   "fx.breath": "Hoqheiq",
   "fx.spectrum": "Cungj saek byaij",
+  "fx.wave": "Hem",
   "fx.reactive": "Ciuq hong",
   "speed.slow": "Menj",
   "speed.fast": "Vaiq",
+  "osd.macro_running": "Makro gonghyinh",
+  "osd.macro_stopped": "Makro dingz",
   "settings.osd": "Seiz yienj bauq DPI",
   "settings.osd_unit": "miao",
   "settings.osd_pos": "Dieg yienj bauq DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Sat caeuq guh saw",
   "calib.close": "Gap",
   "calib.device_known": "Yiengh neix gaenq raiz youq devices.json.",
-  "calib.device_unknown": "Yiengh neix mbouj raiz youq devices.json."
+  "settings.updates": "Gahcwh gangjndaeuz",   "update.title": "Ruanjgienj ndaeuz",   "update.interval_6h": "Daih 6 diemcung",   "update.interval_12h": "Daih 12 diemcung",   "update.interval_24h": "Daih 24 diemcung",   "update.interval_3d": "Daih 3 ngoenz",   "update.interval_7d": "Daih 7 ngoenz",   "update.current": "Anqgvang okbanj: {0}",   "update.available": "Ruanjgienj gaenq caez. Ndei an seixneix?",   "update.install": "Anqgvang seixneix",   "update.later": "Caw",   "update.cancel": "Caw",   "update.close": "Gven",   "update.failed": "Anqgvang mbouj baenz:",   "update.phase_check": "Cazgang anqgvang",   "update.phase_download": "Cazgang doengluzyiuj",   "update.phase_verify": "Nyeijyenq doengluzyiuj",   "update.phase_extract": "Cijhaiq unzgienq",   "update.phase_apply": "Oklaux unzgienq",   "update.phase_error": "Anqgvang mbouj baenz",   "calib.device_unknown": "Yiengh neix mbouj raiz youq devices.json."
 }

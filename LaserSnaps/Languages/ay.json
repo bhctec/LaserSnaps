@@ -12,6 +12,7 @@
   "about.license_continue": "Katuqasa sarantaña",
   "menu.delete": "Apaqaña",
   "menu.mouse": "Allinchawinaka",
+  "menu.update": "Machaqchawi",
   "menu.home": "Uta",
   "menu.language": "Aru",
   "menu.exit": "Mistuña",
@@ -267,9 +268,12 @@
   "fx.static": "Jan mayjt'iri",
   "fx.breath": "Samana",
   "fx.spectrum": "Spektru muyu",
+  "fx.wave": "Umalawa",
   "fx.reactive": "Katuqiri",
   "speed.slow": "Jank'aki",
   "speed.fast": "Utqayri",
+  "osd.macro_running": "Makro sarnaqaski",
+  "osd.macro_stopped": "Makro sayt'atawa",
   "settings.osd": "DPI yatiyawi pachapa",
   "settings.osd_unit": "sigundu",
   "settings.osd_pos": "DPI yatiyawi chiqapa",
@@ -302,5 +306,5 @@
   "calib.finish": "Tukuyaña, log luraña",
   "calib.close": "Jist'aña",
   "calib.device_known": "Aka modelox devices.json ukana qhanañchata.",
-  "calib.device_unknown": "Aka modelox devices.json ukana jan qhanañchata."
+  "settings.updates": "Automatiku machaqchawi",   "update.title": "Software machaqchawi",   "update.interval_6h": "Sapa 6 urasa",   "update.interval_12h": "Sapa 12 urasa",   "update.interval_24h": "Sapa 24 urasa",   "update.interval_3d": "Sapa 3 uru",   "update.interval_7d": "Sapa 7 uru",   "update.current": "Churat versión: {0}",   "update.available": "Machaqchawi utjiwa. Kunas churata?",   "update.install": "Kunas machaqchawima",   "update.later": "Jayt'aña",   "update.cancel": "Jayt'aña",   "update.close": "Jist'araña",   "update.failed": "Machaqchawi janiw phuqhkanti:",   "update.phase_check": "Machaqchawinak uñakipaski",   "update.phase_download": "Paquete apaqaski",   "update.phase_verify": "Paquete uñakipaski",   "update.phase_extract": "Willapinak apsuski",   "update.phase_apply": "Willapinak uskuski",   "update.phase_error": "Machaqchawi janiw phuqhkanti",   "calib.device_unknown": "Aka modelox devices.json ukana jan qhanañchata."
 }

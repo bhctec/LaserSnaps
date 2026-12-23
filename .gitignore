@@ -50,6 +50,11 @@ project.assets.json
 secrets.json
 *.secrets.json
 
+# Key material (never commit)
+*.pem
+*.key
+secrets/
+
 .vs/
 .idea/
 .vscode/
@@ -83,6 +88,8 @@ $RECYCLE.BIN/
 
 # Local scratch and tooling output
 _scratch/
+.tmp-*/
+artifacts/
 
 # Built binaries and archives must never be committed
 *.pdb

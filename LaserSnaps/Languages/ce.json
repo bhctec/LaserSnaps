@@ -12,6 +12,7 @@
   "about.license_continue": "ТӀеэца а, дӀахӀотта а",
   "menu.delete": "ДӀадаккхар",
   "menu.mouse": "Нисдарш",
+  "menu.update": "Карладаккхар",
   "menu.home": "ЦӀа",
   "menu.language": "Мотт",
   "menu.exit": "Арадалар",
@@ -267,9 +268,12 @@
   "fx.static": "Латтийна",
   "fx.breath": "Сайолу",
   "fx.spectrum": "Спектран цикл",
+  "fx.wave": "Толлам",
   "fx.reactive": "Реактивни",
   "speed.slow": "Собарца",
   "speed.fast": "Сихха",
+  "osd.macro_running": "Макро болх беш",
+  "osd.macro_stopped": "Макро совцийна",
   "settings.osd": "DPI хааман дохалла",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "DPI хааман меттиг",
@@ -302,5 +306,5 @@
   "calib.finish": "Чекхдаккхар а, лог кхоллар а",
   "calib.close": "ДӀачӀагӀдар",
   "calib.device_known": "ХӀокху модель devices.json чохь билгалйина.",
-  "calib.device_unknown": "ХӀокху модель devices.json чохь билгал ца йина."
+  "settings.updates": "Автоматически карладаккхарш",   "update.title": "Программин карладаккхар",   "update.interval_6h": "ХӀора 6 сахьтехь",   "update.interval_12h": "ХӀора 12 сахьтехь",   "update.interval_24h": "ХӀора 24 сахьтехь",   "update.interval_3d": "ХӀора 3 де даьлча",   "update.interval_7d": "ХӀора 7 де даьлча",   "update.current": "ХӀоттийна верси: {0}",   "update.available": "Карладаккхар кийча ду. ХӀинца хӀоттийла?",   "update.install": "ХӀинца карладаккха",   "update.later": "Йухатоха",   "update.cancel": "Йухатоха",   "update.close": "ДӀакъовла",   "update.failed": "Карладаккхар ца хилира:",   "update.phase_check": "Карладаккхарш таллаш",   "update.phase_download": "Пакет чуйоккхуш",   "update.phase_verify": "Пакет тӀечӀагӀдеш",   "update.phase_extract": "Файлаш схьаийцуш",   "update.phase_apply": "Файлаш хӀоттош",   "update.phase_error": "Карладаккхар ца хилира",   "calib.device_unknown": "ХӀокху модель devices.json чохь билгал ца йина."
 }

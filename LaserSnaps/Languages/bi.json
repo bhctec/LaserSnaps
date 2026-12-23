@@ -12,6 +12,7 @@
   "about.license_continue": "Akseptem mo go hed",
   "menu.delete": "Rilem",
   "menu.mouse": "Seting",
+  "menu.update": "Apdet",
   "menu.home": "Hom",
   "menu.language": "Lanwis",
   "menu.exit": "Komoaut",
@@ -267,9 +268,12 @@
   "fx.static": "Statik",
   "fx.breath": "Brid",
   "fx.spectrum": "Saekel blong spektrem",
+  "fx.wave": "Wef",
   "fx.reactive": "Riaktiv",
   "speed.slow": "Slo",
   "speed.fast": "Fas",
+  "osd.macro_running": "Makro i stap ran",
+  "osd.macro_stopped": "Makro i stop",
   "settings.osd": "Taem blong notifikaesen blong DPI",
   "settings.osd_unit": "sekon",
   "settings.osd_pos": "Ples blong notifikaesen blong DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Finisem mo kriem log",
   "calib.close": "Sarem",
   "calib.device_known": "Model ya i defin long devices.json.",
-  "calib.device_unknown": "Model ya i no defin long devices.json."
+  "settings.updates": "Otomatik apdet",   "update.title": "Apdet blong softwe",   "update.interval_6h": "Evri 6 aoa",   "update.interval_12h": "Evri 12 aoa",   "update.interval_24h": "Evri 24 aoa",   "update.interval_3d": "Evri 3 dei",   "update.interval_7d": "Evri 7 dei",   "update.current": "Vesen we i stap: {0}",   "update.available": "Apdet i rere. Instol nao?",   "update.install": "Apdet nao",   "update.later": "Kanselem",   "update.cancel": "Kanselem",   "update.close": "Satem",   "update.failed": "Apdet i no wok:",   "update.phase_check": "I stap lukaotem ol apdet",   "update.phase_download": "I stap daunlodem paket",   "update.phase_verify": "I stap sekem paket",   "update.phase_extract": "I stap karem ol fail",   "update.phase_apply": "I stap instolem ol fail",   "update.phase_error": "Apdet i no wok",   "calib.device_unknown": "Model ya i no defin long devices.json."
 }

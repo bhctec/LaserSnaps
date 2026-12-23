@@ -12,6 +12,7 @@
   "about.license_continue": "Aseita no kontinua",
   "menu.delete": "Hamos",
   "menu.mouse": "Konfigurasaun",
+  "menu.update": "Aktualizasaun",
   "menu.home": "Inísiu",
   "menu.language": "Lian",
   "menu.exit": "Sai",
@@ -267,9 +268,12 @@
   "fx.static": "Estátiku",
   "fx.breath": "Iis",
   "fx.spectrum": "Siklu espetru",
+  "fx.wave": "Onda",
   "fx.reactive": "Reativu",
   "speed.slow": "Neineik",
   "speed.fast": "Lalais",
+  "osd.macro_running": "Makro la'o",
+  "osd.macro_stopped": "Makro para",
   "settings.osd": "Durasaun notifikasaun DPI",
   "settings.osd_unit": "segundu",
   "settings.osd_pos": "Pozisaun notifikasaun DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Remata no kria log",
   "calib.close": "Taka",
   "calib.device_known": "Modelu ne'e defini iha devices.json.",
-  "calib.device_unknown": "Modelu ne'e la defini iha devices.json."
+  "settings.updates": "Aktualizasaun otomátiku",   "update.title": "Aktualizasaun software",   "update.interval_6h": "Kada 6 oras",   "update.interval_12h": "Kada 12 oras",   "update.interval_24h": "Kada 24 oras",   "update.interval_3d": "Kada 3 loron",   "update.interval_7d": "Kada 7 loron",   "update.current": "Versaun ne'ebé instala: {0}",   "update.available": "Aktualizasaun pronto ona. Instala agora?",   "update.install": "Aktualiza agora",   "update.later": "Kansela",   "update.cancel": "Kansela",   "update.close": "Taka",   "update.failed": "Aktualizasaun fali:",   "update.phase_check": "Halo verifikasaun aktualizasaun",   "update.phase_download": "Halo download pakote",   "update.phase_verify": "Halo verifikasaun pakote",   "update.phase_extract": "Halo ekstrai fail",   "update.phase_apply": "Halo instala fail",   "update.phase_error": "Aktualizasaun fali",   "calib.device_unknown": "Modelu ne'e la defini iha devices.json."
 }

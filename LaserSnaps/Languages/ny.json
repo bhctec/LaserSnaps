@@ -12,6 +12,7 @@
   "about.license_continue": "Vomerezani ndi kupitiriza",
   "menu.delete": "Chotsani",
   "menu.mouse": "Makonzedwe",
+  "menu.update": "Kusintha",
   "menu.home": "Kunyumba",
   "menu.language": "Chinenero",
   "menu.exit": "Tulukani",
@@ -267,9 +268,12 @@
   "fx.static": "Kokhazikika",
   "fx.breath": "Kupuma",
   "fx.spectrum": "Kuzungulira kwa mitundu",
+  "fx.wave": "Mafunde",
   "fx.reactive": "Koyankha",
   "speed.slow": "Pang'onopang'ono",
   "speed.fast": "Mwachangu",
+  "osd.macro_running": "Makro ikuyenda",
+  "osd.macro_stopped": "Makro yaima",
   "settings.osd": "Nthawi yowonetsera chidziwitso cha DPI",
   "settings.osd_unit": "sekondi",
   "settings.osd_pos": "Malo a chidziwitso cha DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Malizani ndi kupanga logi",
   "calib.close": "Tsekani",
   "calib.device_known": "Mtundu uwu umafotokozedwa mu devices.json.",
-  "calib.device_unknown": "Mtundu uwu sunafotokozedwe mu devices.json."
+  "settings.updates": "Zosintha zokha",   "update.title": "Kusintha kwa pulogalamu",   "update.interval_6h": "Pakatha maola 6",   "update.interval_12h": "Pakatha maola 12",   "update.interval_24h": "Pakatha maola 24",   "update.interval_3d": "Pakatha masiku 3",   "update.interval_7d": "Pakatha masiku 7",   "update.current": "Mtundu womwe wakhazikitsidwa: {0}",   "update.available": "Kusintha kwakonzeka. Kuyika tsopano?",   "update.install": "Sinthani tsopano",   "update.later": "Letsani",   "update.cancel": "Letsani",   "update.close": "Tsekani",   "update.failed": "Kusintha kwalephera:",   "update.phase_check": "Ikufufuza zosintha",   "update.phase_download": "Ikutsitsa phukusi",   "update.phase_verify": "Ikutsimikizira phukusi",   "update.phase_extract": "Ikutulutsa mafayilo",   "update.phase_apply": "Ikukhazikitsa mafayilo",   "update.phase_error": "Kusintha kwalephera",   "calib.device_unknown": "Mtundu uwu sunafotokozedwe mu devices.json."
 }

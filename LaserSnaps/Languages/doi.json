@@ -12,6 +12,7 @@
   "about.license_continue": "स्वीकार करो ते जारी रक्खो",
   "menu.delete": "मिटाओ",
   "menu.mouse": "सेटिंग्स",
+  "menu.update": "अपडेट",
   "menu.home": "होम",
   "menu.language": "भाशा",
   "menu.exit": "बाहर निकलो",
@@ -267,9 +268,12 @@
   "fx.static": "स्थिर",
   "fx.breath": "सांह",
   "fx.spectrum": "स्पेक्ट्रम चक्र",
+  "fx.wave": "तरंग",
   "fx.reactive": "प्रतिक्रियाशील",
   "speed.slow": "हौला",
   "speed.fast": "तेज़",
+  "osd.macro_running": "मैक्रो चलदा पै",
+  "osd.macro_stopped": "मैक्रो रुक गेआ",
   "settings.osd": "DPI सूचना दी अवधि",
   "settings.osd_unit": "सैकंड",
   "settings.osd_pos": "DPI सूचना दी जगह",
@@ -302,5 +306,5 @@
   "calib.finish": "पूरा करो ते लॉग बनाओ",
   "calib.close": "बंद करो",
   "calib.device_known": "इह् मॉडल devices.json च परिभाषित ऐ।",
-  "calib.device_unknown": "इह् मॉडल devices.json च परिभाषित नईं ऐ।"
+  "settings.updates": "स्वचालित अपडेट",   "update.title": "सॉफ्टवेयर अपडेट",   "update.interval_6h": "हर 6 घंटे",   "update.interval_12h": "हर 12 घंटे",   "update.interval_24h": "हर 24 घंटे",   "update.interval_3d": "हर 3 दिन",   "update.interval_7d": "हर 7 दिन",   "update.current": "स्थापित संस्करण: {0}",   "update.available": "अपडेट तैयार ऐ। हुण स्थापित करना ऐ?",   "update.install": "हुण अपडेट करो",   "update.later": "रद्द करो",   "update.cancel": "रद्द करो",   "update.close": "बंद करो",   "update.failed": "अपडेट फेल:",   "update.phase_check": "अपडेट जांचे जा रहे न",   "update.phase_download": "पैकेज डाउनलोड होआ करदा ऐ",   "update.phase_verify": "पैकेज सत्यापित होआ करदा ऐ",   "update.phase_extract": "फाइलें कड्डीआं जा रहीआं न",   "update.phase_apply": "फाइलें स्थापित होआ करदीआं न",   "update.phase_error": "अपडेट फेल",   "calib.device_unknown": "इह् मॉडल devices.json च परिभाषित नईं ऐ।"
 }

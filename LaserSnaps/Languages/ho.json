@@ -12,6 +12,7 @@
   "about.license_continue": "Abia dae bona laohai",
   "menu.delete": "Abi oho",
   "menu.mouse": "Dabu",
+  "menu.update": "Apdet",
   "menu.home": "Ruma",
   "menu.language": "Hereva",
   "menu.exit": "Raka",
@@ -267,9 +268,12 @@
   "fx.static": "Noho mau",
   "fx.breath": "Nahu",
   "fx.spectrum": "Kala ibounai vili",
+  "fx.wave": "Wef",
   "fx.reactive": "Ia kamonai",
   "speed.slow": "Haraga lasi",
   "speed.fast": "Haraga",
+  "osd.macro_running": "Makro i ran",
+  "osd.macro_stopped": "Makro i stop",
   "settings.osd": "DPI herevana ena nega",
   "settings.osd_unit": "sekini",
   "settings.osd_pos": "DPI herevana ena gabu",
@@ -302,5 +306,5 @@
   "calib.finish": "Haorea bona log karaia",
   "calib.close": "Koua",
   "calib.device_known": "Ina model be devices.json lalonai ia noho.",
-  "calib.device_unknown": "Ina model be devices.json lalonai ia noho lasi."
+  "settings.updates": "Otomatik apdet",   "update.title": "Apdet bilong sofwe",   "update.interval_6h": "Olgeta 6 aua",   "update.interval_12h": "Olgeta 12 aua",   "update.interval_24h": "Olgeta 24 aua",   "update.interval_3d": "Olgeta 3 de",   "update.interval_7d": "Olgeta 7 de",   "update.current": "Vesen i stap: {0}",   "update.available": "Apdet i redi. Instol nau?",   "update.install": "Apdet nau",   "update.later": "Kanselem",   "update.cancel": "Kanselem",   "update.close": "Pasim",   "update.failed": "Apdet i no wok:",   "update.phase_check": "I lukautim ol apdet",   "update.phase_download": "I daunlodim paket",   "update.phase_verify": "I sekim paket",   "update.phase_extract": "I kisim ol fail",   "update.phase_apply": "I instolim ol fail",   "update.phase_error": "Apdet i no wok",   "calib.device_unknown": "Ina model be devices.json lalonai ia noho lasi."
 }

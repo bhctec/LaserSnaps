@@ -12,6 +12,7 @@
   "about.license_continue": "Amukela u ya emahlweni",
   "menu.delete": "Susa",
   "menu.mouse": "Milulamiseko",
+  "menu.update": "Mindzuxo",
   "menu.home": "Kaya",
   "menu.language": "Ririmi",
   "menu.exit": "Huma",
@@ -267,9 +268,12 @@
   "fx.static": "Swiyimile",
   "fx.breath": "Ku hefemula",
   "fx.spectrum": "Nkhendlo wa mihlovo",
+  "fx.wave": "Ripfumelo",
   "fx.reactive": "Swi hlamula",
   "speed.slow": "Hi ku nonoka",
   "speed.fast": "Hi ku hatlisa",
+  "osd.macro_running": "Makro yi ya famba",
+  "osd.macro_stopped": "Makro yi yime",
   "settings.osd": "Nkarhi wa xitiviso xa DPI",
   "settings.osd_unit": "tisekoni",
   "settings.osd_pos": "Xiyimo xa xitiviso xa DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Hetisa u endla log",
   "calib.close": "Pfala",
   "calib.device_known": "Muxaka lowu wu hlamuseriwile eka devices.json.",
-  "calib.device_unknown": "Muxaka lowu a wu hlamuseriwanga eka devices.json."
+  "settings.updates": "Mindzuxo ya othomathiki",   "update.title": "Mindzuxo ya software",   "update.interval_6h": "Endzhaku ka tiawara ta 6",   "update.interval_12h": "Endzhaku ka tiawara ta 12",   "update.interval_24h": "Endzhaku ka tiawara ta 24",   "update.interval_3d": "Endzhaku ka masiku ya 3",   "update.interval_7d": "Endzhaku ka masiku ya 7",   "update.current": "Vhezheni leyi vekeriweke: {0}",   "update.available": "Mindzuxo yi lungherile. Veka sweswi?",   "update.install": "Mindzuxo sweswi",   "update.later": "Tshika",   "update.cancel": "Tshika",   "update.close": "Pfala",   "update.failed": "Mindzuxo wu tsandzekile:",   "update.phase_check": "Ku kambisisiwa mindzuxo",   "update.phase_download": "Ku rhumeriwa phakete",   "update.phase_verify": "Ku kambisisa phakete",   "update.phase_extract": "Ku humesa tifayili",   "update.phase_apply": "Ku veka tifayili",   "update.phase_error": "Mindzuxo wu tsandzekile",   "calib.device_unknown": "Muxaka lowu a wu hlamuseriwanga eka devices.json."
 }

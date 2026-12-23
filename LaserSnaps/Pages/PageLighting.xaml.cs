@@ -18,7 +18,7 @@ using LaserSnaps.Services.Storage;
 
 namespace LaserSnaps.Pages
 {
-    public partial class LightingPage : UserControl
+    public partial class LightingPage : UserControl, IPage
     {
         internal MainWindow Shell;
 
@@ -64,16 +64,41 @@ namespace LaserSnaps.Pages
             "673AB7", "FF00FF", "E91E63"
         };
 
+        private bool _initDone;
+        private bool _activated;
+
         internal void InitLighting()
         {
+            if (_initDone) return;
+            _initDone = true;
             try
             {
-                BuildSwatches();
                 EnsurePickerBitmaps();
+                if (_activated) BuildSwatches();
                 RefreshLightingLanguage();
                 RefreshLighting();
             }
             catch { }
+        }
+
+        public void OnActivated()
+        {
+            try
+            {
+                _activated = true;
+                if (!_initDone) { InitLighting(); return; }
+                BuildSwatches();
+                RefreshLighting();
+            }
+            catch { }
+        }
+
+        public void OnDeactivated() { }
+
+        public void RefreshTexts()
+        {
+            if (!_activated) return;
+            try { RefreshLightingLanguage(); } catch { }
         }
 
 
@@ -105,7 +130,7 @@ namespace LaserSnaps.Pages
                 b.Margin = new Thickness(0, 0, 6, 6);
                 b.Padding = new Thickness(0);
                 b.Tag = LightZones.NormHex(hex);
-                try { b.Background = new SolidColorBrush(c); } catch { }
+                try { var brush = new SolidColorBrush(c); brush.Freeze(); b.Background = brush; } catch { }
                 try { b.ToolTip = "#" + b.Tag; } catch { }
                 b.Click += Swatch_Click;
                 return b;
@@ -422,9 +447,18 @@ namespace LaserSnaps.Pages
                 try
                 {
                     if (ColorPreview != null)
-                        ColorPreview.Background = c.HasValue
-                            ? (Brush)new SolidColorBrush(c.Value)
-                            : Brushes.Transparent;
+                    {
+                        if (c.HasValue)
+                        {
+                            var brush = new SolidColorBrush(c.Value);
+                            brush.Freeze();
+                            ColorPreview.Background = brush;
+                        }
+                        else
+                        {
+                            ColorPreview.Background = Brushes.Transparent;
+                        }
+                    }
                 }
                 catch { }
                 try
@@ -786,6 +820,7 @@ namespace LaserSnaps.Pages
                 }
                 if (Shell.LightEffect == null || !_lightEffects.Contains(Shell.LightEffect))
                     Shell.LightEffect = PreferStaticFallback(_lightEffects);
+                if (!_activated) return;
                 SyncSpeedVisibility();
                 RebuildZoneCombo();
                 RebuildFxCombos();

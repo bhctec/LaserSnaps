@@ -12,6 +12,7 @@
   "about.license_continue": "Samþykkja og halda áfram",
   "menu.delete": "Eyða",
   "menu.mouse": "Stillingar",
+  "menu.update": "Uppfærsla",
   "menu.home": "Heim",
   "menu.language": "Tungumál",
   "menu.exit": "Hætta",
@@ -267,9 +268,12 @@
   "fx.static": "Stöðugt",
   "fx.breath": "Andardráttur",
   "fx.spectrum": "Litrófshringur",
+  "fx.wave": "Bylgja",
   "fx.reactive": "Viðbragð",
   "speed.slow": "Hægt",
   "speed.fast": "Hratt",
+  "osd.macro_running": "Makró keyrir",
+  "osd.macro_stopped": "Makró stöðvað",
   "settings.osd": "Lengd DPI-tilkynningar",
   "settings.osd_unit": "sekúndur",
   "settings.osd_pos": "Staðsetning DPI-tilkynningar",
@@ -302,5 +306,5 @@
   "calib.finish": "Ljúka og búa til annál",
   "calib.close": "Loka",
   "calib.device_known": "Þetta módel er skilgreint í devices.json.",
-  "calib.device_unknown": "Þetta módel er ekki skilgreint í devices.json."
+  "settings.updates": "Sjálfvirkar uppfærslur",   "update.title": "Hugbúnaðaruppfærsla",   "update.interval_6h": "Á 6 klst. fresti",   "update.interval_12h": "Á 12 klst. fresti",   "update.interval_24h": "Á 24 klst. fresti",   "update.interval_3d": "Á 3 daga fresti",   "update.interval_7d": "Á 7 daga fresti",   "update.current": "Uppsett útgáfa: {0}",   "update.available": "Uppfærslan er tilbúin. Setja upp núna?",   "update.install": "Uppfæra núna",   "update.later": "Hætta við",   "update.cancel": "Hætta við",   "update.close": "Loka",   "update.failed": "Uppfærsla mistókst:",   "update.phase_check": "Leita að uppfærslum",   "update.phase_download": "Hleður niður pakkanum",   "update.phase_verify": "Staðfestir pakkann",   "update.phase_extract": "Afþjappar skrám",   "update.phase_apply": "Setur upp skrár",   "update.phase_error": "Uppfærsla mistókst",   "calib.device_unknown": "Þetta módel er ekki skilgreint í devices.json."
 }

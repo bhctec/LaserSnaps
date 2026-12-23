@@ -12,6 +12,7 @@
   "about.license_continue": "Accettà è cuntinuà",
   "menu.delete": "Supprime",
   "menu.mouse": "Paràmetri",
+  "menu.update": "Rinfrescata",
   "menu.home": "Accolta",
   "menu.language": "Lingua",
   "menu.exit": "Esce",
@@ -267,9 +268,12 @@
   "fx.static": "Staticu",
   "fx.breath": "Respirazione",
   "fx.spectrum": "Ciculu di spettru",
+  "fx.wave": "Onda",
   "fx.reactive": "Reattivu",
   "speed.slow": "Lentu",
   "speed.fast": "Veloce",
+  "osd.macro_running": "A macro hè in esecuzione",
+  "osd.macro_stopped": "A macro hè ferma",
   "settings.osd": "Durata di a nutificazione DPI",
   "settings.osd_unit": "secondi",
   "settings.osd_pos": "Pusizione di a nutificazione DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Finisce è creà u registru",
   "calib.close": "Chjude",
   "calib.device_known": "Stu modellu hè definitu in devices.json.",
-  "calib.device_unknown": "Stu modellu ùn hè micca definitu in devices.json."
+  "settings.updates": "Rinfrescate automatiche",   "update.title": "Rinfrescata di u software",   "update.interval_6h": "Ogni 6 ore",   "update.interval_12h": "Ogni 12 ore",   "update.interval_24h": "Ogni 24 ore",   "update.interval_3d": "Ogni 3 ghjorni",   "update.interval_7d": "Ogni 7 ghjorni",   "update.current": "Versione installata: {0}",   "update.available": "A rinfrescata hè pronta. Installa avà?",   "update.install": "Rinfrescà avà",   "update.later": "Annullà",   "update.cancel": "Annullà",   "update.close": "Chjude",   "update.failed": "A rinfrescata hè fallita:",   "update.phase_check": "Ricerca di rinfrescate",   "update.phase_download": "Scaricamentu di u pacchettu",   "update.phase_verify": "Verificazione di u pacchettu",   "update.phase_extract": "Estrazione di i schedarii",   "update.phase_apply": "Installazione di i schedarii",   "update.phase_error": "A rinfrescata hè fallita",   "calib.device_unknown": "Stu modellu ùn hè micca definitu in devices.json."
 }

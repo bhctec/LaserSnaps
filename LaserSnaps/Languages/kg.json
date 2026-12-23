@@ -12,6 +12,7 @@
   "about.license_continue": "Kundima ye kulutidi",
   "menu.delete": "Kukatula",
   "menu.mouse": "Baparametre",
+  "menu.update": "Kusoba",
   "menu.home": "Luyantiku",
   "menu.language": "Ndinga",
   "menu.exit": "Kubasika",
@@ -267,9 +268,12 @@
   "fx.static": "Ya kukindama",
   "fx.breath": "Kupema",
   "fx.spectrum": "Mizungu ya spektre",
+  "fx.wave": "Mbongo",
   "fx.reactive": "Kuyitaba",
   "speed.slow": "Ya malemba",
   "speed.fast": "Ya nkukuma",
+  "osd.macro_running": "Makro ke tambula",
+  "osd.macro_stopped": "Makro kusukidi",
   "settings.osd": "Ntangu ya kumonisa DPI",
   "settings.osd_unit": "basekunde",
   "settings.osd_pos": "Kisika ya kumonisa DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Kumanisa mpe kusala logro",
   "calib.close": "Kukanga",
   "calib.device_known": "Modelo yayi me tendulama na devices.json.",
-  "calib.device_unknown": "Modelo yayi me tendulama ve na devices.json."
+  "settings.updates": "Kusoba ya otomatiki",   "update.title": "Kusoba ya programe",   "update.interval_6h": "Konzo ya 6",   "update.interval_12h": "Konzo ya 12",   "update.interval_24h": "Konzo ya 24",   "update.interval_3d": "Kilumbu ya 3",   "update.interval_7d": "Kilumbu ya 7",   "update.current": "Versio ya tulwa: {0}",   "update.available": "Kusoba ke ko. Kutula ntangu yayi?",   "update.install": "Soba ntangu yayi",   "update.later": "Kukatula",   "update.cancel": "Kukatula",   "update.close": "Kukanga",   "update.failed": "Kusoba kuvutukidi:",   "update.phase_check": "Ke katala kusoba",   "update.phase_download": "Ke kazenga paketi",   "update.phase_verify": "Ke katala paketi",   "update.phase_extract": "Ke kabula mafisye",   "update.phase_apply": "Ke katula mafisye",   "update.phase_error": "Kusoba kuvutukidi",   "calib.device_unknown": "Modelo yayi me tendulama ve na devices.json."
 }

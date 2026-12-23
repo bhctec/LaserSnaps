@@ -10,17 +10,21 @@ namespace LaserSnaps.Services.Storage
 {
     public static class AppPaths
     {
+        private static string _settingsDir;
+
         public static string SettingsDir
         {
             get
             {
                 try
                 {
+                    if (!string.IsNullOrEmpty(_settingsDir)) return _settingsDir;
                     string dir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "settings");
                     if (!IsDesignMode())
                     {
                         try { Directory.CreateDirectory(dir); } catch { }
                     }
+                    _settingsDir = dir;
                     return dir;
                 }
                 catch { return "settings"; }
@@ -73,6 +77,8 @@ namespace LaserSnaps.Services.Storage
             }
             catch { return; }
             try { CfgMigration.EnsureAll(); } catch { }
+            try { GeneralStore.InvalidateCache(); } catch { }
+            try { ProfileStore.InvalidateAllCaches(); } catch { }
         }
     }
 
@@ -157,10 +163,47 @@ namespace LaserSnaps.Services.Storage
 
         private const long MaxReadBytes = 32768;
 
+        private static readonly object CacheGate = new object();
+        private static Dictionary<string, string> _cache;
+
         private static string FilePath()
         {
             try { return Path.Combine(AppPaths.SettingsDir, FileName); }
             catch { return FileName; }
+        }
+
+        public static void InvalidateCache()
+        {
+            lock (CacheGate) { _cache = null; }
+        }
+
+        private static Dictionary<string, string> LoadLocked()
+        {
+            if (_cache != null) return _cache;
+            var map = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            try
+            {
+                string file = FilePath();
+                if (File.Exists(file))
+                {
+                    string text = SafeFile.ReadTextFile(file, MaxReadBytes);
+                    if (!string.IsNullOrEmpty(text))
+                    {
+                        foreach (string raw in text.Split(new char[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries))
+                        {
+                            if (string.IsNullOrWhiteSpace(raw)) continue;
+                            int eq = raw.IndexOf('=');
+                            if (eq <= 0) continue;
+                            string k = raw.Substring(0, eq).Trim();
+                            if (k.Length == 0) continue;
+                            map[k] = raw.Substring(eq + 1).Trim();
+                        }
+                    }
+                }
+            }
+            catch { }
+            _cache = map;
+            return map;
         }
 
         public static string Get(string key, string fallback)
@@ -168,19 +211,11 @@ namespace LaserSnaps.Services.Storage
             try
             {
                 if (string.IsNullOrEmpty(key)) return fallback;
-                string file = FilePath();
-                if (!File.Exists(file)) return fallback;
-                string text = SafeFile.ReadTextFile(file, MaxReadBytes);
-                if (string.IsNullOrEmpty(text)) return fallback;
-                foreach (string raw in text.Split(new char[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries))
+                lock (CacheGate)
                 {
-                    if (string.IsNullOrWhiteSpace(raw)) continue;
-                    int eq = raw.IndexOf('=');
-                    if (eq <= 0) continue;
-                    string k = raw.Substring(0, eq).Trim();
-                    if (!k.Equals(key, StringComparison.OrdinalIgnoreCase)) continue;
-                    string v = raw.Substring(eq + 1).Trim();
-                    return string.IsNullOrEmpty(v) ? fallback : v;
+                    string v;
+                    if (LoadLocked().TryGetValue(key, out v))
+                        return string.IsNullOrEmpty(v) ? fallback : v;
                 }
             }
             catch { }
@@ -244,6 +279,10 @@ namespace LaserSnaps.Services.Storage
                 {
                     try { DiagnosticLog.Warn("settings.write_failed key=" + key); } catch { }
                 }
+                else
+                {
+                    InvalidateCache();
+                }
                 return saved;
             }
             catch { return false; }
@@ -266,6 +305,9 @@ namespace LaserSnaps.Services.Storage
 
         private const long MaxFileBytes = 256;
 
+        private static readonly object CacheGate = new object();
+        private static List<string> _cache;
+
         private static string FilePath()
         {
             try
@@ -276,25 +318,42 @@ namespace LaserSnaps.Services.Storage
             catch { return string.Empty; }
         }
 
-        public static List<string> Load()
+        private static void InvalidateCache()
         {
+            lock (CacheGate) { _cache = null; }
+        }
+
+        private static List<string> LoadLocked()
+        {
+            if (_cache != null) return _cache;
             var list = new List<string>();
             try
             {
                 string file = FilePath();
                 string text = SafeFile.ReadTextFile(file, MaxFileBytes);
-                if (text == null) return list;
-                string[] lines = text.Split(new char[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
-                foreach (string raw in lines)
+                if (text != null)
                 {
-                    if (list.Count >= Max) break;
-                    string hex = LightZones.NormHex(raw);
-                    if (string.IsNullOrEmpty(hex) || list.Contains(hex)) continue;
-                    list.Add(hex);
+                    string[] lines = text.Split(new char[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
+                    foreach (string raw in lines)
+                    {
+                        if (list.Count >= Max) break;
+                        string hex = LightZones.NormHex(raw);
+                        if (string.IsNullOrEmpty(hex) || list.Contains(hex)) continue;
+                        list.Add(hex);
+                    }
                 }
             }
             catch { }
+            _cache = list;
             return list;
+        }
+
+        public static List<string> Load()
+        {
+            lock (CacheGate)
+            {
+                return new List<string>(LoadLocked());
+            }
         }
 
         private static bool Save(List<string> hexes)
@@ -315,7 +374,9 @@ namespace LaserSnaps.Services.Storage
                         sb.Append(hex).Append(Environment.NewLine);
                     }
                 }
-                return SafeFile.WriteTextAtomic(file, sb.ToString());
+                bool saved = SafeFile.WriteTextAtomic(file, sb.ToString());
+                if (saved) InvalidateCache();
+                return saved;
             }
             catch { return false; }
         }

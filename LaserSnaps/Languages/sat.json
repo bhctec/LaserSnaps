@@ -12,6 +12,7 @@
   "about.license_continue": "ᱢᱟᱱᱟᱣ ᱠᱟᱛᱮ ᱞᱟᱦᱟ ᱪᱟᱞᱟᱜ ᱢᱮ",
   "menu.delete": "ᱢᱮᱴᱟᱣ ᱢᱮ",
   "menu.mouse": "ᱥᱮᱴᱤᱝ",
+  "menu.update": "ᱟᱯᱰᱮᱴ",
   "menu.home": "ᱚᱲᱟᱜ",
   "menu.language": "ᱯᱟᱹᱨᱥᱤ",
   "menu.exit": "ᱚᱰᱚᱠ",
@@ -267,9 +268,12 @@
   "fx.static": "ᱛᱷᱤᱨ",
   "fx.breath": "ᱥᱟᱦᱮᱸᱡ",
   "fx.spectrum": "ᱥᱯᱮᱠᱴᱨᱚᱢ ᱪᱟᱠᱨᱟ",
+  "fx.wave": "ᱫᱚᱨᱭᱟ ᱛᱚᱴᱮ",
   "fx.reactive": "ᱛᱟᱹᱯᱤᱥᱟᱱ",
   "speed.slow": "ᱦᱟᱹᱞᱤ",
   "speed.fast": "ᱞᱚᱜᱚᱱ",
+  "osd.macro_running": "ᱢᱮᱠᱨᱳ ᱪᱟᱞᱟᱜ ᱠᱟᱱᱟ",
+  "osd.macro_stopped": "ᱢᱮᱠᱨᱳ ᱛᱤᱸᱜᱩ ᱮᱱᱟ",
   "settings.osd": "DPI ᱞᱟᱹᱭ ᱚᱠᱛᱚ",
   "settings.osd_unit": "ᱴᱤᱯ",
   "settings.osd_pos": "DPI ᱞᱟᱹᱭ ᱴᱷᱟᱶ",
@@ -302,5 +306,5 @@
   "calib.finish": "ᱢᱩᱪᱟᱹᱫ ᱠᱟᱛᱮ ᱞᱚᱜᱽ ᱵᱮᱱᱟᱣ ᱢᱮ",
   "calib.close": "ᱵᱚᱸᱫᱚᱭ ᱢᱮ",
   "calib.device_known": "ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ devices.json ᱨᱮ ᱞᱟᱹᱭ ᱟᱠᱟᱱᱟ᱾",
-  "calib.device_unknown": "ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ devices.json ᱨᱮ ᱞᱟᱹᱭ ᱟᱠᱟᱱ ᱵᱟᱹᱱᱩᱜᱼᱟ᱾"
+  "settings.updates": "ᱥᱣᱚᱭᱚᱝ ᱟᱯᱰᱮᱴ",   "update.title": "ᱥᱚᱯᱴᱣᱮᱨ ᱟᱯᱰᱮᱴ",   "update.interval_6h": "ᱡᱚᱛᱚ 6 ᱴᱟᱲᱟᱝ",   "update.interval_12h": "ᱡᱚᱛᱚ 12 ᱴᱟᱲᱟᱝ",   "update.interval_24h": "ᱡᱚᱛᱚ 24 ᱴᱟᱲᱟᱝ",   "update.interval_3d": "ᱡᱚᱛᱚ 3 ᱢᱟᱦᱟ",   "update.interval_7d": "ᱡᱚᱛᱚ 7 ᱢᱟᱦᱟ",   "update.current": "ᱞᱟᱜᱟᱣ ᱟᱠᱟᱱ ᱵᱷᱟᱨᱥᱚᱱ: {0}",   "update.available": "ᱟᱯᱰᱮᱴ ᱥᱟᱯᱲᱟᱣ ᱟᱠᱟᱱᱟ᱾ ᱱᱤᱛ ᱞᱟᱜᱟᱣ ᱠᱟᱜᱼᱟ?",   "update.install": "ᱱᱤᱛ ᱟᱯᱰᱮᱴ ᱢᱮ",   "update.later": "ᱵᱟᱛᱤᱞ ᱢᱮ",   "update.cancel": "ᱵᱟᱛᱤᱞ ᱢᱮ",   "update.close": "ᱵᱚᱸᱫ ᱢᱮ",   "update.failed": "ᱟᱯᱰᱮᱴ ᱵᱟᱝ ᱥᱟᱹᱛ ᱞᱮᱱᱟ:",   "update.phase_check": "ᱟᱯᱰᱮᱴ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ",   "update.phase_download": "ᱯᱮᱠᱮᱡ ᱰᱟᱣᱩᱱᱞᱳᱰᱚᱜ ᱠᱟᱱᱟ",   "update.phase_verify": "ᱯᱮᱠᱮᱡ ᱯᱨᱚᱢᱟᱱᱤᱛᱚᱜ ᱠᱟᱱᱟ",   "update.phase_extract": "ᱨᱮᱫ ᱠᱚ ᱚᱰᱚᱠᱚᱜ ᱠᱟᱱᱟ",   "update.phase_apply": "ᱨᱮᱫ ᱠᱚ ᱞᱟᱜᱟᱣᱚᱜ ᱠᱟᱱᱟ",   "update.phase_error": "ᱟᱯᱰᱮᱴ ᱵᱟᱝ ᱥᱟᱹᱛ ᱞᱮᱱᱟ",   "calib.device_unknown": "ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ devices.json ᱨᱮ ᱞᱟᱹᱭ ᱟᱠᱟᱱ ᱵᱟᱹᱱᱩᱜᱼᱟ᱾"
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "मानि सिगां बायदि",
   "menu.delete": "मुसुख",
   "menu.mouse": "सेटिंग्स",
+  "menu.update": "अपडेट",
   "menu.home": "नो",
   "menu.language": "राव",
   "menu.exit": "उदुं",
@@ -267,9 +268,12 @@
   "fx.static": "थार",
   "fx.breath": "हांख्राब",
   "fx.spectrum": "स्पेक्ट्रम चक्र",
+  "fx.wave": "दै गुबुन",
   "fx.reactive": "रिएक्टिभ",
   "speed.slow": "रुगुं",
   "speed.fast": "गोख्रै",
+  "osd.macro_running": "मेक्रो खारना",
+  "osd.macro_stopped": "मेक्रो थाबनाय",
   "settings.osd": "DPI बिजिरनाय सम",
   "settings.osd_unit": "सेकेन्ड",
   "settings.osd_pos": "DPI बिजिरनाय जायगा",
@@ -302,5 +306,5 @@
   "calib.finish": "लोब आरो लग बानाय",
   "calib.close": "बन्द खालाम",
   "calib.device_known": "बे मडेलखौ devices.json आव फोरमान खालामनाय दं।",
-  "calib.device_unknown": "बे मडेलखौ devices.json आव फोरमान खालामनाय नंगा।"
+  "settings.updates": "गावनि अपडेट",   "update.title": "सफ्टवेयर अपडेट",   "update.interval_6h": "मोन 6 घन्टा",   "update.interval_12h": "मोन 12 घन्टा",   "update.interval_24h": "मोन 24 घन्टा",   "update.interval_3d": "मोन 3 सान",   "update.interval_7d": "मोन 7 सान",   "update.current": "स्थापित भर्सन: {0}",   "update.available": "अपडेट तयार दं। दा स्थापित खालामना?",   "update.install": "दा अपडेट खालाम",   "update.later": "बातिल खालाम",   "update.cancel": "बातिल खालाम",   "update.close": "बन्द खालाम",   "update.failed": "अपडेट जायाखै:",   "update.phase_check": "अपडेट नायगिरना",   "update.phase_download": "प्याकेज डाउनलोड जागिरना",   "update.phase_verify": "प्याकेज सत्यापित जागिरना",   "update.phase_extract": "फाइल उदांनाय जागिरना",   "update.phase_apply": "फाइल स्थापित जागिरना",   "update.phase_error": "अपडेट जायाखै",   "calib.device_unknown": "बे मडेलखौ devices.json आव फोरमान खालामनाय नंगा।"
 }

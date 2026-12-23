@@ -12,6 +12,7 @@
   "about.license_continue": "Kukwata ne kulondelela",
   "menu.delete": "Kudima",
   "menu.mouse": "Bilongwa",
+  "menu.update": "Kuibuela",
   "menu.home": "Kaya",
   "menu.language": "Ludimi",
   "menu.exit": "Kufuma",
@@ -267,9 +268,12 @@
   "fx.static": "Kukoma",
   "fx.breath": "Kupema",
   "fx.spectrum": "Kusaluka kwa milulundo",
+  "fx.wave": "Mbudi",
   "fx.reactive": "Kukumbuka",
   "speed.slow": "Kakese",
   "speed.fast": "Lubilo",
+  "osd.macro_running": "Makro udi ukwenda",
+  "osd.macro_stopped": "Makro wimene",
   "settings.osd": "Nshika wa ndumbulwilo wa DPI",
   "settings.osd_unit": "masegondo",
   "settings.osd_pos": "Mukengo wa ndumbulwilo wa DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Kupwa ne kufumba mukanda",
   "calib.close": "Kukandika",
   "calib.device_known": "Awu mukalo usonekwe mu devices.json.",
-  "calib.device_unknown": "Awu mukalo ka usonekwe mu devices.json."
+  "settings.updates": "Bidimu bia pa buloba bwine",   "update.title": "Bidimu bia porogaramu",   "update.interval_6h": "Pa nsaa 6",   "update.interval_12h": "Pa nsaa 12",   "update.interval_24h": "Pa nsaa 24",   "update.interval_3d": "Pa mafuku 3",   "update.interval_7d": "Pa mafuku 7",   "update.current": "Versio ulongololwe: {0}",   "update.available": "Kuibuela kwa bua. Kuibuela binobino?",   "update.install": "Kuibuela binobino",   "update.later": "Kusumbula",   "update.cancel": "Kusumbula",   "update.close": "Kukengelela",   "update.failed": "Kuibuela kufikile ko:",   "update.phase_check": "Kutungunuka na kumona bidimu",   "update.phase_download": "Kutula pakete",   "update.phase_verify": "Kumona pakete",   "update.phase_extract": "Kubikula mifidi",   "update.phase_apply": "Kubaka mifidi",   "update.phase_error": "Kuibuela kufikile ko",   "calib.device_unknown": "Awu mukalo ka usonekwe mu devices.json."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Ndima mpe koba",
   "menu.delete": "Limwisa",
   "menu.mouse": "Mabongisi",
+  "menu.update": "Mbongwana",
   "menu.home": "Ndako",
   "menu.language": "Monɔkɔ",
   "menu.exit": "Bima",
@@ -267,9 +268,12 @@
   "fx.static": "Etiyami",
   "fx.breath": "Kopema",
   "fx.spectrum": "Sikɛlɛ ya ba lángi",
+  "fx.wave": "Mbu",
   "fx.reactive": "Eyanolaka",
   "speed.slow": "Malɛmbɛ",
   "speed.fast": "Mbangu",
+  "osd.macro_running": "Makro ezali kokima",
+  "osd.macro_stopped": "Makro ekangaki",
   "settings.osd": "Ntango ya nsango ya DPI",
   "settings.osd_unit": "sɛkɔndɛ",
   "settings.osd_pos": "Esika ya nsango ya DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Suka mpe sala log",
   "calib.close": "Kanga",
   "calib.device_known": "Modɛlɛ oyo ekomami na devices.json.",
-  "calib.device_unknown": "Modɛlɛ oyo ekomami na devices.json te."
+  "settings.updates": "Mbongwana ya otomatiki",   "update.title": "Mbongwana ya porogaramu",   "update.interval_6h": "Nsima ya ngonga 6",   "update.interval_12h": "Nsima ya ngonga 12",   "update.interval_24h": "Nsima ya ngonga 24",   "update.interval_3d": "Nsima ya mikolo 3",   "update.interval_7d": "Nsima ya mikolo 7",   "update.current": "Versio etiami: {0}",   "update.available": "Mbongwana ebongisami. Kotia sikoyo?",   "update.install": "Bongisa sikoyo",   "update.later": "Kosuka",   "update.cancel": "Kosuka",   "update.close": "Kokanga",   "update.failed": "Mbongwana elongaki te:",   "update.phase_check": "Ezali koluka mbongwana",   "update.phase_download": "Ezali kokita pakɛ",   "update.phase_verify": "Ezali kondimisa pakɛ",   "update.phase_extract": "Ezali kobimisa bifayé",   "update.phase_apply": "Ezali kotia bifayé",   "update.phase_error": "Mbongwana elongaki te",   "calib.device_unknown": "Modɛlɛ oyo ekomami na devices.json te."
 }

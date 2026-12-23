@@ -12,6 +12,7 @@
   "about.license_continue": "동의하고 계속",
   "menu.delete": "삭제",
   "menu.mouse": "설정",
+  "menu.update": "업데이트",
   "menu.home": "홈",
   "menu.language": "언어",
   "menu.exit": "종료",
@@ -267,9 +268,12 @@
   "fx.static": "정적",
   "fx.breath": "호흡",
   "fx.spectrum": "스펙트럼 주기",
+  "fx.wave": "파형",
   "fx.reactive": "반응형",
   "speed.slow": "느리게",
   "speed.fast": "빠르게",
+  "osd.macro_running": "매크로 실행 중",
+  "osd.macro_stopped": "매크로 중지됨",
   "settings.osd": "DPI 알림 지속 시간",
   "settings.osd_unit": "초",
   "settings.osd_pos": "DPI 알림 위치",
@@ -302,5 +306,5 @@
   "calib.finish": "완료하고 로그 만들기",
   "calib.close": "닫기",
   "calib.device_known": "이 모델은 devices.json에 정의되어 있습니다.",
-  "calib.device_unknown": "이 모델은 devices.json에 정의되어 있지 않습니다."
+  "settings.updates": "자동 업데이트",   "update.title": "소프트웨어 업데이트",   "update.interval_6h": "6시간마다",   "update.interval_12h": "12시간마다",   "update.interval_24h": "24시간마다",   "update.interval_3d": "3일마다",   "update.interval_7d": "7일마다",   "update.current": "설치된 버전: {0}",   "update.available": "업데이트가 준비되었습니다. 지금 설치하시겠습니까?",   "update.install": "지금 업데이트",   "update.later": "취소",   "update.cancel": "취소",   "update.close": "닫기",   "update.failed": "업데이트 실패:",   "update.phase_check": "업데이트 확인 중",   "update.phase_download": "패키지 다운로드 중",   "update.phase_verify": "패키지 확인 중",   "update.phase_extract": "파일 추출 중",   "update.phase_apply": "파일 설치 중",   "update.phase_error": "업데이트 실패",   "calib.device_unknown": "이 모델은 devices.json에 정의되어 있지 않습니다."
 }

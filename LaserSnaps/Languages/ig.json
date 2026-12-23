@@ -12,6 +12,7 @@
   "about.license_continue": "Nabata ma gaa n'ihu",
   "menu.delete": "Hichapụ",
   "menu.mouse": "Ntọala",
+  "menu.update": "Mmelite",
   "menu.home": "Ụlọ",
   "menu.language": "Asụsụ",
   "menu.exit": "Pụọ",
@@ -267,9 +268,12 @@
   "fx.static": "Kwụ ọtọ",
   "fx.breath": "Ume",
   "fx.spectrum": "Usoro spectrum",
+  "fx.wave": "Ebili mmiri",
   "fx.reactive": "Na-anabata",
   "speed.slow": "Nwayọọ",
   "speed.fast": "Ọsọ ọsọ",
+  "osd.macro_running": "Makro na-agba",
+  "osd.macro_stopped": "Makro kwụsịrị",
   "settings.osd": "Oge ngosi DPI",
   "settings.osd_unit": "sekọnd",
   "settings.osd_pos": "Ebe ngosi DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Mechaa ma mepụta ndekọ",
   "calib.close": "Mechie",
   "calib.device_known": "Akọwara ụdị a na devices.json.",
-  "calib.device_unknown": "Akọwaghị ụdị a na devices.json."
+  "settings.updates": "Mmelite akpaka",   "update.title": "Mmelite sọftụwia",   "update.interval_6h": "Kwa awa 6",   "update.interval_12h": "Kwa awa 12",   "update.interval_24h": "Kwa awa 24",   "update.interval_3d": "Kwa ụbọchị 3",   "update.interval_7d": "Kwa ụbọchị 7",   "update.current": "Ụdị etinyere: {0}",   "update.available": "Mmelite dị njikere. Tinye ya ugbu a?",   "update.install": "Melite ugbu a",   "update.later": "Kagbuo",   "update.cancel": "Kagbuo",   "update.close": "Mechie",   "update.failed": "Mmelite dara:",   "update.phase_check": "Na-enyocha mmelite",   "update.phase_download": "Na-ebudata ngwugwu",   "update.phase_verify": "Na-enyocha ngwugwu",   "update.phase_extract": "Na-ewepụta faịlụ",   "update.phase_apply": "Na-etinye faịlụ",   "update.phase_error": "Mmelite dara",   "calib.device_unknown": "Akọwaghị ụdị a na devices.json."
 }

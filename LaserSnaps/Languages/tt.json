@@ -12,6 +12,7 @@
   "about.license_continue": "Кабул итү һәм дәвам итү",
   "menu.delete": "Бетерү",
   "menu.mouse": "Көйләүләр",
+  "menu.update": "Яңарту",
   "menu.home": "Баш бит",
   "menu.language": "Тел",
   "menu.exit": "Чыгу",
@@ -267,9 +268,12 @@
   "fx.static": "Статик",
   "fx.breath": "Сулыш",
   "fx.spectrum": "Спектр циклы",
+  "fx.wave": "Дулкын",
   "fx.reactive": "Реактив",
   "speed.slow": "Акрын",
   "speed.fast": "Тиз",
+  "osd.macro_running": "Макрос эшли",
+  "osd.macro_stopped": "Макрос туктады",
   "settings.osd": "DPI белдерү дәвамлылыгы",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "DPI белдерү урыны",
@@ -302,5 +306,5 @@
   "calib.finish": "Тәмамлау һәм журнал булдыру",
   "calib.close": "Ябу",
   "calib.device_known": "Бу модель devices.json файлында билгеләнгән.",
-  "calib.device_unknown": "Бу модель devices.json файлында билгеләнмәгән."
+  "settings.updates": "Автоматик яңартулар",   "update.title": "Программа яңарту",   "update.interval_6h": "Һәр 6 сәгать саен",   "update.interval_12h": "Һәр 12 сәгать саен",   "update.interval_24h": "Һәр 24 сәгать саен",   "update.interval_3d": "Һәр 3 көн саен",   "update.interval_7d": "Һәр 7 көн саен",   "update.current": "Куелган версия: {0}",   "update.available": "Яңарту әзер. Хәзер куелсынмы?",   "update.install": "Хәзер яңарту",   "update.later": "Баш тарту",   "update.cancel": "Баш тарту",   "update.close": "Ябу",   "update.failed": "Яңарту уңышсыз тәмамланды:",   "update.phase_check": "Яңартулар тикшерелә",   "update.phase_download": "Пакет йөкләнә",   "update.phase_verify": "Пакет тикшерелә",   "update.phase_extract": "Файллар чыгарыла",   "update.phase_apply": "Файллар куела",   "update.phase_error": "Яңарту уңышсыз тәмамланды",   "calib.device_unknown": "Бу модель devices.json файлында билгеләнмәгән."
 }

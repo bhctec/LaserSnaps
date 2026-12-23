@@ -36,6 +36,13 @@
                                 Foreground="{DynamicResource MutedFg}"
                                 Text="AboutVersionText"
                                 x:Name="AboutVersionText" />
+                            <TextBlock Margin="0,2,0,0" FontSize="11">
+                                <Hyperlink
+                                    x:Name="AboutLink"
+                                    Foreground="{DynamicResource Accent}"
+                                    NavigateUri="https://github.com/bhctec/LaserSnaps"
+                                    RequestNavigate="AboutLink_RequestNavigate">github.com/bhctec/LaserSnaps</Hyperlink>
+                            </TextBlock>
                         </StackPanel>
                         <Button
                             Grid.Column="2"
@@ -155,6 +162,7 @@
                             <CheckBox
                                 x:Name="AutoStartCheck"
                                 Grid.Column="2"
+                                Height="28"
                                 HorizontalAlignment="Right"
                                 VerticalAlignment="Center"
                                 Checked="AutoStartCheck_Changed"
@@ -167,6 +175,46 @@
                         Margin="0,0,0,3"
                         Padding="8,7"
                         Background="{DynamicResource SettingsRowBg}"
+                        CornerRadius="4">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="12" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock
+                                x:Name="UpdateAutoTitleText"
+                                Grid.Column="0"
+                                VerticalAlignment="Center"
+                                Text="UpdateAutoTitleText"
+                                TextWrapping="Wrap" />
+                            <StackPanel
+                                Grid.Column="2"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Center"
+                                Orientation="Horizontal">
+                                <CheckBox
+                                    x:Name="UpdateAutoCheck"
+                                    Height="28"
+                                    VerticalAlignment="Center"
+                                    Checked="UpdateAutoCheck_Changed"
+                                    Content=""
+                                    Foreground="{DynamicResource AppFg}"
+                                    Unchecked="UpdateAutoCheck_Changed" />
+                                <ComboBox
+                                    x:Name="UpdateIntervalCombo"
+                                    Width="140"
+                                    Height="28"
+                                    Margin="8,0,0,0"
+                                    VerticalAlignment="Center"
+                                    SelectionChanged="UpdateIntervalCombo_SelectionChanged" />
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+                    <Border
+                        Margin="0,0,0,3"
+                        Padding="8,7"
+                        Background="{DynamicResource SettingsRowAltBg}"
                         CornerRadius="4">
                         <Grid>
                             <Grid.ColumnDefinitions>
@@ -192,7 +240,7 @@
                     <Border
                         Margin="0,0,0,3"
                         Padding="8,7"
-                        Background="{DynamicResource SettingsRowAltBg}"
+                        Background="{DynamicResource SettingsRowBg}"
                         CornerRadius="4">
                         <Grid>
                             <Grid.ColumnDefinitions>

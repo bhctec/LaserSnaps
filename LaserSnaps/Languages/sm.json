@@ -12,6 +12,7 @@
   "about.license_continue": "Talia ma faʻaauau",
   "menu.delete": "Tapeina",
   "menu.mouse": "Faʻatonuga",
+  "menu.update": "Fa'afouga",
   "menu.home": "Itulau autu",
   "menu.language": "Gagana",
   "menu.exit": "Alu i fafo",
@@ -267,9 +268,12 @@
   "fx.static": "Tumau",
   "fx.breath": "Manava",
   "fx.spectrum": "Taʻamilosaga o lanu",
+  "fx.wave": "Galu",
   "fx.reactive": "Tali atu",
   "speed.slow": "Lemu",
   "speed.fast": "Vave",
+  "osd.macro_running": "O lo'o tamo'e le makro",
+  "osd.macro_stopped": "Ua tu le makro",
   "settings.osd": "Umi o le faʻasilasilaga o le DPI",
   "settings.osd_unit": "sekone",
   "settings.osd_pos": "Tulaga o le faʻasilasilaga o le DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Faʻauma ma fai se faʻamaumauga",
   "calib.close": "Tapuni",
   "calib.device_known": "O lenei faʻataʻitaʻiga o loʻo faʻamatalaina i le devices.json.",
-  "calib.device_unknown": "O lenei faʻataʻitaʻiga e le o faʻamatalaina i le devices.json."
+  "settings.updates": "Fa'afouga otometi",   "update.title": "Fa'afouga polokalama",   "update.interval_6h": "I 6 itula",   "update.interval_12h": "I 12 itula",   "update.interval_24h": "I 24 itula",   "update.interval_3d": "I 3 aso",   "update.interval_7d": "I 7 aso",   "update.current": "Fa'afouga fa'apipi'i: {0}",   "update.available": "Ua sauni le fa'afouga. Fa'apipi'i nei?",   "update.install": "Fa'afou nei",   "update.later": "Fa'aleaogaina",   "update.cancel": "Fa'aleaogaina",   "update.close": "Tapuni",   "update.failed": "Le manuia le fa'afouga:",   "update.phase_check": "O lo'o siaki fa'afouga",   "update.phase_download": "O lo'o la'uina le afifi",   "update.phase_verify": "O lo'o fa'amaonia le afifi",   "update.phase_extract": "O lo'o tatalaina faila",   "update.phase_apply": "O lo'o fa'apipi'i faila",   "update.phase_error": "Le manuia le fa'afouga",   "calib.device_unknown": "O lenei faʻataʻitaʻiga e le o faʻamatalaina i le devices.json."
 }

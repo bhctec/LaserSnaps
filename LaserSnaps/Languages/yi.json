@@ -12,6 +12,7 @@
   "about.license_continue": "אָננעמען און פֿאָרזעצן",
   "menu.delete": "אויסמעקן",
   "menu.mouse": "איינשטעלונגען",
+  "menu.update": "אפדייט",
   "menu.home": "היים",
   "menu.language": "שפּראַך",
   "menu.exit": "אַרויסגיין",
@@ -267,9 +268,12 @@
   "fx.static": "סטאַטיש",
   "fx.breath": "אָטעמען",
   "fx.spectrum": "ספּעקטרום־ציקלוס",
+  "fx.wave": "כוואליע",
   "fx.reactive": "רעאַקטיוו",
   "speed.slow": "פּאַמעלעך",
   "speed.fast": "גיך",
+  "osd.macro_running": "מאקרא לויפט",
+  "osd.macro_stopped": "מאקרא האט זיך אפגעשטעלט",
   "settings.osd": "DPI־דערמאָנונג־דויער",
   "settings.osd_unit": "סעקונדעס",
   "settings.osd_pos": "DPI־דערמאָנונג־פּאָזיציע",
@@ -302,5 +306,5 @@
   "calib.finish": "ענדיקן און שאַפֿן לאָג",
   "calib.close": "פֿאַרמאַכן",
   "calib.device_known": "דער מאָדעל איז דעפֿינירט אין devices.json.",
-  "calib.device_unknown": "דער מאָדעל איז נישט דעפֿינירט אין devices.json."
+  "settings.updates": "אויטאמאטישע אפדייטס",   "update.title": "סאפטווער אפדייט",   "update.interval_6h": "אלע 6 שעה",   "update.interval_12h": "אלע 12 שעה",   "update.interval_24h": "אלע 24 שעה",   "update.interval_3d": "אלע 3 טעג",   "update.interval_7d": "אלע 7 טעג",   "update.current": "אינסטאלירטע ווערסיע: {0}",   "update.available": "דער אפדייט איז גרייט. אינסטאלירן איצט?",   "update.install": "אפדעיטן איצט",   "update.later": "אנולירן",   "update.cancel": "אנולירן",   "update.close": "פארמאכן",   "update.failed": "אפדעיט דורכגעפאלן:",   "update.phase_check": "זוכט אפדייטס",   "update.phase_download": "לאדט אראפ דעם פאקעט",   "update.phase_verify": "באשטעטיקט דעם פאקעט",   "update.phase_extract": "עפנט אויף פיילן",   "update.phase_apply": "אינסטאלירט פיילן",   "update.phase_error": "אפדעיט דורכגעפאלן",   "calib.device_unknown": "דער מאָדעל איז נישט דעפֿינירט אין devices.json."
 }

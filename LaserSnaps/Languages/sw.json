@@ -12,6 +12,7 @@
   "about.license_continue": "Kubali na uendelee",
   "menu.delete": "Futa",
   "menu.mouse": "Mipangilio",
+  "menu.update": "Sasisho",
   "menu.home": "Mwanzo",
   "menu.language": "Lugha",
   "menu.exit": "Toka",
@@ -267,9 +268,12 @@
   "fx.static": "Tuli",
   "fx.breath": "Kupumua",
   "fx.spectrum": "Mzunguko wa rangi",
+  "fx.wave": "Wimbi",
   "fx.reactive": "Inayoitikia",
   "speed.slow": "Polepole",
   "speed.fast": "Haraka",
+  "osd.macro_running": "Makro inaendesha",
+  "osd.macro_stopped": "Makro imesimama",
   "settings.osd": "Muda wa arifa ya DPI",
   "settings.osd_unit": "sekunde",
   "settings.osd_pos": "Mahali pa arifa ya DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Maliza na unda kumbukumbu",
   "calib.close": "Funga",
   "calib.device_known": "Modeli hii imefafanuliwa katika devices.json.",
-  "calib.device_unknown": "Modeli hii haijafafanuliwa katika devices.json."
+  "settings.updates": "Masasisho ya kiotomatiki",   "update.title": "Sasisho la programu",   "update.interval_6h": "Kila saa 6",   "update.interval_12h": "Kila saa 12",   "update.interval_24h": "Kila saa 24",   "update.interval_3d": "Kila siku 3",   "update.interval_7d": "Kila siku 7",   "update.current": "Toleo lililosakinishwa: {0}",   "update.available": "Sasisho liko tayari. Sasisha sasa?",   "update.install": "Sasisha sasa",   "update.later": "Ghairi",   "update.cancel": "Ghairi",   "update.close": "Funga",   "update.failed": "Sasisho limeshindikana:",   "update.phase_check": "Inaangalia masasisho",   "update.phase_download": "Inapakua kifurushi",   "update.phase_verify": "Inathibitisha kifurushi",   "update.phase_extract": "Inatoa faili",   "update.phase_apply": "Inasakinisha faili",   "update.phase_error": "Sasisho limeshindikana",   "calib.device_unknown": "Modeli hii haijafafanuliwa katika devices.json."
 }

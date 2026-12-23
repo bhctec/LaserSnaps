@@ -12,6 +12,7 @@
   "about.license_continue": "قوبۇل قىلىپ داۋاملاشتۇرۇش",
   "menu.delete": "ئۆچۈرۈش",
   "menu.mouse": "تەڭشەكلەر",
+  "menu.update": "يېڭىلاش",
   "menu.home": "باش بەت",
   "menu.language": "تىل",
   "menu.exit": "چېكىنىش",
@@ -267,9 +268,12 @@
   "fx.static": "تۇراقلىق",
   "fx.breath": "نەپەس",
   "fx.spectrum": "سپېكتر ئايلانمىسى",
+  "fx.wave": "دولقۇن",
   "fx.reactive": "ئىنكاسچان",
   "speed.slow": "ئاستا",
   "speed.fast": "تېز",
+  "osd.macro_running": "ماكرو ئىجرا بولۇۋاتىدۇ",
+  "osd.macro_stopped": "ماكرو توختىدى",
   "settings.osd": "DPI ئۇقتۇرۇش ۋاقتى",
   "settings.osd_unit": "سېكۇنت",
   "settings.osd_pos": "DPI ئۇقتۇرۇش ئورنى",
@@ -302,5 +306,5 @@
   "calib.finish": "تاماملاپ خاتىرە قۇرۇش",
   "calib.close": "تاقاش",
   "calib.device_known": "بۇ مودېل devices.json دا ئېنىقلانغان.",
-  "calib.device_unknown": "بۇ مودېل devices.json دا ئېنىقلانمىغان."
+  "settings.updates": "ئاپتوماتىك يېڭىلاش",   "update.title": "يۇمشاق دېتال يېڭىلاش",   "update.interval_6h": "ھەر 6 سائەتتە",   "update.interval_12h": "ھەر 12 سائەتتە",   "update.interval_24h": "ھەر 24 سائەتتە",   "update.interval_3d": "ھەر 3 كۈندە",   "update.interval_7d": "ھەر 7 كۈندە",   "update.current": "قاچىلانغان نەشرى: {0}",   "update.available": "يېڭىلاش تەييار. ھازىر قاچىلامدۇ؟",   "update.install": "ھازىر يېڭىلا",   "update.later": "بىكار قىلىش",   "update.cancel": "بىكار قىلىش",   "update.close": "تاقاش",   "update.failed": "يېڭىلاش مەغلۇپ بولدى:",   "update.phase_check": "يېڭىلاشلار تەكشۈرۈلۈۋاتىدۇ",   "update.phase_download": "بوغچا چۈشۈرۈلۈۋاتىدۇ",   "update.phase_verify": "بوغچا دەلىللىنىۋاتىدۇ",   "update.phase_extract": "ھۆججەتلەر چىقىرىلىۋاتىدۇ",   "update.phase_apply": "ھۆججەتلەر قاچىلىنىۋاتىدۇ",   "update.phase_error": "يېڭىلاش مەغلۇپ بولدى",   "calib.device_unknown": "بۇ مودېل devices.json دا ئېنىقلانمىغان."
 }

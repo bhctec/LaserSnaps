@@ -12,6 +12,7 @@
   "about.license_continue": "মমাং তৌদুনা লৈমিন্নবিয়ু",
   "menu.delete": "মুৎহনবিয়ু",
   "menu.mouse": "সেটিংস",
+  "menu.update": "ꯑꯄꯗꯦꯠ",
   "menu.home": "য়ুম",
   "menu.language": "লোল",
   "menu.exit": "থোকপিয়ু",
@@ -267,9 +268,12 @@
   "fx.static": "থীর",
   "fx.breath": "নুংসীৎ",
   "fx.spectrum": "স্পেকট্রাম চক্র",
+  "fx.wave": "ꯏꯁꯤꯡ ꯄꯥꯏ",
   "fx.reactive": "প্রতিক্রিয়া",
   "speed.slow": "হন্থরব",
   "speed.fast": "থুনা",
+  "osd.macro_running": "ꯃꯦꯛꯔꯣ ꯆꯠꯂꯤ",
+  "osd.macro_stopped": "ꯃꯦꯀꯔꯣ ꯂꯣꯏꯈꯤ",
   "settings.osd": "DPI খুদোংথীব উৎপা মতুং",
   "settings.osd_unit": "সেকেন্দ",
   "settings.osd_pos": "DPI খুদোংথীব উৎপা মফম",
@@ -302,5 +306,5 @@
   "calib.finish": "লোইসিনদুনা লগ শেম্বিয়ু",
   "calib.close": "বন্দ তৌবিয়ু",
   "calib.device_known": "মডেল অসি devices.json দা ইখ্রে।",
-  "calib.device_unknown": "মডেল অসি devices.json দা ইদে।"
+  "settings.updates": "ꯑꯣꯇꯣꯃꯦꯇꯤꯛ ꯑꯄꯗꯦꯠ",   "update.title": "ꯁꯣꯐꯇꯋꯦꯔ ꯑꯄꯗꯦꯠ",   "update.interval_6h": "ꯃꯔꯤ 6 ꯄꯨꯡ",   "update.interval_12h": "ꯃꯔꯤ 12 ꯄꯨꯡ",   "update.interval_24h": "ꯃꯔꯤ 24 ꯄꯨꯡ",   "update.interval_3d": "ꯃꯔꯤ 3 ꯅꯨꯃꯤꯠ",   "update.interval_7d": "ꯃꯔꯤ 7 ꯅꯨꯃꯤꯠ",   "update.current": "ꯄꯣꯠꯇꯣꯟꯕ ꯚꯔꯁꯟ: {0}",   "update.available": "ꯑꯄꯗꯦꯠ ꯂꯩꯔꯦ꯫ ꯍꯧꯖꯤꯛ ꯄꯣꯠꯂꯨꯖꯒꯗ꯭ꯔꯥ?",   "update.install": "ꯍꯧꯖꯤꯛ ꯑꯄꯗꯦꯠ ꯇꯧ",   "update.later": "ꯀꯛꯊꯠꯂꯨ",   "update.cancel": "ꯀꯛꯊꯠꯂꯨ",   "update.close": "ꯄꯥꯡꯊꯣꯛꯂꯨ",   "update.failed": "ꯑꯄꯗꯦꯠ ꯃꯥꯡꯈꯤ:",   "update.phase_check": "ꯑꯄꯗꯦꯠ ꯊꯤꯖꯤꯟꯂꯤ",   "update.phase_download": "ꯄꯦꯀꯦꯖ ꯗꯥꯎꯟꯂꯣꯗ ꯇꯧꯂꯤ",   "update.phase_verify": "ꯄꯦꯀꯦꯖ ꯚꯦꯔꯤꯐꯥꯏ ꯇꯧꯂꯤ",   "update.phase_extract": "ꯐꯥꯏꯜ ꯂꯧꯊꯣꯛꯂꯤ",   "update.phase_apply": "ꯐꯥꯏꯜ ꯄꯣꯠꯂꯤ",   "update.phase_error": "ꯑꯄꯗꯦꯠ ꯃꯥꯡꯈꯤ",   "calib.device_unknown": "মডেল অসি devices.json দা ইদে।"
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "ተቀብለህ ቀጥል",
   "menu.delete": "ሰርዝ",
   "menu.mouse": "ቅንብሮች",
+  "menu.update": "ዝማኔ",
   "menu.home": "መነሻ",
   "menu.language": "ቋንቋ",
   "menu.exit": "ውጣ",
@@ -267,9 +268,12 @@
   "fx.static": "ቋሚ",
   "fx.breath": "መተንፈስ",
   "fx.spectrum": "የስፔክትረም ዑደት",
+  "fx.wave": "ሞገድ",
   "fx.reactive": "ተግባራዊ",
   "speed.slow": "ቀስ ያለ",
   "speed.fast": "ፈጣን",
+  "osd.macro_running": "ማክሮ በመሄድ ላይ",
+  "osd.macro_stopped": "ማክሮ ቆመ",
   "settings.osd": "የDPI ማሳወቂያ ቆይታ",
   "settings.osd_unit": "ሰከንዶች",
   "settings.osd_pos": "የDPI ማሳወቂያ ቦታ",
@@ -302,5 +306,5 @@
   "calib.finish": "ጨርስና ምዝገባ ፍጠር",
   "calib.close": "ዝጋ",
   "calib.device_known": "ይህ ሞዴል በdevices.json ውስጥ ተገልጿል።",
-  "calib.device_unknown": "ይህ ሞዴል በdevices.json ውስጥ አልተገለጸም።"
+  "settings.updates": "ራስ-ሰር ዝማኔዎች",   "update.title": "የሶፍትዌር ዝማኔ",   "update.interval_6h": "በየ6 ሰዓቱ",   "update.interval_12h": "በየ12 ሰዓቱ",   "update.interval_24h": "በየ24 ሰዓቱ",   "update.interval_3d": "በየ3 ቀናት",   "update.interval_7d": "በየ7 ቀናት",   "update.current": "የተጫነ ሥሪት: {0}",   "update.available": "ዝማኔ ዝግጁ ነው። አሁን ይጫን?",   "update.install": "አሁን ያዘምኑ",   "update.later": "ሰርዝ",   "update.cancel": "ሰርዝ",   "update.close": "ዝጋ",   "update.failed": "ዝማኔ አልተሳካም:",   "update.phase_check": "ዝማኔዎችን በመፈተሽ ላይ",   "update.phase_download": "ጥቅሉን በማውረድ ላይ",   "update.phase_verify": "ጥቅሉን በማረጋገጥ ላይ",   "update.phase_extract": "ፋይሎችን በማውጣት ላይ",   "update.phase_apply": "ፋይሎችን በመጫን ላይ",   "update.phase_error": "ዝማኔ አልተሳካም",   "calib.device_unknown": "ይህ ሞዴል በdevices.json ውስጥ አልተገለጸም።"
 }

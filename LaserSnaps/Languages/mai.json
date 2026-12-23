@@ -12,6 +12,7 @@
   "about.license_continue": "स्वीकार करब आ जारी राखब",
   "menu.delete": "मेटाब",
   "menu.mouse": "सेटिंग",
+  "menu.update": "अपडेट",
   "menu.home": "मुख्य",
   "menu.language": "भाषा",
   "menu.exit": "निकास",
@@ -267,9 +268,12 @@
   "fx.static": "स्थिर",
   "fx.breath": "श्वास",
   "fx.spectrum": "स्पेक्ट्रम चक्र",
+  "fx.wave": "तरंग",
   "fx.reactive": "प्रतिक्रियाशील",
   "speed.slow": "धीमा",
   "speed.fast": "तेज़",
+  "osd.macro_running": "मैक्रो चलि रहल अछि",
+  "osd.macro_stopped": "मैक्रो रुकि गेल",
   "settings.osd": "DPI सूचना अवधि",
   "settings.osd_unit": "सेकंड",
   "settings.osd_pos": "DPI सूचना स्थान",
@@ -302,5 +306,5 @@
   "calib.finish": "समाप्त करब आ लॉग बनाबै",
   "calib.close": "बंद करब",
   "calib.device_known": "ई मॉडल devices.json मे परिभाषित अछि.",
-  "calib.device_unknown": "ई मॉडल devices.json मे परिभाषित नहि अछि."
+  "settings.updates": "स्वचालित अपडेट",   "update.title": "सॉफ्टवेयर अपडेट",   "update.interval_6h": "प्रत्येक 6 घण्टा",   "update.interval_12h": "प्रत्येक 12 घण्टा",   "update.interval_24h": "प्रत्येक 24 घण्टा",   "update.interval_3d": "प्रत्येक 3 दिन",   "update.interval_7d": "प्रत्येक 7 दिन",   "update.current": "स्थापित संस्करण: {0}",   "update.available": "अपडेट तैयार अछि। आब स्थापित करी?",   "update.install": "आब अपडेट करू",   "update.later": "रद्द करू",   "update.cancel": "रद्द करू",   "update.close": "बन्द करू",   "update.failed": "अपडेट विफल:",   "update.phase_check": "अपडेट जाँचल जा रहल अछि",   "update.phase_download": "पैकेज डाउनलोड भ रहल अछि",   "update.phase_verify": "पैकेज सत्यापित भ रहल अछि",   "update.phase_extract": "फाइल निकालल जा रहल अछि",   "update.phase_apply": "फाइल स्थापित कएल जा रहल अछि",   "update.phase_error": "अपडेट विफल",   "calib.device_unknown": "ई मॉडल devices.json मे परिभाषित नहि अछि."
 }

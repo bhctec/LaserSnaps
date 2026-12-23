@@ -12,6 +12,7 @@
   "about.license_continue": "אישור והמשך",
   "menu.delete": "מחיקה",
   "menu.mouse": "הגדרות",
+  "menu.update": "עדכון",
   "menu.home": "דף הבית",
   "menu.language": "שפה",
   "menu.exit": "יציאה",
@@ -267,9 +268,12 @@
   "fx.static": "קבוע",
   "fx.breath": "נשימה",
   "fx.spectrum": "מחזור ספקטרום",
+  "fx.wave": "גל",
   "fx.reactive": "תגובתי",
   "speed.slow": "איטי",
   "speed.fast": "מהיר",
+  "osd.macro_running": "מאקרו פועל",
+  "osd.macro_stopped": "מאקרו הופסק",
   "settings.osd": "משך הודעת DPI",
   "settings.osd_unit": "שניות",
   "settings.osd_pos": "מיקום הודעת DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "סיום ויצירת יומן",
   "calib.close": "סגירה",
   "calib.device_known": "דגם זה מוגדר בקובץ devices.json.",
-  "calib.device_unknown": "דגם זה אינו מוגדר בקובץ devices.json."
+  "settings.updates": "עדכונים אוטומטיים",   "update.title": "עדכון תוכנה",   "update.interval_6h": "כל 6 שעות",   "update.interval_12h": "כל 12 שעות",   "update.interval_24h": "כל 24 שעות",   "update.interval_3d": "כל 3 ימים",   "update.interval_7d": "כל 7 ימים",   "update.current": "גרסה מותקנת: {0}",   "update.available": "העדכון מוכן. להתקין עכשיו?",   "update.install": "עדכן עכשיו",   "update.later": "ביטול",   "update.cancel": "ביטול",   "update.close": "סגור",   "update.failed": "העדכון נכשל:",   "update.phase_check": "בודק עדכונים",   "update.phase_download": "מוריד את החבילה",   "update.phase_verify": "מאמת את החבילה",   "update.phase_extract": "מחלץ קבצים",   "update.phase_apply": "מתקין קבצים",   "update.phase_error": "העדכון נכשל",   "calib.device_unknown": "דגם זה אינו מוגדר בקובץ devices.json."
 }

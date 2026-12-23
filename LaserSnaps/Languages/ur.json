@@ -12,6 +12,7 @@
   "about.license_continue": "قبول کریں اور جاری رکھیں",
   "menu.delete": "حذف کریں",
   "menu.mouse": "ترتیبات",
+  "menu.update": "اپڈیٹ",
   "menu.home": "ہوم",
   "menu.language": "زبان",
   "menu.exit": "باہر نکلیں",
@@ -267,9 +268,12 @@
   "fx.static": "مستقل",
   "fx.breath": "سانس",
   "fx.spectrum": "اسپیکٹرم چکر",
+  "fx.wave": "لہر",
   "fx.reactive": "رد عمل",
   "speed.slow": "آہستہ",
   "speed.fast": "تیز",
+  "osd.macro_running": "میکرو چل رہا ہے",
+  "osd.macro_stopped": "میکرو رک گیا",
   "settings.osd": "DPI اطلاع کا دورانیہ",
   "settings.osd_unit": "سیکنڈ",
   "settings.osd_pos": "DPI اطلاع کی پوزیشن",
@@ -302,5 +306,5 @@
   "calib.finish": "مکمل کریں اور لاگ بنائیں",
   "calib.close": "بند کریں",
   "calib.device_known": "یہ ماڈل devices.json میں متعین ہے۔",
-  "calib.device_unknown": "یہ ماڈل devices.json میں متعین نہیں ہے۔"
+  "settings.updates": "خودکار اپڈیٹس",   "update.title": "سافٹ ویئر اپڈیٹ",   "update.interval_6h": "ہر 6 گھنٹے",   "update.interval_12h": "ہر 12 گھنٹے",   "update.interval_24h": "ہر 24 گھنٹے",   "update.interval_3d": "ہر 3 دن",   "update.interval_7d": "ہر 7 دن",   "update.current": "نصب شدہ ورژن: {0}",   "update.available": "اپڈیٹ تیار ہے۔ ابھی انسٹال کریں؟",   "update.install": "ابھی اپڈیٹ کریں",   "update.later": "منسوخ کریں",   "update.cancel": "منسوخ کریں",   "update.close": "بند کریں",   "update.failed": "اپڈیٹ ناکام:",   "update.phase_check": "اپڈیٹس کی جانچ ہو رہی ہے",   "update.phase_download": "پیکیج ڈاؤن لوڈ ہو رہا ہے",   "update.phase_verify": "پیکیج کی تصدیق ہو رہی ہے",   "update.phase_extract": "فائلیں نکالی جا رہی ہیں",   "update.phase_apply": "فائلیں انسٹال ہو رہی ہیں",   "update.phase_error": "اپڈیٹ ناکام",   "calib.device_unknown": "یہ ماڈل devices.json میں متعین نہیں ہے۔"
 }

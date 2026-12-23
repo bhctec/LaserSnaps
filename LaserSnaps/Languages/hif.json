@@ -12,6 +12,7 @@
   "about.license_continue": "Sweekar karo aur jaari rakho",
   "menu.delete": "Mitao",
   "menu.mouse": "Sajavat",
+  "menu.update": "Update",
   "menu.home": "Ghar",
   "menu.language": "Bhasha",
   "menu.exit": "Nikal ja",
@@ -267,9 +268,12 @@
   "fx.static": "Sthir",
   "fx.breath": "Saans",
   "fx.spectrum": "Spectrum chakkar",
+  "fx.wave": "Lahar",
   "fx.reactive": "Pratikriya",
   "speed.slow": "Dheema",
   "speed.fast": "Tez",
+  "osd.macro_running": "Macro chalu hae",
+  "osd.macro_stopped": "Macro ruk gais",
   "settings.osd": "DPI suchna ke samay",
   "settings.osd_unit": "second",
   "settings.osd_pos": "DPI suchna ke jagah",
@@ -302,5 +306,5 @@
   "calib.finish": "Khatam karo aur log banao",
   "calib.close": "Band karo",
   "calib.device_known": "Ii model devices.json me paribhashit hai.",
-  "calib.device_unknown": "Ii model devices.json me paribhashit nahi hai."
+  "settings.updates": "Automatic updates",   "update.title": "Software update",   "update.interval_6h": "Har 6 ghanta",   "update.interval_12h": "Har 12 ghanta",   "update.interval_24h": "Har 24 ghanta",   "update.interval_3d": "Har 3 din",   "update.interval_7d": "Har 7 din",   "update.current": "Install karaa version: {0}",   "update.available": "Update taiyaar hae. Abhi install kare?",   "update.install": "Abhi update karo",   "update.later": "Cancel karo",   "update.cancel": "Cancel karo",   "update.close": "Band karo",   "update.failed": "Update fail bhais:",   "update.phase_check": "Update check ho rahaa hae",   "update.phase_download": "Package download ho rahaa hae",   "update.phase_verify": "Package verify ho rahaa hae",   "update.phase_extract": "File nikaala ja rahaa hae",   "update.phase_apply": "File install ho rahaa hae",   "update.phase_error": "Update fail bhais",   "calib.device_unknown": "Ii model devices.json me paribhashit nahi hai."
 }

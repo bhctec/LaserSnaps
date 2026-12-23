@@ -12,6 +12,7 @@
   "about.license_continue": "Derbyn a pharhau",
   "menu.delete": "Dileu",
   "menu.mouse": "Gosodiadau",
+  "menu.update": "Diweddariad",
   "menu.home": "Cartref",
   "menu.language": "Iaith",
   "menu.exit": "Gadael",
@@ -267,9 +268,12 @@
   "fx.static": "Statig",
   "fx.breath": "Anadlu",
   "fx.spectrum": "Cylch sbectrwm",
+  "fx.wave": "Ton",
   "fx.reactive": "Adweithiol",
   "speed.slow": "Araf",
   "speed.fast": "Cyflym",
+  "osd.macro_running": "Mae'r macro yn rhedeg",
+  "osd.macro_stopped": "Mae'r macro wedi stopio",
   "settings.osd": "Hyd hysbysiad DPI",
   "settings.osd_unit": "eiliad",
   "settings.osd_pos": "Safle hysbysiad DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Gorffen a chreu log",
   "calib.close": "Cau",
   "calib.device_known": "Mae'r model hwn wedi'i ddiffinio yn devices.json.",
-  "calib.device_unknown": "Nid yw'r model hwn wedi'i ddiffinio yn devices.json."
+  "settings.updates": "Diweddariadau awtomatig",   "update.title": "Diweddariad meddalwedd",   "update.interval_6h": "Bob 6 awr",   "update.interval_12h": "Bob 12 awr",   "update.interval_24h": "Bob 24 awr",   "update.interval_3d": "Bob 3 diwrnod",   "update.interval_7d": "Bob 7 diwrnod",   "update.current": "Fersiwn wedi'i gosod: {0}",   "update.available": "Mae'r diweddariad yn barod. Gosod nawr?",   "update.install": "Diweddaru nawr",   "update.later": "Canslo",   "update.cancel": "Canslo",   "update.close": "Cau",   "update.failed": "Methodd y diweddariad:",   "update.phase_check": "Yn gwirio am ddiweddariadau",   "update.phase_download": "Yn llwytho'r pecyn i lawr",   "update.phase_verify": "Yn gwirio'r pecyn",   "update.phase_extract": "Yn echdynnu ffeiliau",   "update.phase_apply": "Yn gosod ffeiliau",   "update.phase_error": "Methodd y diweddariad",   "calib.device_unknown": "Nid yw'r model hwn wedi'i ddiffinio yn devices.json."
 }

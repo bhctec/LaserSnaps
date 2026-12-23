@@ -1,0 +1,80 @@
+<Window
+    x:Class="LaserSnaps.Pages.UpdateWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Width="480"
+    Background="{DynamicResource AppBg}"
+    Foreground="{DynamicResource AppFg}"
+    ResizeMode="NoResize"
+    ShowInTaskbar="True"
+    SizeToContent="Height"
+    Title="LaserSnaps"
+    Topmost="True"
+    WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="16">
+        <TextBlock
+            FontSize="16"
+            FontWeight="Bold"
+            Text="UpdateTitleText"
+            x:Name="UpdateTitleText" />
+        <TextBlock
+            Margin="0,4,0,0"
+            FontSize="12"
+            Foreground="{DynamicResource MutedFg}"
+            Text="UpdateVersionText"
+            x:Name="UpdateVersionText" />
+        <TextBlock
+            Margin="0,10,0,0"
+            Text="UpdateStatusText"
+            TextWrapping="Wrap"
+            x:Name="UpdateStatusText" />
+        <ProgressBar
+            Margin="0,10,0,0"
+            Height="8"
+            Maximum="100"
+            Minimum="0"
+            Visibility="Collapsed"
+            x:Name="UpdateProgressBar" />
+        <TextBlock
+            Margin="0,4,0,0"
+            FontSize="11"
+            Foreground="{DynamicResource MutedFg}"
+            Text="UpdatePercentText"
+            Visibility="Collapsed"
+            x:Name="UpdatePercentText" />
+        <ListBox
+            Margin="0,10,0,0"
+            Height="170"
+            FontFamily="Consolas"
+            FontSize="11"
+            ScrollViewer.HorizontalScrollBarVisibility="Auto"
+            Visibility="Collapsed"
+            x:Name="UpdateLogList" />
+        <StackPanel
+            Margin="0,14,0,0"
+            HorizontalAlignment="Right"
+            Orientation="Horizontal">
+            <Button
+                Margin="0,0,8,0"
+                MinWidth="0"
+                Padding="12,4"
+                Click="UpdateButton_Click"
+                Content="UpdateInstallButton"
+                x:Name="UpdateButton" />
+            <Button
+                Margin="0,0,8,0"
+                MinWidth="0"
+                Padding="12,4"
+                Click="LaterButton_Click"
+                Content="UpdateLaterButton"
+                x:Name="LaterButton" />
+            <Button
+                MinWidth="0"
+                Padding="12,4"
+                Click="CancelButton_Click"
+                Content="UpdateCancelButton"
+                Visibility="Collapsed"
+                x:Name="CancelButton" />
+        </StackPanel>
+    </StackPanel>
+</Window>

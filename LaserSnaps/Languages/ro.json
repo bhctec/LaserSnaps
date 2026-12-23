@@ -12,6 +12,7 @@
   "about.license_continue": "Acceptați și continuați",
   "menu.delete": "Ștergere",
   "menu.mouse": "Setări",
+  "menu.update": "Actualizare",
   "menu.home": "Acasă",
   "menu.language": "Limbă",
   "menu.exit": "Ieșire",
@@ -267,9 +268,12 @@
   "fx.static": "Static",
   "fx.breath": "Pulsare",
   "fx.spectrum": "Ciclu de spectru",
+  "fx.wave": "Undă",
   "fx.reactive": "Reactiv",
   "speed.slow": "Lent",
   "speed.fast": "Rapid",
+  "osd.macro_running": "Macroul rulează",
+  "osd.macro_stopped": "Macroul s-a oprit",
   "settings.osd": "Durata notificării DPI",
   "settings.osd_unit": "secunde",
   "settings.osd_pos": "Poziția notificării DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Finalizați și creați jurnalul",
   "calib.close": "Închidere",
   "calib.device_known": "Acest model este definit în devices.json.",
-  "calib.device_unknown": "Acest model nu este definit în devices.json."
+  "settings.updates": "Actualizări automate",   "update.title": "Actualizare software",   "update.interval_6h": "La fiecare 6 ore",   "update.interval_12h": "La fiecare 12 ore",   "update.interval_24h": "La fiecare 24 de ore",   "update.interval_3d": "La fiecare 3 zile",   "update.interval_7d": "La fiecare 7 zile",   "update.current": "Versiune instalată: {0}",   "update.available": "Actualizarea este gata. Instalați acum?",   "update.install": "Actualizați acum",   "update.later": "Anulați",   "update.cancel": "Anulați",   "update.close": "Închideți",   "update.failed": "Actualizarea a eșuat:",   "update.phase_check": "Se caută actualizări",   "update.phase_download": "Se descarcă pachetul",   "update.phase_verify": "Se verifică pachetul",   "update.phase_extract": "Se extrag fișierele",   "update.phase_apply": "Se instalează fișierele",   "update.phase_error": "Actualizarea a eșuat",   "calib.device_unknown": "Acest model nu este definit în devices.json."
 }

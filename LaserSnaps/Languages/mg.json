@@ -12,6 +12,7 @@
   "about.license_continue": "Ekena ary tohizana",
   "menu.delete": "Fafao",
   "menu.mouse": "Fandrindrana",
+  "menu.update": "Fanavaozana",
   "menu.home": "Fandraisana",
   "menu.language": "Fiteny",
   "menu.exit": "Hiala",
@@ -267,9 +268,12 @@
   "fx.static": "Mijanona",
   "fx.breath": "Fiaina",
   "fx.spectrum": "Tsingerin'ny spectrum",
+  "fx.wave": "Onja",
   "fx.reactive": "Mamaly",
   "speed.slow": "Miadana",
   "speed.fast": "Haingana",
+  "osd.macro_running": "Mandeha ny maikirosy",
+  "osd.macro_stopped": "Nijanona ny maikirosy",
   "settings.osd": "Faharetan'ny fampandrenesana DPI",
   "settings.osd_unit": "segondra",
   "settings.osd_pos": "Toerana fampandrenesana DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Vitao ary mamorona log",
   "calib.close": "Hidio",
   "calib.device_known": "Voafaritra ao amin'ny devices.json ity modely ity.",
-  "calib.device_unknown": "Tsy voafaritra ao amin'ny devices.json ity modely ity."
+  "settings.updates": "Fanavaozana mandeha ho azy",   "update.title": "Fanavaozana rindranasa",   "update.interval_6h": "Isaky ny 6 ora",   "update.interval_12h": "Isaky ny 12 ora",   "update.interval_24h": "Isaky ny 24 ora",   "update.interval_3d": "Isaky ny 3 andro",   "update.interval_7d": "Isaky ny 7 andro",   "update.current": "Kinova napetraka: {0}",   "update.available": "Vonona ny fanavaozana. Hametraka izao?",   "update.install": "Havaozy izao",   "update.later": "Foano",   "update.cancel": "Foano",   "update.close": "Hidio",   "update.failed": "Tsy nahomby ny fanavaozana:",   "update.phase_check": "Mandini-dàlana ny fanavaozana",   "update.phase_download": "Mampidina ny fonosana",   "update.phase_verify": "Manamarina ny fonosana",   "update.phase_extract": "Mamoaka rakitra",   "update.phase_apply": "Mametraka rakitra",   "update.phase_error": "Tsy nahomby ny fanavaozana",   "calib.device_unknown": "Tsy voafaritra ao amin'ny devices.json ity modely ity."
 }

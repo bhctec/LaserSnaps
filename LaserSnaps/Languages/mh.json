@@ -12,6 +12,7 @@
   "about.license_continue": "Bōk im etal",
   "menu.delete": "Kilọk",
   "menu.mouse": "Kōṃṃan",
+  "menu.update": "Kōm̧m̧an",
   "menu.home": "Ṃweo",
   "menu.language": "Kajin",
   "menu.exit": "Etal",
@@ -267,9 +268,12 @@
   "fx.static": "Ej pād",
   "fx.breath": "Ñeien",
   "fx.spectrum": "Kōṃṃan kala",
+  "fx.wave": "Nok",
   "fx.reactive": "Kōṃṃan ñan jerbal",
   "speed.slow": "E jab ṃōkaj",
   "speed.fast": "Ṃōkaj",
+  "osd.macro_running": "Makro ej ruk",
+  "osd.macro_stopped": "Makro em̧m̧an",
   "settings.osd": "Iien in kwaļọk DPI",
   "settings.osd_unit": "sekond",
   "settings.osd_pos": "Ijo in kwaļọk DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Kōttōr im kōṃṃan bwebwenato",
   "calib.close": "Kiil",
   "calib.device_known": "Model e ej pād ilo devices.json.",
-  "calib.device_unknown": "Model e ej jab pād ilo devices.json."
+  "settings.updates": "Kōm̧m̧an in otomatik",   "update.title": "Kōm̧m̧an in software",   "update.interval_6h": "Ilo 6 awa",   "update.interval_12h": "Ilo 12 awa",   "update.interval_24h": "Ilo 24 awa",   "update.interval_3d": "Ilo 3 ran",   "update.interval_7d": "Ilo 7 ran",   "update.current": "Version eo epo: {0}",   "update.available": "Kōm̧m̧an eo epo. Kōm̧m̧an kiiō?",   "update.install": "Kōm̧m̧an kiiō",   "update.later": "Bōjrak",   "update.cancel": "Bōjrak",   "update.close": "Kilōk",   "update.failed": "Kōm̧m̧an ejab kwal:",   "update.phase_check": "Ej kōm̧m̧an in lale",   "update.phase_download": "Ej dāpir pakke",   "update.phase_verify": "Ej lale pakke",   "update.phase_extract": "Ej uwe faele",   "update.phase_apply": "Ej kōm̧m̧an faele",   "update.phase_error": "Kōm̧m̧an ejab kwal",   "calib.device_unknown": "Model e ej jab pād ilo devices.json."
 }

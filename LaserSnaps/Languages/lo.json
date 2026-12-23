@@ -12,6 +12,7 @@
   "about.license_continue": "ຍອມຮັບ ແລະ ສືບຕໍ່",
   "menu.delete": "ລຶບ",
   "menu.mouse": "ການຕັ້ງຄ່າ",
+  "menu.update": "ອັບເດດ",
   "menu.home": "ໜ້າຫຼັກ",
   "menu.language": "ພາສາ",
   "menu.exit": "ອອກ",
@@ -267,9 +268,12 @@
   "fx.static": "ຄົງທີ່",
   "fx.breath": "ຫາຍໃຈ",
   "fx.spectrum": "ວົງຈອນສະເປັກຕຣັມ",
+  "fx.wave": "ຄື້ນ",
   "fx.reactive": "ຕອບສະໜອງ",
   "speed.slow": "ຊ້າ",
   "speed.fast": "ໄວ",
+  "osd.macro_running": "ມາໂຄຣກຳລັງເຮັດວຽກ",
+  "osd.macro_stopped": "ມາໂຄຣຢຸດ",
   "settings.osd": "ໄລຍະສະແດງການແຈ້ງເຕືອນ DPI",
   "settings.osd_unit": "ວິນາທີ",
   "settings.osd_pos": "ຕຳແໜ່ງການແຈ້ງເຕືອນ DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "ສຳເລັດ ແລະ ສ້າງ log",
   "calib.close": "ປິດ",
   "calib.device_known": "ລຸ້ນນີ້ຖືກກຳນົດໄວ້ໃນ devices.json.",
-  "calib.device_unknown": "ລຸ້ນນີ້ບໍ່ໄດ້ຖືກກຳນົດໄວ້ໃນ devices.json."
+  "settings.updates": "ການອັບເດດອັດຕະໂນມັດ",   "update.title": "ອັບເດດຊອບແວ",   "update.interval_6h": "ທຸກໆ 6 ຊົ່ວໂມງ",   "update.interval_12h": "ທຸກໆ 12 ຊົ່ວໂມງ",   "update.interval_24h": "ທຸກໆ 24 ຊົ່ວໂມງ",   "update.interval_3d": "ທຸກໆ 3 ວັນ",   "update.interval_7d": "ທຸກໆ 7 ວັນ",   "update.current": "ເວີຊັນທີ່ຕິດຕັ້ງ: {0}",   "update.available": "ອັບເດດພ້ອມແລ້ວ. ຕິດຕັ້ງດຽວນີ້?",   "update.install": "ອັບເດດດຽວນີ້",   "update.later": "ຍົກເລີກ",   "update.cancel": "ຍົກເລີກ",   "update.close": "ປິດ",   "update.failed": "ການອັບເດດລົ້ມເຫຼວ:",   "update.phase_check": "ກຳລັງກວດສອບການອັບເດດ",   "update.phase_download": "ກຳລັງດາວໂຫຼດແພັກເກດ",   "update.phase_verify": "ກຳລັງກວດສອບແພັກເກດ",   "update.phase_extract": "ກຳລັງແຍກໄຟລ໌",   "update.phase_apply": "ກຳລັງຕິດຕັ້ງໄຟລ໌",   "update.phase_error": "ການອັບເດດລົ້ມເຫຼວ",   "calib.device_unknown": "ລຸ້ນນີ້ບໍ່ໄດ້ຖືກກຳນົດໄວ້ໃນ devices.json."
 }

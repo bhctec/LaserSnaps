@@ -12,6 +12,7 @@
   "about.license_continue": "Akseptearje en trochgean",
   "menu.delete": "Fuortsmite",
   "menu.mouse": "Ynstellings",
+  "menu.update": "Fernijing",
   "menu.home": "Start",
   "menu.language": "Taal",
   "menu.exit": "Ofslute",
@@ -267,9 +268,12 @@
   "fx.static": "Statysk",
   "fx.breath": "Aazemje",
   "fx.spectrum": "Spektrumsyklus",
+  "fx.wave": "Golf",
   "fx.reactive": "Reaktyf",
   "speed.slow": "Stadich",
   "speed.fast": "Fluch",
+  "osd.macro_running": "Makro rint",
+  "osd.macro_stopped": "Makro stoppe",
   "settings.osd": "Doer fan DPI-melding",
   "settings.osd_unit": "sekonden",
   "settings.osd_pos": "Posysje fan DPI-melding",
@@ -302,5 +306,5 @@
   "calib.finish": "Klear en meitsje logboek",
   "calib.close": "Slute",
   "calib.device_known": "Dit model is definiearre yn devices.json.",
-  "calib.device_unknown": "Dit model is net definiearre yn devices.json."
+  "settings.updates": "Automatyske fernijingen",   "update.title": "Softwarefernijing",   "update.interval_6h": "Elke 6 oeren",   "update.interval_12h": "Elke 12 oeren",   "update.interval_24h": "Elke 24 oeren",   "update.interval_3d": "Elke 3 dagen",   "update.interval_7d": "Elke 7 dagen",   "update.current": "Ynstallearre ferzje: {0}",   "update.available": "De fernijing is klear. No ynstallearje?",   "update.install": "No fernije",   "update.later": "Annulearje",   "update.cancel": "Annulearje",   "update.close": "Slute",   "update.failed": "Fernijing mislearre:",   "update.phase_check": "Siket nei fernijingen",   "update.phase_download": "It pakket wurdt downloade",   "update.phase_verify": "It pakket wurdt ferifieare",   "update.phase_extract": "Bestannen wurde útpakt",   "update.phase_apply": "Bestannen wurde ynstalleare",   "update.phase_error": "Fernijing mislearre",   "calib.device_unknown": "Dit model is net definiearre yn devices.json."
 }

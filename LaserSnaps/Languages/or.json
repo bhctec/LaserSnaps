@@ -12,6 +12,7 @@
   "about.license_continue": "ଗ୍ରହଣ କରି ଜାରି ରଖନ୍ତୁ",
   "menu.delete": "ବିଲୋପ କରନ୍ତୁ",
   "menu.mouse": "ସେଟିଂସ୍",
+  "menu.update": "ଅଦ୍ୟତନ",
   "menu.home": "ମୂଳପୃଷ୍ଠା",
   "menu.language": "ଭାଷା",
   "menu.exit": "ପ୍ରସ୍ଥାନ",
@@ -267,9 +268,12 @@
   "fx.static": "ସ୍ଥିର",
   "fx.breath": "ଶ୍ୱାସ",
   "fx.spectrum": "ସ୍ପେକ୍ଟ୍ରମ୍ ଚକ୍ର",
+  "fx.wave": "ତରଙ୍ଗ",
   "fx.reactive": "ପ୍ରତିକ୍ରିୟାଶୀଳ",
   "speed.slow": "ମନ୍ଥର",
   "speed.fast": "ଦ୍ରୁତ",
+  "osd.macro_running": "ମାକ୍ରୋ ଚାଲୁଛି",
+  "osd.macro_stopped": "ମାକ୍ରୋ ଅଟକିଲା",
   "settings.osd": "DPI ସୂଚନା ଅବଧି",
   "settings.osd_unit": "ସେକେଣ୍ଡ",
   "settings.osd_pos": "DPI ସୂଚନା ସ୍ଥାନ",
@@ -302,5 +306,5 @@
   "calib.finish": "ସମାପ୍ତ କରି ଲଗ୍ ସୃଷ୍ଟି କରନ୍ତୁ",
   "calib.close": "ବନ୍ଦ କରନ୍ତୁ",
   "calib.device_known": "ଏହି ମଡେଲ୍ devices.json ରେ ପରିଭାଷିତ ଅଛି।",
-  "calib.device_unknown": "ଏହି ମଡେଲ୍ devices.json ରେ ପରିଭାଷିତ ନାହିଁ।"
+  "settings.updates": "ସ୍ୱଚାଳିତ ଅଦ୍ୟତନ",   "update.title": "ସଫ୍ଟୱେର ଅଦ୍ୟତନ",   "update.interval_6h": "ପ୍ରତି ୬ ଘଣ୍ଟାରେ",   "update.interval_12h": "ପ୍ରତି ୧୨ ଘଣ୍ଟାରେ",   "update.interval_24h": "ପ୍ରତି ୨୪ ଘଣ୍ଟାରେ",   "update.interval_3d": "ପ୍ରତି ୩ ଦିନରେ",   "update.interval_7d": "ପ୍ରତି ୭ ଦିନରେ",   "update.current": "ସ୍ଥାପିତ ସଂସ୍କରଣ: {0}",   "update.available": "ଅଦ୍ୟତନ ପ୍ରସ୍ତୁତ। ବର୍ତ୍ତମାନ ସ୍ଥାପନ କରିବେ?",   "update.install": "ବର୍ତ୍ତମାନ ଅଦ୍ୟତନ କରନ୍ତୁ",   "update.later": "ବାତିଲ କରନ୍ତୁ",   "update.cancel": "ବାତିଲ କରନ୍ତୁ",   "update.close": "ବନ୍ଦ କରନ୍ତୁ",   "update.failed": "ଅଦ୍ୟତନ ବିଫଳ ହେଲା:",   "update.phase_check": "ଅଦ୍ୟତନ ଯାଞ୍ଚ କରାଯାଉଛି",   "update.phase_download": "ପ୍ୟାକେଜ ଡାଉନଲୋଡ ହେଉଛି",   "update.phase_verify": "ପ୍ୟାକେଜ ଯାଞ୍ଚ ହେଉଛି",   "update.phase_extract": "ଫାଇଲ ବାହାର କରାଯାଉଛି",   "update.phase_apply": "ଫାଇଲ ସ୍ଥାପନ କରାଯାଉଛି",   "update.phase_error": "ଅଦ୍ୟତନ ବିଫଳ ହେଲା",   "calib.device_unknown": "ଏହି ମଡେଲ୍ devices.json ରେ ପରିଭାଷିତ ନାହିଁ।"
 }

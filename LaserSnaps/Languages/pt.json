@@ -12,6 +12,7 @@
   "about.license_continue": "Aceitar e continuar",
   "menu.delete": "Eliminar",
   "menu.mouse": "Definições",
+  "menu.update": "Atualização",
   "menu.home": "Início",
   "menu.language": "Idioma",
   "menu.exit": "Sair",
@@ -267,9 +268,12 @@
   "fx.static": "Estático",
   "fx.breath": "Respiração",
   "fx.spectrum": "Ciclo de espetro",
+  "fx.wave": "Onda",
   "fx.reactive": "Reativo",
   "speed.slow": "Lenta",
   "speed.fast": "Rápida",
+  "osd.macro_running": "Macro em execução",
+  "osd.macro_stopped": "Macro parada",
   "settings.osd": "Duração da notificação de DPI",
   "settings.osd_unit": "segundos",
   "settings.osd_pos": "Posição da notificação de DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Concluir e criar registo",
   "calib.close": "Fechar",
   "calib.device_known": "Este modelo está definido em devices.json.",
-  "calib.device_unknown": "Este modelo não está definido em devices.json."
+  "settings.updates": "Atualizações automáticas",   "update.title": "Atualização do software",   "update.interval_6h": "A cada 6 horas",   "update.interval_12h": "A cada 12 horas",   "update.interval_24h": "A cada 24 horas",   "update.interval_3d": "A cada 3 dias",   "update.interval_7d": "A cada 7 dias",   "update.current": "Versão instalada: {0}",   "update.available": "A atualização está pronta. Instalar agora?",   "update.install": "Atualizar agora",   "update.later": "Cancelar",   "update.cancel": "Cancelar",   "update.close": "Fechar",   "update.failed": "Falha na atualização:",   "update.phase_check": "A procurar atualizações",   "update.phase_download": "A transferir o pacote",   "update.phase_verify": "A verificar o pacote",   "update.phase_extract": "A extrair ficheiros",   "update.phase_apply": "A instalar ficheiros",   "update.phase_error": "Falha na atualização",   "calib.device_unknown": "Este modelo não está definido em devices.json."
 }

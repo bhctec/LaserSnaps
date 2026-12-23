@@ -12,6 +12,7 @@
   "about.license_continue": "ومنئ او دوام ورکړئ",
   "menu.delete": "ړنګول",
   "menu.mouse": "تنظیمات",
+  "menu.update": "تازه‌کول",
   "menu.home": "کور",
   "menu.language": "ژبه",
   "menu.exit": "وتل",
@@ -267,9 +268,12 @@
   "fx.static": "ثابت",
   "fx.breath": "تنفس",
   "fx.spectrum": "د سپیکټرم دوره",
+  "fx.wave": "څپه",
   "fx.reactive": "غبرګوني",
   "speed.slow": "ورو",
   "speed.fast": "چټک",
+  "osd.macro_running": "ماکرو روان دی",
+  "osd.macro_stopped": "ماکرو ودرید",
   "settings.osd": "د DPI خبرتیا موده",
   "settings.osd_unit": "ثانیې",
   "settings.osd_pos": "د DPI خبرتیا موقعیت",
@@ -302,5 +306,5 @@
   "calib.finish": "پای او لاګ جوړول",
   "calib.close": "بندول",
   "calib.device_known": "دا ماډل په devices.json کې تعریف شوی.",
-  "calib.device_unknown": "دا ماډل په devices.json کې نه دی تعریف شوی."
+  "settings.updates": "اتوماتیک تازه‌کول",   "update.title": "د سافټویر تازه‌کول",   "update.interval_6h": "هر ۶ ساعته",   "update.interval_12h": "هر ۱۲ ساعته",   "update.interval_24h": "هر ۲۴ ساعته",   "update.interval_3d": "هر ۳ ورځې",   "update.interval_7d": "هر ۷ ورځې",   "update.current": "نصب شوی نسخه: {0}",   "update.available": "تازه‌کول چمتو دی. اوس نصب شي؟",   "update.install": "اوس تازه کړه",   "update.later": "لغوه",   "update.cancel": "لغوه",   "update.close": "بندول",   "update.failed": "تازه‌کول ناکام شول:",   "update.phase_check": "د تازه‌کولو پلټنه روانه ده",   "update.phase_download": "بنډل ډاونلوډیږي",   "update.phase_verify": "بنډل تاییدیږي",   "update.phase_extract": "فایلونه استخراجیږي",   "update.phase_apply": "فایلونه نصب‌یږي",   "update.phase_error": "تازه‌کول ناکام شول",   "calib.device_unknown": "دا ماډل په devices.json کې نه دی تعریف شوی."
 }

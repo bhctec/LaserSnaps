@@ -16,6 +16,7 @@ using LaserSnaps.Services.Device;
 using LaserSnaps.Services.Input;
 using LaserSnaps.Services.Lighting;
 using LaserSnaps.Services.Storage;
+using LaserSnaps.Services.Update;
 using WinForms = System.Windows.Forms;
 
 namespace LaserSnaps
@@ -329,10 +330,27 @@ namespace LaserSnaps
         }
         internal void UpdateOsdPosition() { _dpiOsd?.UpdatePosition(); }
 
+        private void MacroPlayback_StateChanged(string name, bool running)
+        {
+            try
+            {
+                if (!Dispatcher.CheckAccess())
+                {
+                    Dispatcher.BeginInvoke(new Action(() => MacroPlayback_StateChanged(name, running)));
+                    return;
+                }
+                string text = Services.LanguageService.Get(running ? "osd.macro_running" : "osd.macro_stopped");
+                _dpiOsd?.ShowText(text, name, 26);
+            }
+            catch { }
+        }
+
         public MainWindow()
         {
             InitializeComponent();
+            InitUpdateMenu();
             _dpiOsd = new DpiOsdController(Dispatcher, () => _closed, () => _osdDurationMs, () => _osdPosition);
+            Services.Input.MacroPlaybackService.StateChanged += MacroPlayback_StateChanged;
             _windowChrome = new WindowChromeController(
                 this, WindowFrameBorder, TitleBar, TitleMinimizeButton, TitleCloseButton, TitleBarIcon, TitleBarText);
             ThemeService.Changed += MainWindow_ThemeChanged;
@@ -359,6 +377,7 @@ namespace LaserSnaps
         }
 
         private TrayIconController _tray;
+        private MenuItem _updateMenuItem;
         private bool _allowClose;
 
         private void ShowHomeTab()
@@ -404,6 +423,7 @@ namespace LaserSnaps
         {
 
             ThemeService.Changed -= MainWindow_ThemeChanged;
+            UpdateAuto.Changed -= UpdateAuto_Changed;
             try { ButtonsView?.Shutdown(); } catch { }
             try { LightingPage?.FlushLightingPersist(); } catch { }
             _closed = true;
@@ -468,6 +488,7 @@ namespace LaserSnaps
                 try { ProfileStore.MergeLegacyLastLightFiles(); } catch { }
                 DeviceSpecs.Load();
                 LoadOsdDuration();
+                try { _dpiOsd?.Prepare(); } catch { }
                 InitLanguage();
                 SyncAutoStartAtStartup();
                 SetupTrayIcon();
@@ -531,6 +552,54 @@ namespace LaserSnaps
                 if (!int.TryParse(item.Tag.ToString(), out idx)) return;
                 if (idx < 0 || idx > 3) return;
                 PageHost.Navigate((PageId)idx);
+            }
+            catch { }
+        }
+
+        private void InitUpdateMenu()
+        {
+            try
+            {
+                Menu menu = ViewSettingsItem.Parent as Menu;
+                if (menu == null) menu = ItemsControl.ItemsControlFromItemContainer(ViewSettingsItem) as Menu;
+                if (menu == null) return;
+                _updateMenuItem = new MenuItem { Visibility = Visibility.Collapsed };
+                _updateMenuItem.Click += ViewUpdateItem_Click;
+                menu.Items.Add(_updateMenuItem);
+                UpdateAuto.Changed += UpdateAuto_Changed;
+                UpdateUpdateMenu();
+            }
+            catch { }
+        }
+
+        private void UpdateAuto_Changed(object sender, EventArgs e)
+        {
+            try
+            {
+                if (Dispatcher.CheckAccess()) UpdateUpdateMenu();
+                else Dispatcher.BeginInvoke(new Action(UpdateUpdateMenu));
+            }
+            catch { }
+        }
+
+        private void UpdateUpdateMenu()
+        {
+            try
+            {
+                bool show = UpdateAuto.UpdateAvailable && UpdateAuto.Latest != null;
+                Visibility visibility = show ? Visibility.Visible : Visibility.Collapsed;
+                if (_updateMenuItem != null) _updateMenuItem.Visibility = visibility;
+            }
+            catch { }
+        }
+
+        private void ViewUpdateItem_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                if (!UpdateAuto.UpdateAvailable || UpdateAuto.Latest == null) return;
+                var window = new LaserSnaps.Pages.UpdateWindow(this);
+                window.ShowDialog();
             }
             catch { }
         }
@@ -747,7 +816,6 @@ namespace LaserSnaps
         private void PageHost_Navigated(object sender, EventArgs e)
         {
             try { EnsureContrast(); } catch { }
-            try { DiscardUnsavedUiChanges(); } catch { }
             try
             {
                 if (RestoreLastDpiSelection()) { RefreshStageUi(); SyncHwTexts(); }

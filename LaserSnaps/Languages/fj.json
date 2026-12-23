@@ -12,6 +12,7 @@
   "about.license_continue": "Ciqa ka tarava",
   "menu.delete": "Vakarusa",
   "menu.mouse": "Vakarau",
+  "menu.update": "Vakavoui",
   "menu.home": "Vale",
   "menu.language": "Vosa",
   "menu.exit": "Biu",
@@ -267,9 +268,12 @@
   "fx.static": "Tudei",
   "fx.breath": "Cegu",
   "fx.spectrum": "Wiliki ni roka kece",
+  "fx.wave": "Biau",
   "fx.reactive": "Vakaraitaki ni vakarorogo",
   "speed.slow": "Berabera",
   "speed.fast": "Totolo",
+  "osd.macro_running": "E cici na makeke",
+  "osd.macro_stopped": "E kece na makeke",
   "settings.osd": "Gauna ni vakaraitaki ni DPI",
   "settings.osd_unit": "sekodi",
   "settings.osd_pos": "Vanua ni vakaraitaki ni DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Vakacava ka buli e dua na log",
   "calib.close": "Sogota",
   "calib.device_known": "E virikotori na mataqali oqo ena devices.json.",
-  "calib.device_unknown": "E sega ni virikotori na mataqali oqo ena devices.json."
+  "settings.updates": "Vakavoui taumada",   "update.title": "Vakavoui ni software",   "update.interval_6h": "Yaco 6 aua",   "update.interval_12h": "Yaco 12 aua",   "update.interval_24h": "Yaco 24 aua",   "update.interval_3d": "Yaco 3 siga",   "update.interval_7d": "Yaco 7 siga",   "update.current": "Kena ikei ni vakavoui: {0}",   "update.available": "Sa vakarau na vakavoui. Vakavoui nikua?",   "update.install": "Vakavoui nikua",   "update.later": "Vakasesu",   "update.cancel": "Vakasesu",   "update.close": "Vakasogota",   "update.failed": "Sega ni rawati na vakavoui:",   "update.phase_check": "Sa vakarautaki na vakavoui",   "update.phase_download": "Sa dreti na pakeke",   "update.phase_verify": "Sa vakaraitaki na pakeke",   "update.phase_extract": "Sa kauti na faili",   "update.phase_apply": "Sa bulia na faili",   "update.phase_error": "Sega ni rawati na vakavoui",   "calib.device_unknown": "E sega ni virikotori na mataqali oqo ena devices.json."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Ҡабул итеү һәм дауам итеү",
   "menu.delete": "Юйыу",
   "menu.mouse": "Көйләүҙәр",
+  "menu.update": "Яңыртыу",
   "menu.home": "Баш бит",
   "menu.language": "Тел",
   "menu.exit": "Сығыу",
@@ -267,9 +268,12 @@
   "fx.static": "Статик",
   "fx.breath": "Һулыш",
   "fx.spectrum": "Спектр циклы",
+  "fx.wave": "Тулҡын",
   "fx.reactive": "Реактив",
   "speed.slow": "Яй",
   "speed.fast": "Тиҙ",
+  "osd.macro_running": "Макрос эшләй",
+  "osd.macro_stopped": "Макрос туҡтаны",
   "settings.osd": "DPI хәбәренең оҙайлығы",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "DPI хәбәре урыны",
@@ -302,5 +306,5 @@
   "calib.finish": "Бөтөрөү һәм лог булдырыу",
   "calib.close": "Ябыу",
   "calib.device_known": "Был модель devices.json эсендә билдәләнгән.",
-  "calib.device_unknown": "Был модель devices.json эсендә билдәләнмәгән."
+  "settings.updates": "Автоматик яңыртыуҙар",   "update.title": "Программаны яңыртыу",   "update.interval_6h": "Һәр 6 сәғәт һайын",   "update.interval_12h": "Һәр 12 сәғәт һайын",   "update.interval_24h": "Һәр 24 сәғәт һайын",   "update.interval_3d": "Һәр 3 көн һайын",   "update.interval_7d": "Һәр 7 көн һайын",   "update.current": "Ҡуйылған версия: {0}",   "update.available": "Яңыртыу әҙер. Хәҙер ҡуйылһынмы?",   "update.install": "Хәҙер яңыртыу",   "update.later": "Баш тартыу",   "update.cancel": "Баш тартыу",   "update.close": "Ябыу",   "update.failed": "Яңыртыу уңышһыҙ тамамланды:",   "update.phase_check": "Яңыртыуҙар тикшерелә",   "update.phase_download": "Пакет йөкләнә",   "update.phase_verify": "Пакет тикшерелә",   "update.phase_extract": "Файлдар сығарыла",   "update.phase_apply": "Файлдар ҡуйыла",   "update.phase_error": "Яңыртыу уңышһыҙ тамамланды",   "calib.device_unknown": "Был модель devices.json эсендә билдәләнмәгән."
 }

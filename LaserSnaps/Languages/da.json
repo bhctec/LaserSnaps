@@ -12,6 +12,7 @@
   "about.license_continue": "Accepter og fortsæt",
   "menu.delete": "Slet",
   "menu.mouse": "Indstillinger",
+  "menu.update": "Opdatering",
   "menu.home": "Hjem",
   "menu.language": "Sprog",
   "menu.exit": "Afslut",
@@ -267,9 +268,12 @@
   "fx.static": "Statisk",
   "fx.breath": "Åndedræt",
   "fx.spectrum": "Spektrumcyklus",
+  "fx.wave": "Bølge",
   "fx.reactive": "Reaktiv",
   "speed.slow": "Langsom",
   "speed.fast": "Hurtig",
+  "osd.macro_running": "Makro kører",
+  "osd.macro_stopped": "Makro stoppet",
   "settings.osd": "Varighed for DPI-meddelelse",
   "settings.osd_unit": "sekunder",
   "settings.osd_pos": "Placering af DPI-meddelelse",
@@ -302,5 +306,5 @@
   "calib.finish": "Afslut og opret log",
   "calib.close": "Luk",
   "calib.device_known": "Denne model er defineret i devices.json.",
-  "calib.device_unknown": "Denne model er ikke defineret i devices.json."
+  "settings.updates": "Automatiske opdateringer",   "update.title": "Softwareopdatering",   "update.interval_6h": "Hver 6. time",   "update.interval_12h": "Hver 12. time",   "update.interval_24h": "Hver 24. time",   "update.interval_3d": "Hver 3. dag",   "update.interval_7d": "Hver 7. dag",   "update.current": "Installeret version: {0}",   "update.available": "Opdateringen er klar. Installer nu?",   "update.install": "Opdater nu",   "update.later": "Annuller",   "update.cancel": "Annuller",   "update.close": "Luk",   "update.failed": "Opdatering mislykkedes:",   "update.phase_check": "Søger efter opdateringer",   "update.phase_download": "Downloader pakken",   "update.phase_verify": "Bekræfter pakken",   "update.phase_extract": "Udpakker filer",   "update.phase_apply": "Installerer filer",   "update.phase_error": "Opdatering mislykkedes",   "calib.device_unknown": "Denne model er ikke defineret i devices.json."
 }

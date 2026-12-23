@@ -12,6 +12,7 @@
   "about.license_continue": "Bəlin kaso shi kolzǝna",
   "menu.delete": "Nəmshittǝna",
   "menu.mouse": "Nəmnginmade",
+  "menu.update": "Manjiri",
   "menu.home": "Fato",
   "menu.language": "Təlam",
   "menu.exit": "Fəttǝna",
@@ -267,9 +268,12 @@
   "fx.static": "Nəmgǝnǝna",
   "fx.breath": "Sǝwǝna",
   "fx.spectrum": "Kǝlanta nəmkǝlna",
+  "fx.wave": "Nguru",
   "fx.reactive": "Nəmkǝlzǝna",
   "speed.slow": "Həram",
   "speed.fast": "Nəmbo",
+  "osd.macro_running": "Makko lan",
+  "osd.macro_stopped": "Makko tu",
   "settings.osd": "DPI lanntǝ waktǝ",
   "settings.osd_unit": "sǝkǝn",
   "settings.osd_pos": "DPI lanntǝ fǝli",
@@ -302,5 +306,5 @@
   "calib.finish": "Bǝlin shi takardǝ kurǝna",
   "calib.close": "Kəltǝna",
   "calib.device_known": "Adə model devices.json lan nəmkǝlna lan.",
-  "calib.device_unknown": "Adə model devices.json lan nəmkǝlna lan ba."
+  "settings.updates": "Sammã manjiri",   "update.title": "Softwer manjiri",   "update.interval_6h": "Saa 6 zammana",   "update.interval_12h": "Saa 12 zammana",   "update.interval_24h": "Saa 24 zammana",   "update.interval_3d": "Laa 3 zammana",   "update.interval_7d": "Laa 7 zammana",   "update.current": "Versiyon tantana: {0}",   "update.available": "Manjiri ro. Njiro tantana?",   "update.install": "Njiro manjiri",   "update.later": "Zafta",   "update.cancel": "Zafta",   "update.close": "Shitta",   "update.failed": "Manjiri shitta:",   "update.phase_check": "Manjiri ron gade",   "update.phase_download": "Fakket ron yikkana",   "update.phase_verify": "Fakket ron gade",   "update.phase_extract": "Faillu ron fifana",   "update.phase_apply": "Faillu ron tantana",   "update.phase_error": "Manjiri shitta",   "calib.device_unknown": "Adə model devices.json lan nəmkǝlna lan ba."
 }

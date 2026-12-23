@@ -12,6 +12,7 @@
   "about.license_continue": "Akzeptéieren an weidergoen",
   "menu.delete": "Läschen",
   "menu.mouse": "Astellungen",
+  "menu.update": "Aktualiséierung",
   "menu.home": "Start",
   "menu.language": "Sprooch",
   "menu.exit": "Beenden",
@@ -267,9 +268,12 @@
   "fx.static": "Statësch",
   "fx.breath": "Ootmen",
   "fx.spectrum": "Spektrum-Zyklus",
+  "fx.wave": "Welle",
   "fx.reactive": "Reaktiv",
   "speed.slow": "Lues",
   "speed.fast": "Schnell",
+  "osd.macro_running": "De Makro leeft",
+  "osd.macro_stopped": "De Makro gouf gestoppt",
   "settings.osd": "DPI-Notifikatiounsdauer",
   "settings.osd_unit": "Sekonnen",
   "settings.osd_pos": "DPI-Notifikatiounspositioun",
@@ -302,5 +306,5 @@
   "calib.finish": "Ofschléissen a Log erstellen",
   "calib.close": "Zoumaachen",
   "calib.device_known": "Dëse Modell ass an devices.json definéiert.",
-  "calib.device_unknown": "Dëse Modell ass net an devices.json definéiert."
+  "settings.updates": "Automatesch Aktualiséierungen",   "update.title": "Software-Aktualiséierung",   "update.interval_6h": "All 6 Stonnen",   "update.interval_12h": "All 12 Stonnen",   "update.interval_24h": "All 24 Stonnen",   "update.interval_3d": "All 3 Deeg",   "update.interval_7d": "All 7 Deeg",   "update.current": "Installéiert Versioun: {0}",   "update.available": "D'Aktualiséierung ass prett. Elo installéieren?",   "update.install": "Elo aktualiséieren",   "update.later": "Ofbriechen",   "update.cancel": "Ofbriechen",   "update.close": "Zoumaachen",   "update.failed": "D'Aktualiséierung ass feelgeschloen:",   "update.phase_check": "Sich no Aktualiséierungen",   "update.phase_download": "De Pak gëtt erofgelueden",   "update.phase_verify": "De Pak gëtt gepréift",   "update.phase_extract": "D'Dateie ginn entpackt",   "update.phase_apply": "D'Dateie ginn installéiert",   "update.phase_error": "D'Aktualiséierung ass feelgeschloen",   "calib.device_unknown": "Dëse Modell ass net an devices.json definéiert."
 }

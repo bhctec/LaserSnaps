@@ -12,6 +12,7 @@
   "about.license_continue": "接受并继续",
   "menu.delete": "删除",
   "menu.mouse": "设置",
+  "menu.update": "更新",
   "menu.home": "主页",
   "menu.language": "语言",
   "menu.exit": "退出",
@@ -267,9 +268,12 @@
   "fx.static": "静态",
   "fx.breath": "呼吸",
   "fx.spectrum": "光谱循环",
+  "fx.wave": "波形",
   "fx.reactive": "响应",
   "speed.slow": "慢",
   "speed.fast": "快",
+  "osd.macro_running": "宏正在运行",
+  "osd.macro_stopped": "宏已停止",
   "settings.osd": "DPI 通知持续时间",
   "settings.osd_unit": "秒",
   "settings.osd_pos": "DPI 通知位置",
@@ -302,5 +306,5 @@
   "calib.finish": "完成并创建日志",
   "calib.close": "关闭",
   "calib.device_known": "此型号已在 devices.json 中定义。",
-  "calib.device_unknown": "此型号未在 devices.json 中定义。"
+  "settings.updates": "自动更新",   "update.title": "软件更新",   "update.interval_6h": "每 6 小时",   "update.interval_12h": "每 12 小时",   "update.interval_24h": "每 24 小时",   "update.interval_3d": "每 3 天",   "update.interval_7d": "每 7 天",   "update.current": "已安装版本：{0}",   "update.available": "更新已准备就绪。现在安装吗？",   "update.install": "立即更新",   "update.later": "取消",   "update.cancel": "取消",   "update.close": "关闭",   "update.failed": "更新失败：",   "update.phase_check": "正在检查更新",   "update.phase_download": "正在下载安装包",   "update.phase_verify": "正在校验安装包",   "update.phase_extract": "正在解压文件",   "update.phase_apply": "正在安装文件",   "update.phase_error": "更新失败",   "calib.device_unknown": "此型号未在 devices.json 中定义。"
 }

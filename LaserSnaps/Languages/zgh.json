@@ -12,6 +12,7 @@
   "about.license_continue": "Qbel yerna kemmel",
   "menu.delete": "Kkes",
   "menu.mouse": "Isɣewwaṛen",
+  "menu.update": "ⴰⵙⵙⵓⴳⴳⵓ",
   "menu.home": "Axxam",
   "menu.language": "Tutlayt",
   "menu.exit": "Ffeɣ",
@@ -267,9 +268,12 @@
   "fx.static": "Ur yettbeddil",
   "fx.breath": "Asunfu",
   "fx.spectrum": "Tazwart n yiniten",
+  "fx.wave": "ⵜⴰⵍⵜⴰⵡⵜ",
   "fx.reactive": "Tiririt",
   "speed.slow": "S tazzla tameẓẓyant",
   "speed.fast": "S tazzla tameqqrant",
+  "osd.macro_running": "ⴰⵎⴰⴽⵕⵓ ⵢⴻⵜⵜⵓⵙⴽⴰⵔ",
+  "osd.macro_stopped": "ⴰⵎⴰⴽⵕⵓ ⵢⴻⴱⴷⴰ",
   "settings.osd": "Tirmit n uskan n DPI",
   "settings.osd_unit": "tisinin",
   "settings.osd_pos": "Adig n uskan n DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fakk yerna sker aɣmis",
   "calib.close": "Ɛleq",
   "calib.device_known": "Amudel-a yettwabeggen deg devices.json.",
-  "calib.device_unknown": "Amudel-a ur yettwabeggen ara deg devices.json."
+  "settings.updates": "ⵉⵙⵙⵓⴳⴳⴰ ⵓⵔⵎⵉⴷⵏ",   "update.title": "ⴰⵙⵙⵓⴳⴳⵓ ⵏ ⵓⵙⵓⴼⵜⵡⴰⵔ",   "update.interval_6h": "ⴽⵓ 6 ⵏ ⵜⵉⵙⵔⴰⴳⵉⵏ",   "update.interval_12h": "ⴽⵓ 12 ⵏ ⵜⵉⵙⵔⴰⴳⵉⵏ",   "update.interval_24h": "ⴽⵓ 24 ⵏ ⵜⵉⵙⵔⴰⴳⵉⵏ",   "update.interval_3d": "ⴽⵓ 3 ⵏ ⵡⴰⵙⵙⵏ",   "update.interval_7d": "ⴽⵓ 7 ⵏ ⵡⴰⵙⵙⵏ",   "update.current": "ⵜⴰⵏⴼⵍⵓⵍⵜ ⵜⵓⵙⴽⴰⵔⵜ: {0}",   "update.available": "ⴰⵙⵙⵓⴳⴳⵓ ⵉⵍⴰ. ⴰⴷ ⵙⵙⵓⴳⴳⵓ ⴷⵖⵉ?",   "update.install": "ⵙⵙⵓⴳⴳⵓ ⴷⵖⵉ",   "update.later": "ⵙⵔ",   "update.cancel": "ⵙⵔ",   "update.close": "ⵔⴳⵍ",   "update.failed": "ⴰⵙⵙⵓⴳⴳⵓ ⵓⵔ ⵢⴰⴷⵉ:",   "update.phase_check": "ⴰⵙⵙⵉⵙⵎⵔⵙ ⵏ ⵉⵙⵙⵓⴳⴳⴰ",   "update.phase_download": "ⴰⵣⵎⵎⴻⵎ ⵏ ⵓⴽⵜⵜⵓⵎ",   "update.phase_verify": "ⴰⵙⵙⵉⵖⵣⵏ ⵏ ⵓⴽⵜⵜⵓⵎ",   "update.phase_extract": "ⴰⵙⵙⵓⴼⵖ ⵏ ⵉⴼⴰⵢⵍⵓⵜⵏ",   "update.phase_apply": "ⴰⵙⵙⵓⴽⵛⵏ ⵏ ⵉⴼⴰⵢⵍⵓⵜⵏ",   "update.phase_error": "ⴰⵙⵙⵓⴳⴳⵓ ⵓⵔ ⵢⴰⴷⵉ",   "calib.device_unknown": "Amudel-a ur yettwabeggen ara deg devices.json."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Přijmout a pokračovat",
   "menu.delete": "Smazat",
   "menu.mouse": "Nastavení",
+  "menu.update": "Aktualizace",
   "menu.home": "Domů",
   "menu.language": "Jazyk",
   "menu.exit": "Ukončit",
@@ -267,9 +268,12 @@
   "fx.static": "Statické",
   "fx.breath": "Dýchání",
   "fx.spectrum": "Cyklení spektra",
+  "fx.wave": "Vlna",
   "fx.reactive": "Reaktivní",
   "speed.slow": "Pomalu",
   "speed.fast": "Rychle",
+  "osd.macro_running": "Makro běží",
+  "osd.macro_stopped": "Makro zastaveno",
   "settings.osd": "Doba zobrazení oznámení DPI",
   "settings.osd_unit": "sekund",
   "settings.osd_pos": "Umístění oznámení DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Dokončit a vytvořit záznam",
   "calib.close": "Zavřít",
   "calib.device_known": "Tento model je definován v devices.json.",
-  "calib.device_unknown": "Tento model není v devices.json definován."
+  "settings.updates": "Automatické aktualizace",   "update.title": "Aktualizace softwaru",   "update.interval_6h": "Každých 6 hodin",   "update.interval_12h": "Každých 12 hodin",   "update.interval_24h": "Každých 24 hodin",   "update.interval_3d": "Každé 3 dny",   "update.interval_7d": "Každých 7 dní",   "update.current": "Nainstalovaná verze: {0}",   "update.available": "Aktualizace je připravena. Nainstalovat nyní?",   "update.install": "Aktualizovat nyní",   "update.later": "Zrušit",   "update.cancel": "Zrušit",   "update.close": "Zavřít",   "update.failed": "Aktualizace se nezdařila:",   "update.phase_check": "Kontrola aktualizací",   "update.phase_download": "Stahování balíčku",   "update.phase_verify": "Ověřování balíčku",   "update.phase_extract": "Rozbalování souborů",   "update.phase_apply": "Instalace souborů",   "update.phase_error": "Aktualizace se nezdařila",   "calib.device_unknown": "Tento model není v devices.json definován."
 }

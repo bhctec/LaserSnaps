@@ -12,6 +12,7 @@
   "about.license_continue": "قبوٗل کٔریو تہٕ جٲری تھٲویو",
   "menu.delete": "مِٹاوِیو",
   "menu.mouse": "سیٹنگ",
+  "menu.update": "اپڈیٹ",
   "menu.home": "گَر",
   "menu.language": "زبان",
   "menu.exit": "نِکلِو",
@@ -267,9 +268,12 @@
   "fx.static": "جامد",
   "fx.breath": "ساہ",
   "fx.spectrum": "سپیکٹرم چکر",
+  "fx.wave": "موج",
   "fx.reactive": "ردعمل",
   "speed.slow": "سُست",
   "speed.fast": "تیز",
+  "osd.macro_running": "میکرو چلان",
+  "osd.macro_stopped": "میکرو رُک",
   "settings.osd": "DPI نوٹیفکیشن دورانیہ",
   "settings.osd_unit": "سٮ۪کِنڈ",
   "settings.osd_pos": "DPI نوٹیفکیشن جاے",
@@ -302,5 +306,5 @@
   "calib.finish": "ختم کٔریو تہٕ لاگ بناوِیو",
   "calib.close": "بند کٔریو",
   "calib.device_known": "یہ ماڈل چھُ devices.json مَنٛز بیان کرنہٕ آمت.",
-  "calib.device_unknown": "یہ ماڈل چھُ devices.json مَنٛز بیان کرنہٕ نہٕ آمت."
+  "settings.updates": "خودکار اپڈیٹس",   "update.title": "سافٹ ویئر اپڈیٹ",   "update.interval_6h": "ہر 6 گھنٹہ",   "update.interval_12h": "ہر 12 گھنٹہ",   "update.interval_24h": "ہر 24 گھنٹہ",   "update.interval_3d": "ہر 3 دۄہ",   "update.interval_7d": "ہر 7 دۄہ",   "update.current": "نصب شدہ ورژن: {0}",   "update.available": "اپڈیٹ تیار چھ۔ وُنی انسٹال کریو؟",   "update.install": "وُنی اپڈیٹ کریو",   "update.later": "منسوخ کریو",   "update.cancel": "منسوخ کریو",   "update.close": "بند کریو",   "update.failed": "اپڈیٹ ناکام:",   "update.phase_check": "اپڈیٹ چیک کران",   "update.phase_download": "پیکج ڈاؤن لوڈ کران",   "update.phase_verify": "پیکج تصدیق کران",   "update.phase_extract": "فائلاں کڈان",   "update.phase_apply": "فائلاں انسٹال کران",   "update.phase_error": "اپڈیٹ ناکام",   "calib.device_unknown": "یہ ماڈل چھُ devices.json مَنٛز بیان کرنہٕ نہٕ آمت."
 }

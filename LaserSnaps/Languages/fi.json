@@ -12,6 +12,7 @@
   "about.license_continue": "Hyväksy ja jatka",
   "menu.delete": "Poista",
   "menu.mouse": "Asetukset",
+  "menu.update": "Päivitys",
   "menu.home": "Koti",
   "menu.language": "Kieli",
   "menu.exit": "Lopeta",
@@ -267,9 +268,12 @@
   "fx.static": "Staattinen",
   "fx.breath": "Hengittävä",
   "fx.spectrum": "Spektrisykli",
+  "fx.wave": "Aalto",
   "fx.reactive": "Reagoiva",
   "speed.slow": "Hidas",
   "speed.fast": "Nopea",
+  "osd.macro_running": "Makro suoritetaan",
+  "osd.macro_stopped": "Makro pysäytetty",
   "settings.osd": "DPI-ilmoituksen kesto",
   "settings.osd_unit": "sekuntia",
   "settings.osd_pos": "DPI-ilmoituksen sijainti",
@@ -302,5 +306,5 @@
   "calib.finish": "Viimeistele ja luo loki",
   "calib.close": "Sulje",
   "calib.device_known": "Tämä malli on määritetty tiedostossa devices.json.",
-  "calib.device_unknown": "Tätä mallia ei ole määritetty tiedostossa devices.json."
+  "settings.updates": "Automaattiset päivitykset",   "update.title": "Ohjelmistopäivitys",   "update.interval_6h": "6 tunnin välein",   "update.interval_12h": "12 tunnin välein",   "update.interval_24h": "24 tunnin välein",   "update.interval_3d": "3 päivän välein",   "update.interval_7d": "7 päivän välein",   "update.current": "Asennettu versio: {0}",   "update.available": "Päivitys on valmis. Asennetaanko nyt?",   "update.install": "Päivitä nyt",   "update.later": "Peruuta",   "update.cancel": "Peruuta",   "update.close": "Sulje",   "update.failed": "Päivitys epäonnistui:",   "update.phase_check": "Etsitään päivityksiä",   "update.phase_download": "Ladataan pakettia",   "update.phase_verify": "Vahvistetaan pakettia",   "update.phase_extract": "Puretaan tiedostoja",   "update.phase_apply": "Asennetaan tiedostoja",   "update.phase_error": "Päivitys epäonnistui",   "calib.device_unknown": "Tätä mallia ei ole määritetty tiedostossa devices.json."
 }

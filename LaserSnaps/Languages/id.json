@@ -12,6 +12,7 @@
   "about.license_continue": "Terima dan lanjutkan",
   "menu.delete": "Hapus",
   "menu.mouse": "Pengaturan",
+  "menu.update": "Pembaruan",
   "menu.home": "Beranda",
   "menu.language": "Bahasa",
   "menu.exit": "Keluar",
@@ -267,9 +268,12 @@
   "fx.static": "Statis",
   "fx.breath": "Bernapas",
   "fx.spectrum": "Siklus spektrum",
+  "fx.wave": "Gelombang",
   "fx.reactive": "Reaktif",
   "speed.slow": "Lambat",
   "speed.fast": "Cepat",
+  "osd.macro_running": "Makro berjalan",
+  "osd.macro_stopped": "Makro berhenti",
   "settings.osd": "Durasi notifikasi DPI",
   "settings.osd_unit": "detik",
   "settings.osd_pos": "Posisi notifikasi DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Selesai dan buat log",
   "calib.close": "Tutup",
   "calib.device_known": "Model ini didefinisikan dalam devices.json.",
-  "calib.device_unknown": "Model ini tidak didefinisikan dalam devices.json."
+  "settings.updates": "Pembaruan otomatis",   "update.title": "Pembaruan perangkat lunak",   "update.interval_6h": "Setiap 6 jam",   "update.interval_12h": "Setiap 12 jam",   "update.interval_24h": "Setiap 24 jam",   "update.interval_3d": "Setiap 3 hari",   "update.interval_7d": "Setiap 7 hari",   "update.current": "Versi terpasang: {0}",   "update.available": "Pembaruan siap. Pasang sekarang?",   "update.install": "Perbarui sekarang",   "update.later": "Batal",   "update.cancel": "Batal",   "update.close": "Tutup",   "update.failed": "Pembaruan gagal:",   "update.phase_check": "Memeriksa pembaruan",   "update.phase_download": "Mengunduh paket",   "update.phase_verify": "Memverifikasi paket",   "update.phase_extract": "Mengekstrak berkas",   "update.phase_apply": "Memasang berkas",   "update.phase_error": "Pembaruan gagal",   "calib.device_unknown": "Model ini tidak didefinisikan dalam devices.json."
 }

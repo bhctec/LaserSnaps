@@ -12,6 +12,7 @@
   "about.license_continue": "Acceptar y continar",
   "menu.delete": "Borrar",
   "menu.mouse": "Configuración",
+  "menu.update": "Actualización",
   "menu.home": "Inicio",
   "menu.language": "Idioma",
   "menu.exit": "Salir",
@@ -267,9 +268,12 @@
   "fx.static": "Fixo",
   "fx.breath": "Respiración",
   "fx.spectrum": "Ciclo d'espectro",
+  "fx.wave": "Onda",
   "fx.reactive": "Reactivo",
   "speed.slow": "Lento",
   "speed.fast": "Rapido",
+  "osd.macro_running": "A macro s'executa",
+  "osd.macro_stopped": "A macro s'aturó",
   "settings.osd": "Duración d'a notificación de DPI",
   "settings.osd_unit": "segundos",
   "settings.osd_pos": "Posición d'a notificación de DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Rematar y creyar o rechistro",
   "calib.close": "Zarrar",
   "calib.device_known": "Iste modelo ye definiu en devices.json.",
-  "calib.device_unknown": "Iste modelo no ye definiu en devices.json."
+  "settings.updates": "Actualizacions automaticas",   "update.title": "Actualización d'o software",   "update.interval_6h": "Cada 6 horas",   "update.interval_12h": "Cada 12 horas",   "update.interval_24h": "Cada 24 horas",   "update.interval_3d": "Cada 3 días",   "update.interval_7d": "Cada 7 días",   "update.current": "Versión instalada: {0}",   "update.available": "L'actualización ye lista. Instalar agora?",   "update.install": "Actualizar agora",   "update.later": "Cancelar",   "update.cancel": "Cancelar",   "update.close": "Zarrar",   "update.failed": "L'actualización ha fallau:",   "update.phase_check": "Buscando actualizacions",   "update.phase_download": "Descargando o paquet",   "update.phase_verify": "Verificando o paquet",   "update.phase_extract": "Extrayendo os fichers",   "update.phase_apply": "Instalando os fichers",   "update.phase_error": "L'actualización ha fallau",   "calib.device_unknown": "Iste modelo no ye definiu en devices.json."
 }

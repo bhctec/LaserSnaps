@@ -12,6 +12,7 @@
   "about.license_continue": "Emera ukomeze",
   "menu.delete": "Siba",
   "menu.mouse": "Igenamiterere",
+  "menu.update": "Guhindura",
   "menu.home": "Ahabanza",
   "menu.language": "Ururimi",
   "menu.exit": "Sohoka",
@@ -267,9 +268,12 @@
   "fx.static": "Bihoraho",
   "fx.breath": "Guhumeka",
   "fx.spectrum": "Uruziga rw'amabara",
+  "fx.wave": "Umuraba",
   "fx.reactive": "Gusubiza",
   "speed.slow": "Buhoro",
   "speed.fast": "Vuba",
+  "osd.macro_running": "Makiro irakora",
+  "osd.macro_stopped": "Makiro yahagaze",
   "settings.osd": "Igihe c'imenyesha rya DPI",
   "settings.osd_unit": "amasegonda",
   "settings.osd_pos": "Ahantu h'imenyesha rya DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Rangiza ukore log",
   "calib.close": "Funga",
   "calib.device_known": "Ubu bwoko buravugwa muri devices.json.",
-  "calib.device_unknown": "Ubu bwoko ntibuvugwa muri devices.json."
+  "settings.updates": "Ivyuma bishasha",   "update.title": "Guhindura porogaramu",   "update.interval_6h": "Buri masaha 6",   "update.interval_12h": "Buri masaha 12",   "update.interval_24h": "Buri masaha 24",   "update.interval_3d": "Buri minsi 3",   "update.interval_7d": "Buri minsi 7",   "update.current": "Verisiyo yashizweho: {0}",   "update.available": "Guhindura kwiteguye. Hindura ubu?",   "update.install": "Hindura ubu",   "update.later": "Reka",   "update.cancel": "Reka",   "update.close": "Funga",   "update.failed": "Guhindura ntivyashobotse:",   "update.phase_check": "Turaraba ivyuma bishasha",   "update.phase_download": "Turakura paketi",   "update.phase_verify": "Turagenzura paketi",   "update.phase_extract": "Turakura dosiye",   "update.phase_apply": "Turashira dosiye",   "update.phase_error": "Guhindura ntivyashobotse",   "calib.device_unknown": "Ubu bwoko ntibuvugwa muri devices.json."
 }

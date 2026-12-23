@@ -72,6 +72,8 @@ namespace LaserSnaps
                 var w = new MainWindow();
                 try { MainWindow = w; } catch { }
                 Log("Startup: MainWindow created");
+                try { Services.Update.UpdateAuto.CleanupOnStartup(); } catch { }
+                try { Services.Update.UpdateAuto.StartBackgroundCheck(); } catch { }
                 if (hidden)
                 {
                     try { w.InitializeBackground(); } catch { }
@@ -238,6 +240,18 @@ namespace LaserSnaps
             catch { }
 
             return true;
+        }
+
+        internal static void ReleaseInstanceLock()
+        {
+            try
+            {
+                if (_instanceMutex == null) return;
+                _instanceMutex.ReleaseMutex();
+                _instanceMutex.Dispose();
+                _instanceMutex = null;
+            }
+            catch { }
         }
 
         private static void SignalExistingInstance()

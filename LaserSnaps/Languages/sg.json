@@ -12,6 +12,7 @@
   "about.license_continue": "Amohele, mo tambûla na pekô",
   "menu.delete": "Zî",
   "menu.mouse": "Lëkëngö",
+  "menu.update": "Lekôgbi",
   "menu.home": "Da",
   "menu.language": "Yângâködörö",
   "menu.exit": "Toka",
@@ -267,9 +268,12 @@
   "fx.static": "A dutï",
   "fx.breath": "Tëngö ndüzü",
   "fx.spectrum": "Sêngê ti a kôlô",
+  "fx.wave": "Ngû",
   "fx.reactive": "A kiri tënë",
   "speed.slow": "Sêhîo kêtê",
   "speed.fast": "Sêhîo kota",
+  "osd.macro_running": "Makroo ayeke tambüla",
+  "osd.macro_stopped": "Makroo a lütï",
   "settings.osd": "Tângo ti fängö DPI",
   "settings.osd_unit": "sêkôndë",
   "settings.osd_pos": "Ndo ti fängö DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Sï na pekô, mo sara log",
   "calib.close": "Kânga",
   "calib.device_known": "A fa modelë sô na yâ ti devices.json.",
-  "calib.device_unknown": "A fa modelë sô na yâ ti devices.json pëpe."
+  "settings.updates": "Lekôgbi na lâ",   "update.title": "Lekôgbi tî progarama",   "update.interval_6h": "Na yâ 6",   "update.interval_12h": "Na yâ 12",   "update.interval_24h": "Na yâ 24",   "update.interval_3d": "Na lâ 3",   "update.interval_7d": "Na lâ 7",   "update.current": "Vesiyon sô a leke: {0}",   "update.available": "Lekôgbi ayeke da. Leke fadësô?",   "update.install": "Leke fadësô",   "update.later": "Zî",   "update.cancel": "Zî",   "update.close": "Kânga",   "update.failed": "Lekôgbi a lë:",   "update.phase_check": "A yeke bâ lekôgbi",   "update.phase_download": "A yeke zî pakëe",   "update.phase_verify": "A yeke bâ pakëe",   "update.phase_extract": "A yeke zî kuru",   "update.phase_apply": "A yeke leke kuru",   "update.phase_error": "Lekôgbi a lë",   "calib.device_unknown": "A fa modelë sô na yâ ti devices.json pëpe."
 }

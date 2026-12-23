@@ -12,6 +12,7 @@
   "about.license_continue": "Yamkela kwaye uqhubeke",
   "menu.delete": "Cima",
   "menu.mouse": "Iisetingi",
+  "menu.update": "Uhlaziyo",
   "menu.home": "Ekhaya",
   "menu.language": "Ulwimi",
   "menu.exit": "Phuma",
@@ -267,9 +268,12 @@
   "fx.static": "Emileyo",
   "fx.breath": "Ukuphefumla",
   "fx.spectrum": "Umjikelo wespectrum",
+  "fx.wave": "Amaza",
   "fx.reactive": "Ukusabela",
   "speed.slow": "Ngokucotha",
   "speed.fast": "Ngokukhawuleza",
+  "osd.macro_running": "Imakro iyasebenza",
+  "osd.macro_stopped": "Imakro imile",
   "settings.osd": "Ixesha lokubonisa isaziso se-DPI",
   "settings.osd_unit": "imizuzwana",
   "settings.osd_pos": "Indawo yesaziso se-DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Gqiba kwaye wenze ilog",
   "calib.close": "Vala",
   "calib.device_known": "Le modeli ichazwe kwi-devices.json.",
-  "calib.device_unknown": "Le modeli ayichazwanga kwi-devices.json."
+  "settings.updates": "Uhlaziyo oluzenzekelayo",   "update.title": "Uhlaziyo lwesoftware",   "update.interval_6h": "Rhoqo ngeeyure ezi-6",   "update.interval_12h": "Rhoqo ngeeyure ezi-12",   "update.interval_24h": "Rhoqo ngeeyure ezi-24",   "update.interval_3d": "Rhoqo ngeentsuku ezi-3",   "update.interval_7d": "Rhoqo ngeentsuku ezi-7",   "update.current": "Uguqulelo olufakiweyo: {0}",   "update.available": "Uhlaziyo lulungile. Faka ngoku?",   "update.install": "Hlaziya ngoku",   "update.later": "Rhoxisa",   "update.cancel": "Rhoxisa",   "update.close": "Vala",   "update.failed": "Uhlaziyo aluphumelelanga:",   "update.phase_check": "Kujongwa uhlaziyo",   "update.phase_download": "Kukhutshelwa ipakethi",   "update.phase_verify": "Kuqinisekiswa ipakethi",   "update.phase_extract": "Kukhutshwa iifayile",   "update.phase_apply": "Kufakwa iifayile",   "update.phase_error": "Uhlaziyo aluphumelelanga",   "calib.device_unknown": "Le modeli ayichazwanga kwi-devices.json."
 }

@@ -470,13 +470,21 @@ namespace LaserSnaps
 
         private static void StyleStageEditorBox(TextBox box)
         {
-            try { box.Background = new SolidColorBrush(Color.FromRgb(0x26, 0x4F, 0x78)); } catch { }
-            try { box.Foreground = new SolidColorBrush(Colors.White); } catch { }
-            try { box.CaretBrush = new SolidColorBrush(Colors.White); } catch { }
-            try { box.SelectionBrush = new SolidColorBrush(Color.FromRgb(0x6F, 0xA8, 0xDC)); } catch { }
-            try { box.SelectionTextBrush = new SolidColorBrush(Colors.Black); } catch { }
-            try { box.BorderBrush = new SolidColorBrush(Color.FromRgb(0x6F, 0xA8, 0xDC)); } catch { }
+            try { box.Background = FrozenBrush(Color.FromRgb(0x26, 0x4F, 0x78)); } catch { }
+            try { box.Foreground = FrozenBrush(Colors.White); } catch { }
+            try { box.CaretBrush = FrozenBrush(Colors.White); } catch { }
+            try { box.SelectionBrush = FrozenBrush(Color.FromRgb(0x6F, 0xA8, 0xDC)); } catch { }
+            try { box.SelectionTextBrush = FrozenBrush(Colors.Black); } catch { }
+            try { box.BorderBrush = FrozenBrush(Color.FromRgb(0x6F, 0xA8, 0xDC)); } catch { }
             try { box.BorderThickness = new Thickness(0); } catch { }
+        }
+
+
+        private static Brush FrozenBrush(Color color)
+        {
+            var brush = new SolidColorBrush(color);
+            brush.Freeze();
+            return brush;
         }
 
 

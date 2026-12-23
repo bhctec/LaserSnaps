@@ -12,6 +12,7 @@
   "about.license_continue": "Okupitika nokuyenda komurungu",
   "menu.delete": "Okusenya",
   "menu.mouse": "Omahandja",
+  "menu.update": "Ombunguriro",
   "menu.home": "Omukunda",
   "menu.language": "Ondimi",
   "menu.exit": "Okupita",
@@ -267,9 +268,12 @@
   "fx.static": "Okukakatisa",
   "fx.breath": "Okufuta",
   "fx.spectrum": "Okuzunguruka kwomivara",
+  "fx.wave": "Omurunga",
   "fx.reactive": "Okukandwa",
   "speed.slow": "Okuhwaama",
   "speed.fast": "Tjimanga",
+  "osd.macro_running": "Makro ma katjita",
+  "osd.macro_stopped": "Makro ja twa",
   "settings.osd": "Omurungu wozemburukiro yo DPI",
   "settings.osd_unit": "otjikando",
   "settings.osd_pos": "Ondando yozemburukiro yo DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Okumana nokuhanga otjiserewa",
   "calib.close": "Okupatisa",
   "calib.device_known": "Omuano mbwi wa tjangwa mu devices.json.",
-  "calib.device_unknown": "Omuano mbwi kau hi na okutjangwa mu devices.json."
+  "settings.updates": "Ombunguriro outjitwe",   "update.title": "Ombunguriro yo software",   "update.interval_6h": "Otjikando 6 tjiwa",   "update.interval_12h": "Otjikando 12 tjiwa",   "update.interval_24h": "Otjikando 24 tjiwa",   "update.interval_3d": "Otjikando 3 ndi",   "update.interval_7d": "Otjikando 7 ndi",   "update.current": "Omukanda mbungurirwa: {0}",   "update.available": "Ombunguriro u po. Mbungurira nambano?",   "update.install": "Mbungurira nambano",   "update.later": "Isana",   "update.cancel": "Isana",   "update.close": "Tjanga",   "update.failed": "Ombunguriro kai pondi:",   "update.phase_check": "Ombunguriro ma katjitwa",   "update.phase_download": "Pakete ma kamwa",   "update.phase_verify": "Pakete ma kasenina",   "update.phase_extract": "Ovafaila ma katjitwa",   "update.phase_apply": "Ovafaila ma kaiswa",   "update.phase_error": "Ombunguriro kai pondi",   "calib.device_unknown": "Omuano mbwi kau hi na okutjangwa mu devices.json."
 }

@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.InteropServices;
+using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
@@ -103,7 +104,12 @@ namespace LaserSnaps
                     {
                         try { MouseLighting.ApplyProfile(pid, tid, zones, hexByZone, fx, spd, bright, null); } catch { }
                     });
-                    t.Wait(3000);
+                    var waiter = new Thread(() =>
+                    {
+                        try { t.Wait(3000); } catch { }
+                    });
+                    waiter.IsBackground = false;
+                    waiter.Start();
                 }
                 catch { }
                 _lightsDimmed = false;

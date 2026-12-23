@@ -12,6 +12,7 @@
   "about.license_continue": "Yamukela bese uqhubeka",
   "menu.delete": "Susa",
   "menu.mouse": "Izilungiselelo",
+  "menu.update": "Ukuthuthukiswa",
   "menu.home": "Ikhaya",
   "menu.language": "Ulimi",
   "menu.exit": "Phuma",
@@ -267,9 +268,12 @@
   "fx.static": "Okumile",
   "fx.breath": "Ukuphefumula",
   "fx.spectrum": "Umjikelezo we-spectrum",
+  "fx.wave": "Igagasi",
   "fx.reactive": "Okusabelayo",
   "speed.slow": "Kancane",
   "speed.fast": "Ngokushesha",
+  "osd.macro_running": "Imakro iyasebenza",
+  "osd.macro_stopped": "Imakro imile",
   "settings.osd": "Isikhathi sesaziso se-DPI",
   "settings.osd_unit": "imizuzwana",
   "settings.osd_pos": "Indawo yesaziso se-DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Qeda bese udala ilogi",
   "calib.close": "Vala",
   "calib.device_known": "Le modeli ichaziwe ku-devices.json.",
-  "calib.device_unknown": "Le modeli ayichaziwe ku-devices.json."
+  "settings.updates": "Ukuthuthukiswa okuzenzakalelayo",   "update.title": "Ukuthuthukiswa kwe-software",   "update.interval_6h": "Njalo ngamahora angu-6",   "update.interval_12h": "Njalo ngamahora angu-12",   "update.interval_24h": "Njalo ngamahora angu-24",   "update.interval_3d": "Njalo ngezinsuku ezingu-3",   "update.interval_7d": "Njalo ngezinsuku ezingu-7",   "update.current": "Inguqulo efakiwe: {0}",   "update.available": "Ukuthuthukiswa sekulungile. Faka manje?",   "update.install": "Thuthukisa manje",   "update.later": "Khansela",   "update.cancel": "Khansela",   "update.close": "Vala",   "update.failed": "Ukuthuthukiswa kwehlulekile:",   "update.phase_check": "Kubhekwa ukuthuthukiswa",   "update.phase_download": "Kulandwa iphakethe",   "update.phase_verify": "Kuqinisekiswa iphakethe",   "update.phase_extract": "Kukhishwa amafayela",   "update.phase_apply": "Kufakwa amafayela",   "update.phase_error": "Ukuthuthukiswa kwehlulekile",   "calib.device_unknown": "Le modeli ayichaziwe ku-devices.json."
 }

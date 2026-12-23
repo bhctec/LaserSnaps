@@ -21,7 +21,7 @@ using LaserSnaps.Services.Storage;
 
 namespace LaserSnaps.Pages
 {
-    public partial class ButtonsView : UserControl
+    public partial class ButtonsView : UserControl, IPage
     {
         internal MainWindow Shell;
 
@@ -60,19 +60,43 @@ namespace LaserSnaps.Pages
         private volatile int _handednessWriteGen;
         private readonly object _buttonMapWriteLock = new object();
         private volatile int _buttonMapWriteGen;
+        private bool _initDone;
+        private bool _activated;
 
         internal void InitButtons()
         {
+            if (_initDone) return;
+            _initDone = true;
             try
             {
-                RefreshButtonsLanguage();
                 HookBlockedButtons();
                 ApplyButtonMap(Shell.CurrentSlotProfile().Buttons);
                 SyncButtonBlocking();
                 SyncButtonsAutoListen();
                 InitMacrosCard();
+                if (_activated) RefreshButtonsLanguage();
             }
             catch { }
+        }
+
+        public void OnActivated()
+        {
+            try
+            {
+                _activated = true;
+                if (!_initDone) { InitButtons(); return; }
+                RefreshButtonsLanguage();
+                RefreshMacrosUi();
+            }
+            catch { }
+        }
+
+        public void OnDeactivated() { }
+
+        public void RefreshTexts()
+        {
+            if (!_activated) return;
+            try { RefreshButtonsLanguage(); } catch { }
         }
 
         private static bool _blockedPressedHooked;
@@ -93,8 +117,17 @@ namespace LaserSnaps.Pages
             try
             {
                 string macroAction;
-                if (ButtonRemapService.TryGetMacroAction(button, out macroAction)
-                    && MacroTrigger.StopPlaying(macroAction)) return;
+                if (ButtonRemapService.TryGetMacroAction(button, out macroAction))
+                {
+                    if (MacroTrigger.StopPlaying(macroAction)) return;
+                    var macro = MacroStore.Find(macroAction);
+                    if (macro == null || macro.Mode != MacroMode.Hold || ButtonRemapService.IsButtonDown(button))
+                        MacroTrigger.Press(macroAction);
+                    if (macro != null && macro.Mode == MacroMode.Hold
+                        && !ButtonRemapService.IsButtonDown(button))
+                        MacroTrigger.Release(macroAction);
+                    return;
+                }
                 var shell = Shell;
                 if (shell == null || shell.IsClosed) return;
                 shell.Dispatcher.BeginInvoke(new Action(() =>
@@ -109,8 +142,6 @@ namespace LaserSnaps.Pages
                             shell.StepStage(-1);
                         else if (string.Equals(a, MouseButtons.Actions.DpiContinuous, StringComparison.OrdinalIgnoreCase))
                             shell.StepStageContinuous(1);
-                        else if (MacroStore.IsMacroAction(a))
-                            MacroTrigger.Press(a);
                     }
                     catch { }
                 }));
@@ -122,18 +153,9 @@ namespace LaserSnaps.Pages
         {
             try
             {
-                var shell = Shell;
-                if (shell == null || shell.IsClosed) return;
-                shell.Dispatcher.BeginInvoke(new Action(() =>
-                {
-                    try
-                    {
-                        string a;
-                        if (shell.ButtonMap == null || !shell.ButtonMap.TryGetValue(button, out a)) return;
-                        if (MacroStore.IsMacroAction(a)) MacroTrigger.Release(a);
-                    }
-                    catch { }
-                }));
+                string macroAction;
+                if (ButtonRemapService.TryGetMacroAction(button, out macroAction))
+                    MacroTrigger.Release(macroAction);
             }
             catch { }
         }
@@ -277,6 +299,7 @@ namespace LaserSnaps.Pages
         {
             try
             {
+                if (!_activated) return;
                 if (ButtonsRightList == null) return;
                 _buttonNodes.Clear();
                 _mouseParts.Clear();
@@ -574,7 +597,7 @@ namespace LaserSnaps.Pages
                 if (br != null) return br;
             }
             catch { }
-            return new SolidColorBrush(Color.FromRgb(r, g, b));
+            return FrozenBrush(r, g, b);
         }
 
         internal void ButtonsPage_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
@@ -1452,6 +1475,7 @@ namespace LaserSnaps.Pages
         {
             try
             {
+                if (!_activated) return;
                 _buttonsComboLoading = true;
                 foreach (string b in ActiveButtonIds())
                 {
@@ -2618,7 +2642,7 @@ namespace LaserSnaps.Pages
                 try
                 {
                     int x, y;
-                    if (MouseProtocol.TryGetDpi(pid, tid, out x, out y)) { read = x; ok = true; }
+                    if (MouseProtocol.TryGetDpiQuick(pid, tid, out x, out y)) { read = x; ok = true; }
                 }
                 catch { }
             });
@@ -2787,8 +2811,8 @@ namespace LaserSnaps.Pages
                 while (!token.IsCancellationRequested && !Shell.IsClosed && DpiWatchWanted())
                 {
                     int poll = !Shell.ShownOnScreen
-                        ? 600
-                        : (Shell.CurrentPage == PageId.Buttons ? 45 : 60);
+                        ? 250
+                        : (Shell.CurrentPage == PageId.Buttons ? 100 : 150);
                     int wait = (int)Math.Max(10, poll - workMs);
                     try { await Task.Delay(wait, token).ConfigureAwait(false); }
                     catch { break; }

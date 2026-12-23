@@ -12,6 +12,7 @@
   "about.license_continue": "Sɔn a ma ka taa ɲɛ",
   "menu.delete": "Jɔsi",
   "menu.mouse": "Labɛnw",
+  "menu.update": "Kɔlɔsili",
   "menu.home": "So",
   "menu.language": "Kan",
   "menu.exit": "Bɔ",
@@ -267,9 +268,12 @@
   "fx.static": "Sabatilen",
   "fx.breath": "Nii ni bɔ",
   "fx.spectrum": "Kɔlɔrɔ kuru",
+  "fx.wave": "Ji ɲɛgɛn",
   "fx.reactive": "Jaabi la",
   "speed.slow": "Dɔɔni",
   "speed.fast": "Teliya",
+  "osd.macro_running": "Makiri bɛ taa",
+  "osd.macro_stopped": "Makiri jɔ",
   "settings.osd": "DPI kunnafoni waati",
   "settings.osd_unit": "sekɔndi",
   "settings.osd_pos": "DPI kunnafoni yɔrɔ",
@@ -302,5 +306,5 @@
   "calib.finish": "A banni ka log da",
   "calib.close": "Da tugu",
   "calib.device_known": "Nin modɛli sɛbɛnnen bɛ devices.json kɔnɔ.",
-  "calib.device_unknown": "Nin modɛli ma sɛbɛn devices.json kɔnɔ."
+  "settings.updates": "Otomatiki kɔlɔsili",   "update.title": "Programu kɔlɔsili",   "update.interval_6h": "Lɛrɛ 6 o bɛɛ",   "update.interval_12h": "Lɛrɛ 12 o bɛɛ",   "update.interval_24h": "Lɛrɛ 24 o bɛɛ",   "update.interval_3d": "Don 3 o bɛɛ",   "update.interval_7d": "Don 7 o bɛɛ",   "update.current": "Kɔlɔsili sirilen: {0}",   "update.available": "Kɔlɔsili bɛ yen. Siri sisan?",   "update.install": "Kɔlɔsi sisan",   "update.later": "Bɔ a la",   "update.cancel": "Bɔ a la",   "update.close": "Da a la",   "update.failed": "Kɔlɔsili man ɲɛ:",   "update.phase_check": "Ka kɔlɔsili ɲini",   "update.phase_download": "Ka pakiti jigin",   "update.phase_verify": "Ka pakiti lajɛ",   "update.phase_extract": "Ka filenw bɔ",   "update.phase_apply": "Ka filenw siri",   "update.phase_error": "Kɔlɔsili man ɲɛ",   "calib.device_unknown": "Nin modɛli ma sɛbɛn devices.json kɔnɔ."
 }

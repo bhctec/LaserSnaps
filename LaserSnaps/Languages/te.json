@@ -12,6 +12,7 @@
   "about.license_continue": "అంగీకరించి కొనసాగించు",
   "menu.delete": "తొలగించు",
   "menu.mouse": "సెట్టింగ్‌లు",
+  "menu.update": "నవీకరణ",
   "menu.home": "హోమ్",
   "menu.language": "భాష",
   "menu.exit": "నిష్క్రమించు",
@@ -267,9 +268,12 @@
   "fx.static": "స్థిరం",
   "fx.breath": "శ్వాస",
   "fx.spectrum": "స్పెక్ట్రమ్ చక్రం",
+  "fx.wave": "తరంగం",
   "fx.reactive": "ప్రతిస్పందన",
   "speed.slow": "నెమ్మది",
   "speed.fast": "వేగం",
+  "osd.macro_running": "మాక్రో నడుస్తోంది",
+  "osd.macro_stopped": "మాక్రో ఆగింది",
   "settings.osd": "DPI నోటిఫికేషన్ వ్యవధి",
   "settings.osd_unit": "సెకన్లు",
   "settings.osd_pos": "DPI నోటిఫికేషన్ స్థానం",
@@ -302,5 +306,5 @@
   "calib.finish": "పూర్తి చేసి లాగ్ సృష్టించు",
   "calib.close": "మూసివేయి",
   "calib.device_known": "ఈ మోడల్ devices.jsonలో నిర్వచించబడింది.",
-  "calib.device_unknown": "ఈ మోడల్ devices.jsonలో నిర్వచించబడలేదు."
+  "settings.updates": "స్వయంచాలక నవీకరణలు",   "update.title": "సాఫ్ట్‌వేర్ నవీకరణ",   "update.interval_6h": "ప్రతి 6 గంటలకు",   "update.interval_12h": "ప్రతి 12 గంటలకు",   "update.interval_24h": "ప్రతి 24 గంటలకు",   "update.interval_3d": "ప్రతి 3 రోజులకు",   "update.interval_7d": "ప్రతి 7 రోజులకు",   "update.current": "స్థాపించిన వెర్షన్: {0}",   "update.available": "నవీకరణ సిద్ధంగా ఉంది. ఇప్పుడే ఇన్‌స్టాల్ చేయాలా?",   "update.install": "ఇప్పుడే నవీకరించు",   "update.later": "రద్దు",   "update.cancel": "రద్దు",   "update.close": "మూసివేయి",   "update.failed": "నవీకరణ విఫలమైంది:",   "update.phase_check": "నవీకరణలను తనిఖీ చేస్తోంది",   "update.phase_download": "ప్యాకేజీని డౌన్‌లోడ్ చేస్తోంది",   "update.phase_verify": "ప్యాకేజీని ధృవీకరిస్తోంది",   "update.phase_extract": "ఫైళ్లను తీస్తోంది",   "update.phase_apply": "ఫైళ్లను ఇన్‌స్టాల్ చేస్తోంది",   "update.phase_error": "నవీకరణ విఫలమైంది",   "calib.device_unknown": "ఈ మోడల్ devices.jsonలో నిర్వచించబడలేదు."
 }

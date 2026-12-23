@@ -12,6 +12,7 @@
   "about.license_continue": "Acceptar e cuntinuar",
   "menu.delete": "Stizzar",
   "menu.mouse": "Parameters",
+  "menu.update": "Actualisaziun",
   "menu.home": "Pagina principala",
   "menu.language": "Linguatg",
   "menu.exit": "Sortir",
@@ -267,9 +268,12 @@
   "fx.static": "Static",
   "fx.breath": "Respirar",
   "fx.spectrum": "Cicl da spectrum",
+  "fx.wave": "Unda",
   "fx.reactive": "Reactiv",
   "speed.slow": "Lent",
   "speed.fast": "Svelt",
+  "osd.macro_running": "La macro curra",
+  "osd.macro_stopped": "La macro è vegnida fermada",
   "settings.osd": "Durada da la notificaziun DPI",
   "settings.osd_unit": "secundas",
   "settings.osd_pos": "Posiziun da la notificaziun DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Finir e crear il protocol",
   "calib.close": "Serrar",
   "calib.device_known": "Quest model è definì en devices.json.",
-  "calib.device_unknown": "Quest model n'è betg definì en devices.json."
+  "settings.updates": "Actualisaziuns automaticas",   "update.title": "Actualisaziun dal software",   "update.interval_6h": "Mincha 6 uras",   "update.interval_12h": "Mincha 12 uras",   "update.interval_24h": "Mincha 24 uras",   "update.interval_3d": "Mincha 3 dis",   "update.interval_7d": "Mincha 7 dis",   "update.current": "Versiun installada: {0}",   "update.available": "L'actualisaziun è pronta. Installar ussa?",   "update.install": "Actualisar ussa",   "update.later": "Annullar",   "update.cancel": "Annullar",   "update.close": "Serrar",   "update.failed": "L'actualisaziun n'è betg reussida:",   "update.phase_check": "Tschertgar actualisaziuns",   "update.phase_download": "Telechargiar il pachet",   "update.phase_verify": "Verifitgar il pachet",   "update.phase_extract": "Extrar datotecas",   "update.phase_apply": "Installar datotecas",   "update.phase_error": "L'actualisaziun n'è betg reussida",   "calib.device_unknown": "Quest model n'è betg definì en devices.json."
 }

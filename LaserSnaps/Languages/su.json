@@ -12,6 +12,7 @@
   "about.license_continue": "Narima jeung nuluykeun",
   "menu.delete": "Pupus",
   "menu.mouse": "Setelan",
+  "menu.update": "Pangénggalan",
   "menu.home": "Imah",
   "menu.language": "Basa",
   "menu.exit": "Kaluar",
@@ -267,9 +268,12 @@
   "fx.static": "Statis",
   "fx.breath": "Ngarénghap",
   "fx.spectrum": "Siklus spéktrum",
+  "fx.wave": "Ombak",
   "fx.reactive": "Réaktif",
   "speed.slow": "Lalaun",
   "speed.fast": "Gancang",
+  "osd.macro_running": "Makro lumangsung",
+  "osd.macro_stopped": "Makro eureun",
   "settings.osd": "Durasi béwara DPI",
   "settings.osd_unit": "detik",
   "settings.osd_pos": "Posisi béwara DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Réngsékeun jeung jieun log",
   "calib.close": "Tutup",
   "calib.device_known": "Modél ieu ditegeskeun dina devices.json.",
-  "calib.device_unknown": "Modél ieu teu ditegeskeun dina devices.json."
+  "settings.updates": "Pangénggalan otomatis",   "update.title": "Pangénggalan parangkat lunak",   "update.interval_6h": "Unggal 6 jam",   "update.interval_12h": "Unggal 12 jam",   "update.interval_24h": "Unggal 24 jam",   "update.interval_3d": "Unggal 3 poé",   "update.interval_7d": "Unggal 7 poé",   "update.current": "Vérsi anu dipasang: {0}",   "update.available": "Pangénggalan geus siap. Pasang ayeuna?",   "update.install": "Ngénggalan ayeuna",   "update.later": "Bolay",   "update.cancel": "Bolay",   "update.close": "Tutup",   "update.failed": "Pangénggalan gagal:",   "update.phase_check": "Mariksa pangénggalan",   "update.phase_download": "Ngunduh pakét",   "update.phase_verify": "Ngabuktoskeun pakét",   "update.phase_extract": "Nyokot berkas",   "update.phase_apply": "Masang berkas",   "update.phase_error": "Pangénggalan gagal",   "calib.device_unknown": "Modél ieu teu ditegeskeun dina devices.json."
 }

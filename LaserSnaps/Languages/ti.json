@@ -12,6 +12,7 @@
   "about.license_continue": "ተቐበልን ቀጽልን",
   "menu.delete": "ኣጥፍእ",
   "menu.mouse": "ምድላው",
+  "menu.update": "ምሕዳስ",
   "menu.home": "መእተዊ",
   "menu.language": "ቋንቋ",
   "menu.exit": "ውጻእ",
@@ -267,9 +268,12 @@
   "fx.static": "ቀዋሚ",
   "fx.breath": "ምትንፋስ",
   "fx.spectrum": "ዑደት ህብረ-ቀለም",
+  "fx.wave": "ማዕበል",
   "fx.reactive": "ምላሽ ዝህብ",
   "speed.slow": "ቀስ",
   "speed.fast": "ቅልጡፍ",
+  "osd.macro_running": "ማክሮ ይሰርሕ ኣሎ",
+  "osd.macro_stopped": "ማክሮ ደው ኢሉ",
   "settings.osd": "ግዜ ምልክታ DPI",
   "settings.osd_unit": "ካልኢት",
   "settings.osd_pos": "ቦታ ምልክታ DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "ወድእን መዝገብ ፍጠርን",
   "calib.close": "ዕጸው",
   "calib.device_known": "እዚ ሞዴል ኣብ devices.json ተገሊጹ።",
-  "calib.device_unknown": "እዚ ሞዴል ኣብ devices.json ኣይተገለጸን።"
+  "settings.updates": "ብሕውራዊ መንገዲ ዝግበር ምሕዳስ",   "update.title": "ሶፍትዌር ምሕዳስ",   "update.interval_6h": "ኣብ ነፍሲ ወከፍ 6 ሰዓት",   "update.interval_12h": "ኣብ ነፍሲ ወከፍ 12 ሰዓት",   "update.interval_24h": "ኣብ ነፍሲ ወከፍ 24 ሰዓት",   "update.interval_3d": "ኣብ ነፍሲ ወከፍ 3 መዓልቲ",   "update.interval_7d": "ኣብ ነፍሲ ወከፍ 7 መዓልቲ",   "update.current": "እተጽዕነ ቅዳሕ: {0}",   "update.available": "ምሕዳስ ዝግጁ እዩ። ሕጂ ኣጽዕን?",   "update.install": "ሕጂ ኣሕድስ",   "update.later": "ሰርዝ",   "update.cancel": "ሰርዝ",   "update.close": "ዕጾ",   "update.failed": "ምሕዳስ ኣይተዓወተን:",   "update.phase_check": "ምሕዳስ ይረአ ኣሎ",   "update.phase_download": "ፓኬጅ ይወርድ ኣሎ",   "update.phase_verify": "ፓኬጅ ይረጋገጽ ኣሎ",   "update.phase_extract": "ፋይላት ይውጻእ ኣሎ",   "update.phase_apply": "ፋይላት ይጽዕን ኣሎ",   "update.phase_error": "ምሕዳስ ኣይተዓወተን",   "calib.device_unknown": "እዚ ሞዴል ኣብ devices.json ኣይተገለጸን።"
 }

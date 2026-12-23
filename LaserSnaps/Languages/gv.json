@@ -12,6 +12,7 @@
   "about.license_continue": "Goaill as goll er oaie",
   "menu.delete": "Scryssey",
   "menu.mouse": "Reaghyssyn",
+  "menu.update": "Noaaghey",
   "menu.home": "Thie",
   "menu.language": "Çhengey",
   "menu.exit": "Arn",
@@ -267,9 +268,12 @@
   "fx.static": "Staddagh",
   "fx.breath": "Cornaail",
   "fx.spectrum": "Kiarkyl spectrum",
+  "fx.wave": "Tonney",
   "fx.reactive": "Reagysagh",
   "speed.slow": "Mall",
   "speed.fast": "Tappee",
+  "osd.macro_running": "Ta'n macro roie",
+  "osd.macro_stopped": "Stad yn macro",
   "settings.osd": "Foddeeaght fogrey DPI",
   "settings.osd_unit": "secondyn",
   "settings.osd_pos": "Boayl fogrey DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Jerrey as croo log",
   "calib.close": "Dooney",
   "calib.device_known": "Ta'n chummey shoh er ny hoilshaghey ayns devices.json.",
-  "calib.device_unknown": "Cha nel y chummey shoh er ny hoilshaghey ayns devices.json."
+  "settings.updates": "Noaaghyn seyr-obbragh",   "update.title": "Noaaghey software",   "update.interval_6h": "Dagh 6 oor",   "update.interval_12h": "Dagh 12 oor",   "update.interval_24h": "Dagh 24 oor",   "update.interval_3d": "Dagh 3 laa",   "update.interval_7d": "Dagh 7 laa",   "update.current": "Lhieggan soit: {0}",   "update.available": "Ta'n noaaghey aarloo. Soie nish?",   "update.install": "Noaee nish",   "update.later": "Cur ass",   "update.cancel": "Cur ass",   "update.close": "Dooney",   "update.failed": "Hie yn noaaghey er-shaghryn:",   "update.phase_check": "Shirrey er son noaaghyn",   "update.phase_download": "Laadey yn phasht",   "update.phase_verify": "Firrinaghey yn phasht",   "update.phase_extract": "Jannoo magh coadanyn",   "update.phase_apply": "Soie coadanyn",   "update.phase_error": "Hie yn noaaghey er-shaghryn",   "calib.device_unknown": "Cha nel y chummey shoh er ny hoilshaghey ayns devices.json."
 }

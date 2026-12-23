@@ -12,6 +12,7 @@
   "about.license_continue": "Зөвшөөрч үргэлжлүүлэх",
   "menu.delete": "Устгах",
   "menu.mouse": "Тохиргоо",
+  "menu.update": "Шинэчлэлт",
   "menu.home": "Нүүр",
   "menu.language": "Хэл",
   "menu.exit": "Гарах",
@@ -267,9 +268,12 @@
   "fx.static": "Тогтмол",
   "fx.breath": "Амьсгал",
   "fx.spectrum": "Спектрийн мөчлөг",
+  "fx.wave": "Долгион",
   "fx.reactive": "Реактив",
   "speed.slow": "Удаан",
   "speed.fast": "Хурдан",
+  "osd.macro_running": "Макро ажиллаж байна",
+  "osd.macro_stopped": "Макро зогссон",
   "settings.osd": "DPI мэдэгдлийн үргэлжлэх хугацаа",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "DPI мэдэгдлийн байрлал",
@@ -302,5 +306,5 @@
   "calib.finish": "Дуусгаад лог үүсгэх",
   "calib.close": "Хаах",
   "calib.device_known": "Энэ загвар devices.json-д тодорхойлогдсон.",
-  "calib.device_unknown": "Энэ загвар devices.json-д тодорхойлогдоогүй."
+  "settings.updates": "Автомат шинэчлэлт",   "update.title": "Программын шинэчлэлт",   "update.interval_6h": "6 цаг тутамд",   "update.interval_12h": "12 цаг тутамд",   "update.interval_24h": "24 цаг тутамд",   "update.interval_3d": "3 өдөр тутамд",   "update.interval_7d": "7 өдөр тутамд",   "update.current": "Суулгасан хувилбар: {0}",   "update.available": "Шинэчлэлт бэлэн боллоо. Одоо суулгах уу?",   "update.install": "Одоо шинэчлэх",   "update.later": "Цуцлах",   "update.cancel": "Цуцлах",   "update.close": "Хаах",   "update.failed": "Шинэчлэлт амжилтгүй:",   "update.phase_check": "Шинэчлэлтийг шалгаж байна",   "update.phase_download": "Багцыг татаж байна",   "update.phase_verify": "Багцыг шалгаж байна",   "update.phase_extract": "Файлуудыг задлаж байна",   "update.phase_apply": "Файлуудыг суулгаж байна",   "update.phase_error": "Шинэчлэлт амжилтгүй",   "calib.device_unknown": "Энэ загвар devices.json-д тодорхойлогдоогүй."
 }

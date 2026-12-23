@@ -12,6 +12,7 @@
   "about.license_continue": "Chấp nhận và tiếp tục",
   "menu.delete": "Xóa",
   "menu.mouse": "Cài đặt",
+  "menu.update": "Cập nhật",
   "menu.home": "Trang chính",
   "menu.language": "Ngôn ngữ",
   "menu.exit": "Thoát",
@@ -267,9 +268,12 @@
   "fx.static": "Tĩnh",
   "fx.breath": "Thở",
   "fx.spectrum": "Chu kỳ quang phổ",
+  "fx.wave": "Dạng sóng",
   "fx.reactive": "Phản ứng",
   "speed.slow": "Chậm",
   "speed.fast": "Nhanh",
+  "osd.macro_running": "Macro đang chạy",
+  "osd.macro_stopped": "Macro đã dừng",
   "settings.osd": "Thời gian hiển thị thông báo DPI",
   "settings.osd_unit": "giây",
   "settings.osd_pos": "Vị trí thông báo DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Hoàn tất và tạo nhật ký",
   "calib.close": "Đóng",
   "calib.device_known": "Mẫu này được định nghĩa trong devices.json.",
-  "calib.device_unknown": "Mẫu này không được định nghĩa trong devices.json."
+  "settings.updates": "Cập nhật tự động",   "update.title": "Cập nhật phần mềm",   "update.interval_6h": "Mỗi 6 giờ",   "update.interval_12h": "Mỗi 12 giờ",   "update.interval_24h": "Mỗi 24 giờ",   "update.interval_3d": "Mỗi 3 ngày",   "update.interval_7d": "Mỗi 7 ngày",   "update.current": "Phiên bản đã cài đặt: {0}",   "update.available": "Bản cập nhật đã sẵn sàng. Cài đặt ngay?",   "update.install": "Cập nhật ngay",   "update.later": "Hủy",   "update.cancel": "Hủy",   "update.close": "Đóng",   "update.failed": "Cập nhật không thành công:",   "update.phase_check": "Đang kiểm tra cập nhật",   "update.phase_download": "Đang tải gói",   "update.phase_verify": "Đang xác minh gói",   "update.phase_extract": "Đang giải nén tệp",   "update.phase_apply": "Đang cài đặt tệp",   "update.phase_error": "Cập nhật không thành công",   "calib.device_unknown": "Mẫu này không được định nghĩa trong devices.json."
 }

@@ -53,10 +53,16 @@ namespace LaserSnaps
         {
             try
             {
-                ViewSettingsItem.Header = LanguageService.Get("menu.home");
+                ViewHomeItem.Header = LanguageService.Get("menu.home");
                 ViewButtonsItem.Header = LanguageService.Get("menu.buttons");
                 ViewColorItem.Header = LanguageService.Get("menu.color");
-                ViewMouseItem.Header = LanguageService.Get("menu.mouse");
+                ViewSettingsItem.Header = LanguageService.Get("menu.mouse");
+                if (_updateMenuItem != null)
+                {
+                    string update = LanguageService.Get("menu.update");
+                    _updateMenuItem.Header = update;
+                    System.Windows.Automation.AutomationProperties.SetName(_updateMenuItem, update);
+                }
                 System.Windows.Automation.AutomationProperties.SetName(
                     TitleMinimizeButton, LanguageService.Get("a11y.minimize"));
                 System.Windows.Automation.AutomationProperties.SetName(

@@ -75,6 +75,78 @@ namespace LaserSnaps.Services.Storage
             return clean;
         }
 
+        private static readonly object CacheGate = new object();
+        private static readonly Dictionary<string, Profile> _builtInCache = new Dictionary<string, Profile>(StringComparer.OrdinalIgnoreCase);
+        private static readonly Dictionary<string, Profile> _calibrationCache = new Dictionary<string, Profile>(StringComparer.OrdinalIgnoreCase);
+        private static readonly Dictionary<string, LightingProfile> _lastLightCache = new Dictionary<string, LightingProfile>(StringComparer.OrdinalIgnoreCase);
+        private static readonly Dictionary<string, Profile> _slotCache = new Dictionary<string, Profile>(StringComparer.OrdinalIgnoreCase);
+
+        private static Profile CloneProfile(Profile p)
+        {
+            if (p == null) return null;
+            var c = new Profile();
+            c.Dpi = p.Dpi;
+            c.Hz = p.Hz;
+            c.Active = p.Active;
+            c.CalMode = p.CalMode;
+            c.CalLevel = p.CalLevel;
+            c.CalAsym = p.CalAsym;
+            c.Name = p.Name ?? string.Empty;
+            c.Stages = p.Stages != null ? new List<int>(p.Stages) : new List<int>();
+            c.StageNames = p.StageNames != null ? new List<string>(p.StageNames) : new List<string>();
+            c.Buttons = p.Buttons != null
+                ? new Dictionary<string, string>(p.Buttons, StringComparer.OrdinalIgnoreCase)
+                : MouseButtons.Defaults();
+            c.Lighting = CloneLighting(p.Lighting);
+            return c;
+        }
+
+        private static LightingProfile CloneLighting(LightingProfile l)
+        {
+            if (l == null) return null;
+            var c = new LightingProfile();
+            c.Effect = l.Effect;
+            c.Speed = l.Speed;
+            c.Bright = l.Bright;
+            c.IdleMin = l.IdleMin;
+            c.Colors = l.Colors != null
+                ? new Dictionary<string, string>(l.Colors, StringComparer.OrdinalIgnoreCase)
+                : new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            return c;
+        }
+
+        private static void InvalidateCaches(string pid)
+        {
+            try
+            {
+                string key = SanitizePid(pid);
+                lock (CacheGate)
+                {
+                    _builtInCache.Remove(key);
+                    _calibrationCache.Remove(key);
+                    _lastLightCache.Remove(key);
+                    var remove = new List<string>();
+                    foreach (string k in _slotCache.Keys)
+                    {
+                        if (k.StartsWith(key + ":", StringComparison.OrdinalIgnoreCase)) remove.Add(k);
+                    }
+                    foreach (string k in remove) _slotCache.Remove(k);
+                }
+            }
+            catch { }
+        }
+
+        public static void InvalidateAllCaches()
+        {
+            lock (CacheGate)
+            {
+                _builtInCache.Clear();
+                _calibrationCache.Clear();
+                _lastLightCache.Clear();
+                _slotCache.Clear();
+            }
+        }
+
         private const long MaxProfileBytes = 4096;
 
         public static List<int> DefaultStages()
@@ -211,6 +283,7 @@ namespace LaserSnaps.Services.Storage
                 if (File.Exists(file)) File.Delete(file);
             }
             catch { }
+            InvalidateCaches(pid);
         }
 
         public static void ClearBuiltIn(string pid)
@@ -221,6 +294,7 @@ namespace LaserSnaps.Services.Storage
                 if (!string.IsNullOrEmpty(file) && File.Exists(file)) File.Delete(file);
             }
             catch { }
+            InvalidateCaches(pid);
         }
 
         public static bool HasLedLines(string pid)
@@ -339,11 +413,22 @@ namespace LaserSnaps.Services.Storage
         {
             try
             {
+                string key = SanitizePid(pid);
+                lock (CacheGate)
+                {
+                    LightingProfile cached;
+                    if (_lastLightCache.TryGetValue(key, out cached)) return CloneLighting(cached);
+                }
                 MergeLegacyLastLight(pid);
+                LightingProfile lp = null;
                 string f = LastLightFile(pid);
-                if (string.IsNullOrEmpty(f) || !File.Exists(f)) return null;
-                var p = ParseProfile(SafeFile.ReadTextFile(f, MaxProfileBytes), true);
-                return p != null ? SanitizeLighting(p.Lighting) : null;
+                if (!string.IsNullOrEmpty(f) && File.Exists(f))
+                {
+                    var p = ParseProfile(SafeFile.ReadTextFile(f, MaxProfileBytes), true);
+                    if (p != null) lp = SanitizeLighting(p.Lighting);
+                }
+                lock (CacheGate) { _lastLightCache[key] = CloneLighting(lp); }
+                return CloneLighting(lp);
             }
             catch { return null; }
         }
@@ -620,7 +705,9 @@ namespace LaserSnaps.Services.Storage
                     }
                 }
                 catch { }
-                return SafeFile.WriteTextAtomic(dest, sb.ToString());
+                bool saved = SafeFile.WriteTextAtomic(dest, sb.ToString());
+                if (saved) InvalidateCaches(pid);
+                return saved;
             }
             catch { return false; }
         }
@@ -775,6 +862,7 @@ namespace LaserSnaps.Services.Storage
                 if (string.IsNullOrEmpty(target)) return;
                 if (File.Exists(target)) File.Delete(old);
                 else File.Move(old, target);
+                InvalidateCaches(pid);
             }
             catch { }
         }
@@ -793,9 +881,18 @@ namespace LaserSnaps.Services.Storage
         {
             try
             {
+                string key = SanitizePid(pid);
+                lock (CacheGate)
+                {
+                    Profile cached;
+                    if (_builtInCache.TryGetValue(key, out cached)) return CloneProfile(cached);
+                }
+                Profile parsed = null;
                 string f = BuiltInFile(pid);
-                if (string.IsNullOrEmpty(f) || !File.Exists(f)) return null;
-                return ParseProfile(SafeFile.ReadTextFile(f, MaxProfileBytes), false);
+                if (!string.IsNullOrEmpty(f) && File.Exists(f))
+                    parsed = ParseProfile(SafeFile.ReadTextFile(f, MaxProfileBytes), false);
+                lock (CacheGate) { _builtInCache[key] = CloneProfile(parsed); }
+                return CloneProfile(parsed);
             }
             catch { return null; }
         }
@@ -823,9 +920,18 @@ namespace LaserSnaps.Services.Storage
         {
             try
             {
+                string key = SanitizePid(pid);
+                lock (CacheGate)
+                {
+                    Profile cached;
+                    if (_calibrationCache.TryGetValue(key, out cached)) return CloneProfile(cached);
+                }
+                Profile parsed = null;
                 string f = CalibrationFile(pid);
-                if (string.IsNullOrEmpty(f) || !File.Exists(f)) return null;
-                return ParseProfile(SafeFile.ReadTextFile(f, MaxProfileBytes), false);
+                if (!string.IsNullOrEmpty(f) && File.Exists(f))
+                    parsed = ParseProfile(SafeFile.ReadTextFile(f, MaxProfileBytes), false);
+                lock (CacheGate) { _calibrationCache[key] = CloneProfile(parsed); }
+                return CloneProfile(parsed);
             }
             catch { return null; }
         }
@@ -851,6 +957,7 @@ namespace LaserSnaps.Services.Storage
                 if (!string.IsNullOrEmpty(f) && File.Exists(f)) File.Delete(f);
             }
             catch { }
+            InvalidateCaches(pid);
         }
 
         public static bool IsDefault(Profile p)
@@ -897,12 +1004,22 @@ namespace LaserSnaps.Services.Storage
             try
             {
                 if (slot < 1 || slot > MaxProfileSlots) return null;
+                string key = SanitizePid(pid) + ":" + slot.ToString();
+                lock (CacheGate)
+                {
+                    Profile cached;
+                    if (_slotCache.TryGetValue(key, out cached)) return CloneProfile(cached);
+                }
+                Profile p = null;
                 string f = SlotPath(pid, slot);
-                if (string.IsNullOrEmpty(f) || !File.Exists(f)) return null;
-                string text = SafeFile.ReadTextFile(f, MaxProfileBytes);
-                var p = ParseProfile(text, false);
-                if (p != null && HasUnsupportedLines(text, pid)) SaveSlot(pid, slot, p);
-                return p;
+                if (!string.IsNullOrEmpty(f) && File.Exists(f))
+                {
+                    string text = SafeFile.ReadTextFile(f, MaxProfileBytes);
+                    p = ParseProfile(text, false);
+                    if (p != null && HasUnsupportedLines(text, pid)) SaveSlot(pid, slot, p);
+                }
+                lock (CacheGate) { _slotCache[key] = CloneProfile(p); }
+                return CloneProfile(p);
             }
             catch { return null; }
         }

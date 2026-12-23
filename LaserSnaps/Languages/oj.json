@@ -12,6 +12,7 @@
   "about.license_continue": "Daapinan miinawaa bimishkaan",
   "menu.delete": "Getinadoon",
   "menu.mouse": "Izhichigewinan",
+  "menu.update": "Aadizookewin",
   "menu.home": "Endaayan",
   "menu.language": "Inwewin",
   "menu.exit": "Maajaan",
@@ -267,9 +268,12 @@
   "fx.static": "Ayaamagad",
   "fx.breath": "Bimaadiziwin",
   "fx.spectrum": "Miskowin waawiyeyaa",
+  "fx.wave": "Nibi",
   "fx.reactive": "Naadamaage",
   "speed.slow": "Nitaa-bimose",
   "speed.fast": "Bimibatoo",
+  "osd.macro_running": "Mako bimibatoo",
+  "osd.macro_stopped": "Mako nigii",
   "settings.osd": "Wiindamawin DPI diba'igaade",
   "settings.osd_unit": "diba'iganan",
   "settings.osd_pos": "Wiindamawin DPI endaag",
@@ -302,5 +306,5 @@
   "calib.finish": "Gikinaadoodan gaye ozhiitoan mazina'igan",
   "calib.close": "Giba'igan",
   "calib.device_known": "Aabajichigan o'o gikendanzinon devices.json.",
-  "calib.device_unknown": "Aabajichigan o'o gaawiin gikendanzinon devices.json."
+  "settings.updates": "Gikendamowin aadizookaan",   "update.title": "Mazinaakizigan aadizookaan",   "update.interval_6h": "Nisimidana 6 dibikad",   "update.interval_12h": "Nisimidana 12 dibikad",   "update.interval_24h": "Nisimidana 24 dibikad",   "update.interval_3d": "Nisimidana 3 giizhigad",   "update.interval_7d": "Nisimidana 7 giizhigad",   "update.current": "Mazinaʼigan aadizookewin: {0}",   "update.available": "Aadizookewin ayaa. Zhigwa aadizookewin?",   "update.install": "Zhigwa aadizookewin",   "update.later": "Gaagiigido",   "update.cancel": "Gaagiigido",   "update.close": "Gibaʼigan",   "update.failed": "Aadizookewin gaawiin:",   "update.phase_check": "Aadizookewin nanaandomad",   "update.phase_download": "Paket biidoon",   "update.phase_verify": "Paket nanaandomad",   "update.phase_extract": "Mazinaʼigan niisaaji",   "update.phase_apply": "Mazinaʼigan atoon",   "update.phase_error": "Aadizookewin gaawiin",   "calib.device_unknown": "Aabajichigan o'o gaawiin gikendanzinon devices.json."
 }

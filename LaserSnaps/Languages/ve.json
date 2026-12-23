@@ -12,6 +12,7 @@
   "about.license_continue": "Tanganedza u bvela phanda",
   "menu.delete": "Phumula",
   "menu.mouse": "Ndugiselelo",
+  "menu.update": "Mbuedzedzo",
   "menu.home": "Hayani",
   "menu.language": "Luambo",
   "menu.exit": "Bva",
@@ -267,9 +268,12 @@
   "fx.static": "Zwo ima",
   "fx.breath": "U fema",
   "fx.spectrum": "Mutshenzhele wa mivhala",
+  "fx.wave": "Bungu",
   "fx.reactive": "Zwi fhindula",
   "speed.slow": "Nga u lenga",
   "speed.fast": "Nga u ṱavhanya",
+  "osd.macro_running": "Makro i khou tshimbila",
+  "osd.macro_stopped": "Makro yo ima",
   "settings.osd": "Tshifhinga tsha ndivhiso ya DPI",
   "settings.osd_unit": "sekondo",
   "settings.osd_pos": "Fhethu ha ndivhiso ya DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fhedza u ita log",
   "calib.close": "Vala",
   "calib.device_known": "Muxaka uwu wo ṱalutshedzwa kha devices.json.",
-  "calib.device_unknown": "Muxaka uwu a wo ngo ṱalutshedzwa kha devices.json."
+  "settings.updates": "Mbuedzedzo dza othomathiki",   "update.title": "Mbuedzedzo ya software",   "update.interval_6h": "Nga murahu ha awara dza 6",   "update.interval_12h": "Nga murahu ha awara dza 12",   "update.interval_24h": "Nga murahu ha awara dza 24",   "update.interval_3d": "Nga murahu ha maḓuvha a 3",   "update.interval_7d": "Nga murahu ha maḓuvha a 7",   "update.current": "Vhezheni yo no dzheniswa: {0}",   "update.available": "Mbuedzedzo i hone. Dzhenisa zwino?",   "update.install": "Mbuedzedza zwino",   "update.later": "Khantsela",   "update.cancel": "Khantsela",   "update.close": "Vala",   "update.failed": "Mbuedzedzo yo kundelwa:",   "update.phase_check": "U sedzuluswa mbuedzedzo",   "update.phase_download": "U dauloda phakhethe",   "update.phase_verify": "U khwathisedza phakhethe",   "update.phase_extract": "U bvisa faela",   "update.phase_apply": "U dzhenisa faela",   "update.phase_error": "Mbuedzedzo yo kundelwa",   "calib.device_unknown": "Muxaka uwu a wo ngo ṱalutshedzwa kha devices.json."
 }

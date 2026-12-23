@@ -12,6 +12,7 @@
   "about.license_continue": "Gabh ris agus lean ort",
   "menu.delete": "Sguab às",
   "menu.mouse": "Roghainnean",
+  "menu.update": "Ùrachadh",
   "menu.home": "Dachaigh",
   "menu.language": "Cànan",
   "menu.exit": "Fàg",
@@ -267,9 +268,12 @@
   "fx.static": "Stadach",
   "fx.breath": "Anail",
   "fx.spectrum": "Cearcall speactraim",
+  "fx.wave": "Tonnan",
   "fx.reactive": "Freagrach",
   "speed.slow": "Slaodach",
   "speed.fast": "Luath",
+  "osd.macro_running": "Tha am macro a' ruith",
+  "osd.macro_stopped": "Chaidh am macro a stad",
   "settings.osd": "Faid a' bhrath DPI",
   "settings.osd_unit": "diogan",
   "settings.osd_pos": "Suidheachadh a' bhrath DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Crìochnaich agus cruthaich log",
   "calib.close": "Dùin",
   "calib.device_known": "Tha am modail seo air a mhìneachadh ann an devices.json.",
-  "calib.device_unknown": "Chan eil am modail seo air a mhìneachadh ann an devices.json."
+  "settings.updates": "Ùrachaidhean fèin-obrachail",   "update.title": "Ùrachadh bathar-bog",   "update.interval_6h": "Gach 6 uair",   "update.interval_12h": "Gach 12 uair",   "update.interval_24h": "Gach 24 uair",   "update.interval_3d": "Gach 3 latha",   "update.interval_7d": "Gach 7 latha",   "update.current": "Tionndadh stàlaichte: {0}",   "update.available": "Tha an t-ùrachadh deiseil. Stàlaich an-dràsta?",   "update.install": "Ùraich an-dràsta",   "update.later": "Sguir dheth",   "update.cancel": "Sguir dheth",   "update.close": "Dùin",   "update.failed": "Dh'fhàillig an t-ùrachadh:",   "update.phase_check": "A' sgrùdadh airson ùrachaidhean",   "update.phase_download": "A' luchdadh a-nuas a' phacaid",   "update.phase_verify": "A' dearbhadh a' phacaid",   "update.phase_extract": "A' toirt a-mach faidhlichean",   "update.phase_apply": "A' stàladh faidhlichean",   "update.phase_error": "Dh'fhàillig an t-ùrachadh",   "calib.device_unknown": "Chan eil am modail seo air a mhìneachadh ann an devices.json."
 }

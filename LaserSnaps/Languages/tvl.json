@@ -12,6 +12,7 @@
   "about.license_continue": "Talia kae hoko atu",
   "menu.delete": "Tape",
   "menu.mouse": "Fakatonuga",
+  "menu.update": "Fakafouga",
   "menu.home": "Fale",
   "menu.language": "Gana",
   "menu.exit": "Fano",
@@ -267,9 +268,12 @@
   "fx.static": "Tu tonu",
   "fx.breath": "Mānava",
   "fx.spectrum": "Fulitala o lanu",
+  "fx.wave": "Ngalu",
   "fx.reactive": "Tali ki te gaioi",
   "speed.slow": "Puhoi",
   "speed.fast": "Vave",
+  "osd.macro_running": "E tamo'e te makro",
+  "osd.macro_stopped": "Ne tu te makro",
   "settings.osd": "Taimi o te fakailoaga o te DPI",
   "settings.osd_unit": "sekone",
   "settings.osd_pos": "Tulaga o te fakailoaga o te DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fakaoti ka fai te tala",
   "calib.close": "Tapuni",
   "calib.device_known": "E fakamatalaia te faiga tenei i devices.json.",
-  "calib.device_unknown": "E sē fakamatalaia te faiga tenei i devices.json."
+  "settings.updates": "Fakafouga otometi",   "update.title": "Fakafouga polokalame",   "update.interval_6h": "I 6 itula",   "update.interval_12h": "I 12 itula",   "update.interval_24h": "I 24 itula",   "update.interval_3d": "I 3 aso",   "update.interval_7d": "I 7 aso",   "update.current": "Fakafouga ne fai: {0}",   "update.available": "Kua sauni te fakafouga. Fai nei?",   "update.install": "Fakafou nei",   "update.later": "Fakasea",   "update.cancel": "Fakasea",   "update.close": "Tapuni",   "update.failed": "Se manuia te fakafouga:",   "update.phase_check": "E siki fakafouga",   "update.phase_download": "E la'u te afifi",   "update.phase_verify": "E fakamaoni te afifi",   "update.phase_extract": "E tatala faila",   "update.phase_apply": "E fai faila",   "update.phase_error": "Se manuia te fakafouga",   "calib.device_unknown": "E sē fakamatalaia te faiga tenei i devices.json."
 }

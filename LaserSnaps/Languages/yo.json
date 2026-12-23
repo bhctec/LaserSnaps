@@ -12,6 +12,7 @@
   "about.license_continue": "Gba kí o sì tẹ̀síwájú",
   "menu.delete": "Paarẹ́",
   "menu.mouse": "Ìṣètò",
+  "menu.update": "Ìmúdójúìwọ̀n",
   "menu.home": "Ilé",
   "menu.language": "Èdè",
   "menu.exit": "Jáde",
@@ -267,9 +268,12 @@
   "fx.static": "Aláìyípadà",
   "fx.breath": "Ìmí",
   "fx.spectrum": "Ìyí spectrum",
+  "fx.wave": "Ìgbì omi",
   "fx.reactive": "Ìdáhùn",
   "speed.slow": "Lọ́ra",
   "speed.fast": "Yára",
+  "osd.macro_running": "Mákírò ń ṣiṣẹ́",
+  "osd.macro_stopped": "Mákírò dáwọ́ dúró",
   "settings.osd": "Àkókò ìfihàn ìkéde DPI",
   "settings.osd_unit": "ìṣẹ́jú àáyá",
   "settings.osd_pos": "Ipò ìkéde DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Parí kí o sì ṣẹ̀dá àkọsílẹ̀",
   "calib.close": "Tì",
   "calib.device_known": "A ṣàlàyé àwòrán yìí nínú devices.json.",
-  "calib.device_unknown": "A kò ṣàlàyé àwòrán yìí nínú devices.json."
+  "settings.updates": "Ìmúdójúìwọ̀n aifọwọyi",   "update.title": "Ìmúdójúìwọ̀n sọ́fítwéà",   "update.interval_6h": "Ní gbogbo wákàtí 6",   "update.interval_12h": "Ní gbogbo wákàtí 12",   "update.interval_24h": "Ní gbogbo wákàtí 24",   "update.interval_3d": "Ní gbogbo ọjọ́ 3",   "update.interval_7d": "Ní gbogbo ọjọ́ 7",   "update.current": "Ẹ̀dà tí a fi sórí ẹ̀rọ: {0}",   "update.available": "Ìmúdójúìwọ̀n ti ṣetán. Fi sórí ẹ̀rọ báyìí?",   "update.install": "Ṣe ìmúdójúìwọ̀n báyìí",   "update.later": "Fagilé",   "update.cancel": "Fagilé",   "update.close": "Pa dé",   "update.failed": "Ìmúdójúìwọ̀n kùnà:",   "update.phase_check": "Ń ṣàyẹ̀wò àwọn ìmúdójúìwọ̀n",   "update.phase_download": "Ń gba àkójọpọ̀",   "update.phase_verify": "Ń ṣàyẹ̀wò àkójọpọ̀",   "update.phase_extract": "Ń yọ àwọn fáìlì",   "update.phase_apply": "Ń fi àwọn fáìlì sórí ẹ̀rọ",   "update.phase_error": "Ìmúdójúìwọ̀n kùnà",   "calib.device_unknown": "A kò ṣàlàyé àwòrán yìí nínú devices.json."
 }

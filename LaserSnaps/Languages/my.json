@@ -12,6 +12,7 @@
   "about.license_continue": "လက်ခံ၍ ဆက်လုပ်ရန်",
   "menu.delete": "ဖျက်ရန်",
   "menu.mouse": "ဆက်တင်",
+  "menu.update": "အပ်ဒိတ်",
   "menu.home": "ပင်မ",
   "menu.language": "ဘာသာစကား",
   "menu.exit": "ထွက်ရန်",
@@ -267,9 +268,12 @@
   "fx.static": "တည်ငြိမ်",
   "fx.breath": "အသက်ရှူသကဲ့သို့",
   "fx.spectrum": "အရောင်စဉ် လှည့်ပတ်မှု",
+  "fx.wave": "လှိုင်း",
   "fx.reactive": "တုံ့ပြန်မှု",
   "speed.slow": "နှေး",
   "speed.fast": "မြန်",
+  "osd.macro_running": "မက်ခရို လည်ပတ်နေသည်",
+  "osd.macro_stopped": "မက်ခရို ရပ်တန့်သွားသည်",
   "settings.osd": "DPI အသိပေးချက် ကြာချိန်",
   "settings.osd_unit": "စက္ကန့်",
   "settings.osd_pos": "DPI အသိပေးချက် တည်နေရာ",
@@ -302,5 +306,5 @@
   "calib.finish": "အဆုံးသတ်ပြီး မှတ်တမ်း ဖန်တီးရန်",
   "calib.close": "ပိတ်ရန်",
   "calib.device_known": "ဤမော်ဒယ်ကို devices.json တွင် သတ်မှတ်ထားသည်။",
-  "calib.device_unknown": "ဤမော်ဒယ်ကို devices.json တွင် သတ်မှတ်မထားပါ။"
+  "settings.updates": "အလိုအလျောက် အပ်ဒိတ်များ",   "update.title": "ဆော့ဖ်ဝဲ အပ်ဒိတ်",   "update.interval_6h": "၆ နာရီတစ်ကြိမ်",   "update.interval_12h": "၁၂ နာရီတစ်ကြိမ်",   "update.interval_24h": "၂၄ နာရီတစ်ကြိမ်",   "update.interval_3d": "၃ ရက်တစ်ကြိမ်",   "update.interval_7d": "၇ ရက်တစ်ကြိမ်",   "update.current": "ထည့်သွင်းထားသော ဗားရှင်း: {0}",   "update.available": "အပ်ဒိတ် အသင့်ရှိပါပြီ။ ယခု ထည့်သွင်းမလား?",   "update.install": "ယခု အပ်ဒိတ်လုပ်ရန်",   "update.later": "ပယ်ဖျက်ရန်",   "update.cancel": "ပယ်ဖျက်ရန်",   "update.close": "ပိတ်ရန်",   "update.failed": "အပ်ဒိတ် မအောင်မြင်ပါ:",   "update.phase_check": "အပ်ဒိတ်များ စစ်ဆေးနေသည်",   "update.phase_download": "ပက်ကေ့ဂျ် ဒေါင်းလုဒ်လုပ်နေသည်",   "update.phase_verify": "ပက်ကေ့ဂျ် အတည်ပြုနေသည်",   "update.phase_extract": "ဖိုင်များ ဖြည်နေသည်",   "update.phase_apply": "ဖိုင်များ ထည့်သွင်းနေသည်",   "update.phase_error": "အပ်ဒိတ် မအောင်မြင်ပါ",   "calib.device_unknown": "ဤမော်ဒယ်ကို devices.json တွင် သတ်မှတ်မထားပါ။"
 }

@@ -11,6 +11,7 @@
   "about.license_continue": "Qebûl bike û berdewam bike",
   "menu.delete": "Jê bibe",
   "menu.mouse": "Mîheng",
+  "menu.update": "Nûvekirin",
   "menu.home": "Destpêk",
   "menu.language": "Ziman",
   "lang.system": "Sîstem",
@@ -267,9 +268,12 @@
   "fx.static": "Sabît",
   "fx.breath": "Bêhn",
   "fx.spectrum": "Çerxa spektrumê",
+  "fx.wave": "Pêl",
   "fx.reactive": "Bertekî",
   "speed.slow": "Hêdî",
   "speed.fast": "Bilez",
+  "osd.macro_running": "Makro dimeşe",
+  "osd.macro_stopped": "Makro sekinî",
   "settings.osd": "Dirêjahiya nîşandana agahdariya DPI",
   "settings.osd_unit": "saniye",
   "settings.osd_pos": "Cihê agahdariya DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Biqedîne û log çêke",
   "calib.close": "Bigire",
   "calib.device_known": "Ev model di devices.json de hatiye diyar kirin.",
-  "calib.device_unknown": "Ev model di devices.json de nehatiye diyar kirin."
+  "settings.updates": "Nûvekirinên xweber",   "update.title": "Nûvekirina nermalavê",   "update.interval_6h": "Her 6 saetan",   "update.interval_12h": "Her 12 saetan",   "update.interval_24h": "Her 24 saetan",   "update.interval_3d": "Her 3 rojan",   "update.interval_7d": "Her 7 rojan",   "update.current": "Guhertoya sazkirî: {0}",   "update.available": "Nûvekirin amade ye. Niha were sazkirin?",   "update.install": "Niha nûve bike",   "update.later": "Betal bike",   "update.cancel": "Betal bike",   "update.close": "Bigire",   "update.failed": "Nûvekirin bi ser neket:",   "update.phase_check": "Li nûvekirinan tê gerîn",   "update.phase_download": "Pakêt tê daxistin",   "update.phase_verify": "Pakêt tê pejirandin",   "update.phase_extract": "Pel tê derxistin",   "update.phase_apply": "Pel tê sazkirin",   "update.phase_error": "Nûvekirin bi ser neket",   "calib.device_unknown": "Ev model di devices.json de nehatiye diyar kirin."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "ལེན་ནས་མུ་མཐུད",
   "menu.delete": "བསུབ་པ",
   "menu.mouse": "སྒྲིག་བཀོད",
+  "menu.update": "གསར་བསྒྱུར།",
   "menu.home": "གཙོ་ངོས",
   "menu.language": "སྐད་ཡིག",
   "menu.exit": "ཕྱིར་ཐོན",
@@ -267,9 +268,12 @@
   "fx.static": "བརྟན་པ",
   "fx.breath": "དབུགས་རྒྱུ",
   "fx.spectrum": "འོད་ཚོན་འཁོར་བ",
+  "fx.wave": "རླབས།",
   "fx.reactive": "ལན་སྤྲོད",
   "speed.slow": "དལ་པ",
   "speed.fast": "མགྱོགས་པ",
+  "osd.macro_running": "མེཀ་རོ་འཁོར་བཞིན་པ།",
+  "osd.macro_stopped": "མེཀ་རོ་འཇགས་སོང་།",
   "settings.osd": "DPI བརྡ་ཆད་ཀྱི་དུས་ཚོད",
   "settings.osd_unit": "སྐར་ཆ",
   "settings.osd_pos": "DPI བརྡ་ཆད་ཀྱི་གནས་ཡུལ",
@@ -302,5 +306,5 @@
   "calib.finish": "མཇུག་སྒྲིལ་ནས་དྲན་ཐོ་བཟོ",
   "calib.close": "ཁ་རྒྱག",
   "calib.device_known": "དཔེ་དེབ་འདི་ devices.json ནང་ངོས་འཛིན་བྱས་ཡོད།",
-  "calib.device_unknown": "དཔེ་དེབ་འདི་ devices.json ནང་ངོས་འཛིན་མ་བྱས།"
+  "settings.updates": "རང་འགུལ་གསར་བསྒྱུར།",   "update.title": "མཉེན་ཆས་གསར་བསྒྱུར།",   "update.interval_6h": "ཆུ་ཚོད་ 6 རེ་རེར།",   "update.interval_12h": "ཆུ་ཚོད་ 12 རེ་རེར།",   "update.interval_24h": "ཆུ་ཚོད་ 24 རེ་རེར།",   "update.interval_3d": "ཉིན་ 3 རེ་རེར།",   "update.interval_7d": "ཉིན་ 7 རེ་རེར།",   "update.current": "སྒྲིག་ཟིན་པའི་པར་གཞི: {0}",   "update.available": "གསར་བསྒྱུར་གྲ་སྒྲིག་ཡོད། ད་ལྟ་སྒྲིག་དགོས་སམ།",   "update.install": "ད་ལྟ་གསར་བསྒྱུར་བྱེད།",   "update.later": "ཆ་མེད་གཏོང་།",   "update.cancel": "ཆ་མེད་གཏོང་།",   "update.close": "བརྒྱབ་པ།",   "update.failed": "གསར་བསྒྱུར་ཕམ་ཉེས་བྱུང་།:",   "update.phase_check": "གསར་བསྒྱུར་ལ་ཞིབ་བཤེར་བྱེད་བཞིན་པ།",   "update.phase_download": "ཐུམ་སྒྲིལ་ཕབ་ལེན་བྱེད་བཞིན་པ།",   "update.phase_verify": "ཐུམ་སྒྲིལ་ར་སྤྲོད་བྱེད་བཞིན་པ།",   "update.phase_extract": "ཡིག་ཆ་ཕྱིར་འདོན་བྱེད་བཞིན་པ།",   "update.phase_apply": "ཡིག་ཆ་སྒྲིག་བཞིན་པ།",   "update.phase_error": "གསར་བསྒྱུར་ཕམ་ཉེས་བྱུང་།",   "calib.device_unknown": "དཔེ་དེབ་འདི་ devices.json ནང་ངོས་འཛིན་མ་བྱས།"
 }

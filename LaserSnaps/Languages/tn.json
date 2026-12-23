@@ -12,6 +12,7 @@
   "about.license_continue": "Amogela mme o tswelele",
   "menu.delete": "Phimola",
   "menu.mouse": "Ditlhopho",
+  "menu.update": "Ntlhabololo",
   "menu.home": "Gae",
   "menu.language": "Puo",
   "menu.exit": "Tswa",
@@ -267,9 +268,12 @@
   "fx.static": "E eme",
   "fx.breath": "Go hema",
   "fx.spectrum": "Phetogo ya mebala",
+  "fx.wave": "Lephutshe",
   "fx.reactive": "Go tsibogela",
   "speed.slow": "Ka bonya",
   "speed.fast": "Ka bonako",
+  "osd.macro_running": "Makro e a taboga",
+  "osd.macro_stopped": "Makro e eme",
   "settings.osd": "Nako ya kitsiso ya DPI",
   "settings.osd_unit": "metsotsoana",
   "settings.osd_pos": "Lefelo la kitsiso ya DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fetsa mme o tlhami lokwalo",
   "calib.close": "Tswala",
   "calib.device_known": "Mmotlolo ono o tlhalositswe mo devices.json.",
-  "calib.device_unknown": "Mmotlolo ono ga o a tlhalosiwa mo devices.json."
+  "settings.updates": "Dintlhabololo tsa othomathiki",   "update.title": "Ntlhabololo ya software",   "update.interval_6h": "Morago ga diura tse 6",   "update.interval_12h": "Morago ga diura tse 12",   "update.interval_24h": "Morago ga diura tse 24",   "update.interval_3d": "Morago ga malatsi a 3",   "update.interval_7d": "Morago ga malatsi a 7",   "update.current": "Mofuta o o tsenngwang: {0}",   "update.available": "Ntlhabololo e siame. Tsenya jaanong?",   "update.install": "Ntlhabolola jaanong",   "update.later": "Phimola",   "update.cancel": "Phimola",   "update.close": "Tswala",   "update.failed": "Ntlhabololo e paletswe:",   "update.phase_check": "Go tlhatlhobiwa dintlhabololo",   "update.phase_download": "Go lotliwa sephuthelwana",   "update.phase_verify": "Go netefadiwa sephuthelwana",   "update.phase_extract": "Go ntshiwa difaele",   "update.phase_apply": "Go tsenngwa difaele",   "update.phase_error": "Ntlhabololo e paletswe",   "calib.device_unknown": "Mmotlolo ono ga o a tlhalosiwa mo devices.json."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Prano dhe vazhdo",
   "menu.delete": "Fshi",
   "menu.mouse": "Cilësimet",
+  "menu.update": "Përditësim",
   "menu.home": "Kryefaqja",
   "menu.language": "Gjuha",
   "menu.exit": "Dil",
@@ -267,9 +268,12 @@
   "fx.static": "Statik",
   "fx.breath": "Frymëmarrje",
   "fx.spectrum": "Cikli i spektrit",
+  "fx.wave": "Valë",
   "fx.reactive": "Reaktiv",
   "speed.slow": "I ngadaltë",
   "speed.fast": "I shpejtë",
+  "osd.macro_running": "Makroja po ekzekutohet",
+  "osd.macro_stopped": "Makroja u ndal",
   "settings.osd": "Kohëzgjatja e njoftimit DPI",
   "settings.osd_unit": "sekonda",
   "settings.osd_pos": "Pozicioni i njoftimit DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Përfundo dhe krijo regjistrin",
   "calib.close": "Mbyll",
   "calib.device_known": "Ky model është përcaktuar në devices.json.",
-  "calib.device_unknown": "Ky model nuk është përcaktuar në devices.json."
+  "settings.updates": "Përditësime automatike",   "update.title": "Përditësim i softuerit",   "update.interval_6h": "Çdo 6 orë",   "update.interval_12h": "Çdo 12 orë",   "update.interval_24h": "Çdo 24 orë",   "update.interval_3d": "Çdo 3 ditë",   "update.interval_7d": "Çdo 7 ditë",   "update.current": "Versioni i instaluar: {0}",   "update.available": "Përditësimi është gati. Të instalohet tani?",   "update.install": "Përditëso tani",   "update.later": "Anulo",   "update.cancel": "Anulo",   "update.close": "Mbyll",   "update.failed": "Përditësimi dështoi:",   "update.phase_check": "Po kontrollohen përditësimet",   "update.phase_download": "Po shkarkohet paketa",   "update.phase_verify": "Po verifikohet paketa",   "update.phase_extract": "Po nxirren skedarët",   "update.phase_apply": "Po instalohen skedarët",   "update.phase_error": "Përditësimi dështoi",   "calib.device_unknown": "Ky model nuk është përcaktuar në devices.json."
 }

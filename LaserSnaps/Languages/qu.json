@@ -12,6 +12,7 @@
   "about.license_continue": "Añiy, qatiy",
   "menu.delete": "Qulluy",
   "menu.mouse": "Allichaykuna",
+  "menu.update": "Musuqyachiy",
   "menu.home": "Qallariy",
   "menu.language": "Simi",
   "menu.exit": "Lluqsiy",
@@ -267,9 +268,12 @@
   "fx.static": "Sayasqa",
   "fx.breath": "Samay",
   "fx.spectrum": "Llimp'i muyuy",
+  "fx.wave": "Wallqa",
   "fx.reactive": "Kutichikuq",
   "speed.slow": "Allimanta",
   "speed.fast": "Utqay",
+  "osd.macro_running": "Makro purichkan",
+  "osd.macro_stopped": "Makro sayarqan",
   "settings.osd": "DPI willakuy pacha",
   "settings.osd_unit": "sigundukuna",
   "settings.osd_pos": "DPI willakuy tiyaynin",
@@ -302,5 +306,5 @@
   "calib.finish": "Tukuy, qillqata ruway",
   "calib.close": "Wichqay",
   "calib.device_known": "Kay rikch'aq devices.json nisqapi sut'ichasqa.",
-  "calib.device_unknown": "Kay rikch'aq devices.json nisqapi mana sut'ichasqachu."
+  "settings.updates": "Kikinmanta musuqyachiykuna",   "update.title": "Programa musuqyachiy",   "update.interval_6h": "Sapa 6 urakuna",   "update.interval_12h": "Sapa 12 urakuna",   "update.interval_24h": "Sapa 24 urakuna",   "update.interval_3d": "Sapa 3 p'unchawkuna",   "update.interval_7d": "Sapa 7 p'unchawkuna",   "update.current": "Churasqa versión: {0}",   "update.available": "Musuqyachiy wakichisqa kachkan. Kunan churayta?",   "update.install": "Kunan musuqyachiy",   "update.later": "Kancelay",   "update.cancel": "Kancelay",   "update.close": "Wichq'ay",   "update.failed": "Musuqyachiy pantarqan:",   "update.phase_check": "Musuqyachiykunata qhawachkan",   "update.phase_download": "Paketeta urqhuchkan",   "update.phase_verify": "Paketeta qhawachkan",   "update.phase_extract": "Willañiqikunata horqochkan",   "update.phase_apply": "Willañiqikunata churachkan",   "update.phase_error": "Musuqyachiy pantarqan",   "calib.device_unknown": "Kay rikch'aq devices.json nisqapi mana sut'ichasqachu."
 }

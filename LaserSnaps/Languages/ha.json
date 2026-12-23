@@ -12,6 +12,7 @@
   "about.license_continue": "Karɓa kuma ci gaba",
   "menu.delete": "Share",
   "menu.mouse": "Saituna",
+  "menu.update": "Sabuntawa",
   "menu.home": "Gida",
   "menu.language": "Harshe",
   "menu.exit": "Fita",
@@ -267,9 +268,12 @@
   "fx.static": "Tsaye",
   "fx.breath": "Numfashi",
   "fx.spectrum": "Zagayen bakan",
+  "fx.wave": "Kalawar igiyar ruwa",
   "fx.reactive": "Mai amsawa",
   "speed.slow": "Sannu",
   "speed.fast": "Sauri",
+  "osd.macro_running": "Makro yana gudana",
+  "osd.macro_stopped": "Makro ya tsaya",
   "settings.osd": "Tsawon sanarwar DPI",
   "settings.osd_unit": "sakan",
   "settings.osd_pos": "Matsayin sanarwar DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Kammala kuma ƙirƙiri log",
   "calib.close": "Rufe",
   "calib.device_known": "An bayyana wannan samfurin a cikin devices.json.",
-  "calib.device_unknown": "Ba a bayyana wannan samfurin a cikin devices.json ba."
+  "settings.updates": "Sabuntawa ta atomatik",   "update.title": "Sabuntawar manhaja",   "update.interval_6h": "Kowane awa 6",   "update.interval_12h": "Kowane awa 12",   "update.interval_24h": "Kowane awa 24",   "update.interval_3d": "Kowane kwana 3",   "update.interval_7d": "Kowane kwana 7",   "update.current": "Sigar da aka saka: {0}",   "update.available": "Sabuntawar ta shirya. A saka yanzu?",   "update.install": "Sabunta yanzu",   "update.later": "Soke",   "update.cancel": "Soke",   "update.close": "Rufe",   "update.failed": "Sabuntawa ta kasa:",   "update.phase_check": "Ana duba sabuntawa",   "update.phase_download": "Ana sauke fakitin",   "update.phase_verify": "Ana tabbatar da fakitin",   "update.phase_extract": "Ana ciro fayiloli",   "update.phase_apply": "Ana saka fayiloli",   "update.phase_error": "Sabuntawa ta kasa",   "calib.device_unknown": "Ba a bayyana wannan samfurin a cikin devices.json ba."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "স্বীকার করুন এবং চালিয়ে যান",
   "menu.delete": "মুছুন",
   "menu.mouse": "সেটিংস",
+  "menu.update": "আপডেট",
   "menu.home": "হোম",
   "menu.language": "ভাষা",
   "menu.exit": "প্রস্থান",
@@ -267,9 +268,12 @@
   "fx.static": "স্থির",
   "fx.breath": "শ্বাস-প্রশ্বাস",
   "fx.spectrum": "স্পেকট্রাম চক্র",
+  "fx.wave": "তরঙ্গ",
   "fx.reactive": "প্রতিক্রিয়াশীল",
   "speed.slow": "ধীর",
   "speed.fast": "দ্রুত",
+  "osd.macro_running": "ম্যাক্রো চলছে",
+  "osd.macro_stopped": "ম্যাক্রো থেমেছে",
   "settings.osd": "DPI বিজ্ঞপ্তির সময়কাল",
   "settings.osd_unit": "সেকেন্ড",
   "settings.osd_pos": "DPI বিজ্ঞপ্তির অবস্থান",
@@ -302,5 +306,5 @@
   "calib.finish": "শেষ করুন এবং লগ তৈরি করুন",
   "calib.close": "বন্ধ করুন",
   "calib.device_known": "এই মডেলটি devices.json-এ সংজ্ঞায়িত।",
-  "calib.device_unknown": "এই মডেলটি devices.json-এ সংজ্ঞায়িত নয়।"
+  "settings.updates": "স্বয়ংক্রিয় আপডেট",   "update.title": "সফটওয়্যার আপডেট",   "update.interval_6h": "প্রতি ৬ ঘণ্টায়",   "update.interval_12h": "প্রতি ১২ ঘণ্টায়",   "update.interval_24h": "প্রতি ২৪ ঘণ্টায়",   "update.interval_3d": "প্রতি ৩ দিনে",   "update.interval_7d": "প্রতি ৭ দিনে",   "update.current": "ইনস্টল করা সংস্করণ: {0}",   "update.available": "আপডেট প্রস্তুত। এখনই ইনস্টল করবেন?",   "update.install": "এখনই আপডেট করুন",   "update.later": "বাতিল",   "update.cancel": "বাতিল",   "update.close": "বন্ধ করুন",   "update.failed": "আপডেট ব্যর্থ:",   "update.phase_check": "আপডেট পরীক্ষা করা হচ্ছে",   "update.phase_download": "প্যাকেজ ডাউনলোড হচ্ছে",   "update.phase_verify": "প্যাকেজ যাচাই করা হচ্ছে",   "update.phase_extract": "ফাইল এক্সট্রাক্ট করা হচ্ছে",   "update.phase_apply": "ফাইল ইনস্টল করা হচ্ছে",   "update.phase_error": "আপডেট ব্যর্থ",   "calib.device_unknown": "এই মডেলটি devices.json-এ সংজ্ঞায়িত নয়।"
 }

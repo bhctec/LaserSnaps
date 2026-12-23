@@ -12,6 +12,7 @@
   "about.license_continue": "Emoneĩ ha eho",
   "menu.delete": "Embogue",
   "menu.mouse": "Ñemboheko",
+  "menu.update": "Mbohekopyahu",
   "menu.home": "Ñepyrũha",
   "menu.language": "Ñe'ẽ",
   "menu.exit": "Sẽ",
@@ -267,9 +268,12 @@
   "fx.static": "Estátiko",
   "fx.breath": "Pytu",
   "fx.spectrum": "Sa'y jere",
+  "fx.wave": "Yguasu",
   "fx.reactive": "Reaktivo",
   "speed.slow": "Mbegue",
   "speed.fast": "Pya'e",
+  "osd.macro_running": "Makro oiko",
+  "osd.macro_stopped": "Makro opyta",
   "settings.osd": "DPI marandu ára",
   "settings.osd_unit": "segúndo",
   "settings.osd_pos": "DPI marandu renda",
@@ -302,5 +306,5 @@
   "calib.finish": "Emohu'ã ha emoheñoĩ registro",
   "calib.close": "Mbyaty",
   "calib.device_known": "Ko modelo ojehai devices.json-pe.",
-  "calib.device_unknown": "Ko modelo ndojehaiéi devices.json-pe."
+  "settings.updates": "Mbohekopyahu ijehegui",   "update.title": "Mbohekopyahu software",   "update.interval_6h": "6 aravo javeve",   "update.interval_12h": "12 aravo javeve",   "update.interval_24h": "24 aravo javeve",   "update.interval_3d": "3 ára javeve",   "update.interval_7d": "7 ára javeve",   "update.current": "Versión oñemoĩva: {0}",   "update.available": "Mbohekopyahu oĩ. Oñemoĩ ko'ág̃a?",   "update.install": "Mbohekopyahu ko'ág̃a",   "update.later": "Joko",   "update.cancel": "Joko",   "update.close": "Mboty",   "update.failed": "Mbohekopyahu ndojejapói:",   "update.phase_check": "Ojehecha mbohekopyahu",   "update.phase_download": "Oñembyaty paquete",   "update.phase_verify": "Ojehecha paquete",   "update.phase_extract": "Oñenohẽ marandurenda",   "update.phase_apply": "Oñemoĩ marandurenda",   "update.phase_error": "Mbohekopyahu ndojejapói",   "calib.device_unknown": "Ko modelo ndojehaiéi devices.json-pe."
 }

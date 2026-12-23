@@ -12,6 +12,7 @@
   "about.license_continue": "Йышӑн тата малалла тӑс",
   "menu.delete": "Катертни",
   "menu.mouse": "Йӗркелӳ",
+  "menu.update": "Тасату",
   "menu.home": "Тӗп страница",
   "menu.language": "Чӗлхе",
   "menu.exit": "Тухни",
@@ -267,9 +268,12 @@
   "fx.static": "Статиклӑ",
   "fx.breath": "Сывлани",
   "fx.spectrum": "Спектр циклӗ",
+  "fx.wave": "Хум",
   "fx.reactive": "Реактивлӑ",
   "speed.slow": "Вӑрах",
   "speed.fast": "Хӑвӑрт",
+  "osd.macro_running": "Макрос ĕçлет",
+  "osd.macro_stopped": "Макрос чарăнчĕ",
   "settings.osd": "DPI пӗлтерӗвӗн вӑрӑмӑшӗ",
   "settings.osd_unit": "ҫеккунт",
   "settings.osd_pos": "DPI пӗлтерӗвӗн вырӑнӗ",
@@ -302,5 +306,5 @@
   "calib.finish": "Пӗтер тата лог ту",
   "calib.close": "Хупни",
   "calib.device_known": "Ку модель devices.json файлӗнче палӑртнӑ.",
-  "calib.device_unknown": "Ку модель devices.json файлӗнче палӑртман."
+  "settings.updates": "Автомат тасату",   "update.title": "Программа тасатни",   "update.interval_6h": "Кашни 6 сехетре",   "update.interval_12h": "Кашни 12 сехетре",   "update.interval_24h": "Кашни 24 сехетре",   "update.interval_3d": "Кашни 3 кунра",   "update.interval_7d": "Кашни 7 кунра",   "update.current": "Вырнаçтарнă верси: {0}",   "update.available": "Тасату хатĕр. Халĕ вырнаçтарас?",   "update.install": "Халĕ тасат",   "update.later": "Пăрахăçла",   "update.cancel": "Пăрахăçла",   "update.close": "Хуп",   "update.failed": "Тасату ăнăçман:",   "update.phase_check": "Тасатăва тĕрĕслеççĕ",   "update.phase_download": "Пакета тиеççĕ",   "update.phase_verify": "Пакета тĕрĕслеççĕ",   "update.phase_extract": "Файлсене кăлараççĕ",   "update.phase_apply": "Файлсене вырнаçтараççĕ",   "update.phase_error": "Тасату ăнăçман",   "calib.device_unknown": "Ку модель devices.json файлӗнче палӑртман."
 }

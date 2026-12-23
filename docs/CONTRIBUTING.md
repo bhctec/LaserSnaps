@@ -6,9 +6,9 @@ contributions with an issue. All project spaces follow the
 
 ## Bug reports
 
-A bug report must include the **/LaserSnaps/general.log** diagnostic log; the
-[README](README.md) describes its fields. Do not include personal data or
-credentials in issues or pull requests.
+A bug report must include the **general.log** diagnostic log from the program
+folder; the [README](README.md) describes its fields. Do not include personal
+data or credentials in issues or pull requests.
 
 ## Building
 
@@ -55,6 +55,21 @@ Formatting follows the rules in `.editorconfig`.
   pull request.
 - Add a PID to the `tested` list only after verifying it on physical hardware;
   leave unverified capabilities out.
+
+## Releases
+
+- Tag a release as `v<major>.<minor>.<patch>`.
+- Set `AssemblyVersion` and `AssemblyFileVersion` in
+  `LaserSnaps/Properties/AssemblyInfo.cs` to the tag version before pushing the
+  tag; the release workflow rejects tags that do not match.
+- The release workflow builds `LaserSnaps-<version>-portable.zip` and
+  `SHA256SUMS.txt`, and opens a draft release. The updater selects the package
+  from whatever assets accompany the release, so the file name may change.
+- The updater validates the package against the SHA-256 digest reported by the
+  GitHub API and, when present, `SHA256SUMS.txt`. Detached signatures are not
+  used, and the release workflow requires no signing secret.
+- Publish the draft before the update check can see it; draft and prerelease
+  versions are ignored.
 
 ## Pull requests
 

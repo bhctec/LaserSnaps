@@ -12,6 +12,7 @@
   "about.license_continue": "Glac agus lean ort",
   "menu.delete": "Scrios",
   "menu.mouse": "Socruithe",
+  "menu.update": "Nuashonrú",
   "menu.home": "Baile",
   "menu.language": "Teanga",
   "menu.exit": "Scoir",
@@ -267,9 +268,12 @@
   "fx.static": "Statach",
   "fx.breath": "Anáil",
   "fx.spectrum": "Timthriall speictrim",
+  "fx.wave": "Tonn",
   "fx.reactive": "Imoibríoch",
   "speed.slow": "Mall",
   "speed.fast": "Tapa",
+  "osd.macro_running": "Tá an macra ag rith",
+  "osd.macro_stopped": "Stopadh an macra",
   "settings.osd": "Fad fógra DPI",
   "settings.osd_unit": "soicind",
   "settings.osd_pos": "Suíomh fógra DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Críochnaigh agus cruthaigh loga",
   "calib.close": "Dún",
   "calib.device_known": "Tá an múnla seo sainithe i devices.json.",
-  "calib.device_unknown": "Níl an múnla seo sainithe i devices.json."
+  "settings.updates": "Nuashonruithe uathoibríocha",   "update.title": "Nuashonrú bogearraí",   "update.interval_6h": "Gach 6 uair",   "update.interval_12h": "Gach 12 uair",   "update.interval_24h": "Gach 24 uair",   "update.interval_3d": "Gach 3 lá",   "update.interval_7d": "Gach 7 lá",   "update.current": "Leagan suiteáilte: {0}",   "update.available": "Tá an nuashonrú réidh. Suiteáil anois?",   "update.install": "Nuashonraigh anois",   "update.later": "Cealaigh",   "update.cancel": "Cealaigh",   "update.close": "Dún",   "update.failed": "Theip ar an nuashonrú:",   "update.phase_check": "Ag seiceáil le haghaidh nuashonruithe",   "update.phase_download": "Ag íoslódáil an phacáiste",   "update.phase_verify": "Ag fíorú an phacáiste",   "update.phase_extract": "Ag eastóscadh comhad",   "update.phase_apply": "Ag suiteáil comhad",   "update.phase_error": "Theip ar an nuashonrú",   "calib.device_unknown": "Níl an múnla seo sainithe i devices.json."
 }

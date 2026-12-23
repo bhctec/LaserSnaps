@@ -12,6 +12,7 @@
   "about.license_continue": "Accepta i continua",
   "menu.delete": "Elimina",
   "menu.mouse": "Configuració",
+  "menu.update": "Actualització",
   "menu.home": "Inici",
   "menu.language": "Idioma",
   "menu.exit": "Surt",
@@ -267,9 +268,12 @@
   "fx.static": "Estàtic",
   "fx.breath": "Respiració",
   "fx.spectrum": "Cicle d'espectre",
+  "fx.wave": "Onada",
   "fx.reactive": "Reactiu",
   "speed.slow": "Lent",
   "speed.fast": "Ràpid",
+  "osd.macro_running": "La macro s'està executant",
+  "osd.macro_stopped": "La macro s'ha aturat",
   "settings.osd": "Durada de la notificació de DPI",
   "settings.osd_unit": "segons",
   "settings.osd_pos": "Posició de la notificació de DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Acaba i crea el registre",
   "calib.close": "Tanca",
   "calib.device_known": "Aquest model està definit a devices.json.",
-  "calib.device_unknown": "Aquest model no està definit a devices.json."
+  "settings.updates": "Actualitzacions automàtiques",   "update.title": "Actualització del programari",   "update.interval_6h": "Cada 6 hores",   "update.interval_12h": "Cada 12 hores",   "update.interval_24h": "Cada 24 hores",   "update.interval_3d": "Cada 3 dies",   "update.interval_7d": "Cada 7 dies",   "update.current": "Versió instal·lada: {0}",   "update.available": "L'actualització està llesta. Instal·lar-la ara?",   "update.install": "Actualitza ara",   "update.later": "Cancel·la",   "update.cancel": "Cancel·la",   "update.close": "Tanca",   "update.failed": "L'actualització ha fallat:",   "update.phase_check": "S'estan cercant actualitzacions",   "update.phase_download": "S'està baixant el paquet",   "update.phase_verify": "S'està verificant el paquet",   "update.phase_extract": "S'estan extraient els fitxers",   "update.phase_apply": "S'estan instal·lant els fitxers",   "update.phase_error": "L'actualització ha fallat",   "calib.device_unknown": "Aquest model no està definit a devices.json."
 }

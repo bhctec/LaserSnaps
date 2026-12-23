@@ -12,6 +12,7 @@
   "about.license_continue": "Lɔ̃ ɖe edzi eye yi edzi",
   "menu.delete": "Tsɔ ɖa",
   "menu.mouse": "Ɖoɖowo",
+  "menu.update": "Yeyedziɖoɖo",
   "menu.home": "Aƒe",
   "menu.language": "Gbe",
   "menu.exit": "Do go",
@@ -267,9 +268,12 @@
   "fx.static": "Si meʋu o",
   "fx.breath": "Gbɔgbɔ",
   "fx.spectrum": "Spektrum goɖeɖe",
+  "fx.wave": "Tsi ƒe ʋu",
   "fx.reactive": "Nyaɖeɖefia",
   "speed.slow": "Blewu",
   "speed.fast": "Kabakaba",
+  "osd.macro_running": "Makro le du ɖom",
+  "osd.macro_stopped": "Makro tɔ",
   "settings.osd": "DPI gbeɖeɖe ƒe ɣeyiɣi didime",
   "settings.osd_unit": "sekend",
   "settings.osd_pos": "DPI gbeɖeɖe ƒe teƒe",
@@ -302,5 +306,5 @@
   "calib.finish": "Wuwu eye wɔ agbalẽ",
   "calib.close": "Klɔ",
   "calib.device_known": "Wogblɔ mɔnu sia ŋu le devices.json me.",
-  "calib.device_unknown": "Womegblɔ mɔnu sia ŋu le devices.json me o."
+  "settings.updates": "Yeyedziɖoɖowo",   "update.title": "Kɔmpiuta dɔwɔna ƒe yeyedziɖoɖo",   "update.interval_6h": "Gaƒoƒo 6 siaa",   "update.interval_12h": "Gaƒoƒo 12 siaa",   "update.interval_24h": "Gaƒoƒo 24 siaa",   "update.interval_3d": "Ŋkeke 3 siaa",   "update.interval_7d": "Ŋkeke 7 siaa",   "update.current": "Yeyedziɖoɖo si wotsɔƒoe: {0}",   "update.available": "Yeyedziɖoɖo li. Wɔe fifia?",   "update.install": "Wɔ yeyea fifia",   "update.later": "Te fli",   "update.cancel": "Te fli",   "update.close": "Tu",   "update.failed": "Yeyedziɖoɖo do kpoo:",   "update.phase_check": "Ele yeyedziɖoɖowo dzikpɔm",   "update.phase_download": "Ele package ƒom ɖe anyi",   "update.phase_verify": "Ele package dzikpɔm",   "update.phase_extract": "Ele fail ƒe ŋkɔ ɖom",   "update.phase_apply": "Ele fail ɖom",   "update.phase_error": "Yeyedziɖoɖo do kpoo",   "calib.device_unknown": "Womegblɔ mɔnu sia ŋu le devices.json me o."
 }

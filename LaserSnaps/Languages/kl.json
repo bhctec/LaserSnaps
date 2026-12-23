@@ -12,6 +12,7 @@
   "about.license_continue": "Akuersillugu ingerlatsigit",
   "menu.delete": "Nungutitsineq",
   "menu.mouse": "Inissisimaffiit",
+  "menu.update": "Nutarterineq",
   "menu.home": "Illu",
   "menu.language": "Oqaatsit",
   "menu.exit": "Aniuk",
@@ -267,9 +268,12 @@
   "fx.static": "Allanngorternngitsoq",
   "fx.breath": "Anersaarneq",
   "fx.spectrum": "Qalipaatinik allannguuserneq",
+  "fx.wave": "Maleruunneq",
   "fx.reactive": "Nappikkami ingerlaqqittoq",
   "speed.slow": "Sukkalaartoq",
   "speed.fast": "Sukkasooq",
+  "osd.macro_running": "Makro ingerlasoq",
+  "osd.macro_stopped": "Makro nuisoq",
   "settings.osd": "DPI-nalunaarutip sivisussusaa",
   "settings.osd_unit": "sekundit",
   "settings.osd_pos": "DPI-nalunaarutip inissisimanera",
@@ -302,5 +306,5 @@
   "calib.finish": "Naammassiguk kalibrering-log sanaguuk",
   "calib.close": "Matujuk",
   "calib.device_known": "Model una devices.json-imi nalunaarsorneqarpoq.",
-  "calib.device_unknown": "Model una devices.json-imi nalunaarsorneqanngilaq."
+  "settings.updates": "Nammineq nutarterneq",   "update.title": "Programmip nutarternera",   "update.interval_6h": "6 nalunaaquttap qaangiuppat",   "update.interval_12h": "12 nalunaaquttap qaangiuppat",   "update.interval_24h": "24 nalunaaquttap qaangiuppat",   "update.interval_3d": "3 ulloq qaangiuppat",   "update.interval_7d": "7 ulloq qaangiuppat",   "update.current": "Katereqqaq versioni: {0}",   "update.available": "Nutarterineq pippoq. Massakkut katersorsinnaavat?",   "update.install": "Massakkut nutarteruk",   "update.later": "Atorunnaarsiguk",   "update.cancel": "Atorunnaarsiguk",   "update.close": "Matuk",   "update.failed": "Nutarterneq ilammaangilaq:",   "update.phase_check": "Nutarterneq paasissutissiivoq",   "update.phase_download": "Paketi aallartinneqarpoq",   "update.phase_verify": "Paketi uppernarsarneqarpoq",   "update.phase_extract": "Fiilit nuussorneqarput",   "update.phase_apply": "Fiilit katersorneqarput",   "update.phase_error": "Nutarterneq ilammaangilaq",   "calib.device_unknown": "Model una devices.json-imi nalunaarsorneqanngilaq."
 }

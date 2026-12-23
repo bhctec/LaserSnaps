@@ -12,6 +12,7 @@
   "about.license_continue": "ਸਵੀਕਾਰ ਕਰੋ ਅਤੇ ਜਾਰੀ ਰੱਖੋ",
   "menu.delete": "ਮਿਟਾਓ",
   "menu.mouse": "ਸੈਟਿੰਗਾਂ",
+  "menu.update": "ਅੱਪਡੇਟ",
   "menu.home": "ਹੋਮ",
   "menu.language": "ਭਾਸ਼ਾ",
   "menu.exit": "ਬਾਹਰ ਜਾਓ",
@@ -267,9 +268,12 @@
   "fx.static": "ਸਥਿਰ",
   "fx.breath": "ਸਾਹ",
   "fx.spectrum": "ਸਪੈਕਟ੍ਰਮ ਚੱਕਰ",
+  "fx.wave": "ਲਹਿਰ",
   "fx.reactive": "ਪ੍ਰਤੀਕਿਰਿਆਸ਼ੀਲ",
   "speed.slow": "ਹੌਲੀ",
   "speed.fast": "ਤੇਜ਼",
+  "osd.macro_running": "ਮੈਕਰੋ ਚੱਲ ਰਿਹਾ ਹੈ",
+  "osd.macro_stopped": "ਮੈਕਰੋ ਰੁਕਿਆ",
   "settings.osd": "DPI ਸੂਚਨਾ ਦੀ ਮਿਆਦ",
   "settings.osd_unit": "ਸਕਿੰਟ",
   "settings.osd_pos": "DPI ਸੂਚਨਾ ਦੀ ਜਗ੍ਹਾ",
@@ -302,5 +306,5 @@
   "calib.finish": "ਪੂਰਾ ਕਰੋ ਅਤੇ ਲੌਗ ਬਣਾਓ",
   "calib.close": "ਬੰਦ ਕਰੋ",
   "calib.device_known": "ਇਹ ਮਾਡਲ devices.json ਵਿੱਚ ਪਰਿਭਾਸ਼ਿਤ ਹੈ।",
-  "calib.device_unknown": "ਇਹ ਮਾਡਲ devices.json ਵਿੱਚ ਪਰਿਭਾਸ਼ਿਤ ਨਹੀਂ ਹੈ।"
+  "settings.updates": "ਆਟੋਮੈਟਿਕ ਅੱਪਡੇਟ",   "update.title": "ਸੌਫਟਵੇਅਰ ਅੱਪਡੇਟ",   "update.interval_6h": "ਹਰ 6 ਘੰਟੇ",   "update.interval_12h": "ਹਰ 12 ਘੰਟੇ",   "update.interval_24h": "ਹਰ 24 ਘੰਟੇ",   "update.interval_3d": "ਹਰ 3 ਦਿਨ",   "update.interval_7d": "ਹਰ 7 ਦਿਨ",   "update.current": "ਸਥਾਪਤ ਸੰਸਕਰਨ: {0}",   "update.available": "ਅੱਪਡੇਟ ਤਿਆਰ ਹੈ। ਹੁਣੇ ਸਥਾਪਤ ਕਰਨਾ ਹੈ?",   "update.install": "ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ",   "update.later": "ਰੱਦ ਕਰੋ",   "update.cancel": "ਰੱਦ ਕਰੋ",   "update.close": "ਬੰਦ ਕਰੋ",   "update.failed": "ਅੱਪਡੇਟ ਅਸਫਲ:",   "update.phase_check": "ਅੱਪਡੇਟ ਜਾਂਚੇ ਜਾ ਰਹੇ ਹਨ",   "update.phase_download": "ਪੈਕੇਜ ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ",   "update.phase_verify": "ਪੈਕੇਜ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਰਹੀ ਹੈ",   "update.phase_extract": "ਫਾਈਲਾਂ ਕੱਢੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ",   "update.phase_apply": "ਫਾਈਲਾਂ ਸਥਾਪਤ ਹੋ ਰਹੀਆਂ ਹਨ",   "update.phase_error": "ਅੱਪਡੇਟ ਅਸਫਲ",   "calib.device_unknown": "ਇਹ ਮਾਡਲ devices.json ਵਿੱਚ ਪਰਿਭਾਸ਼ਿਤ ਨਹੀਂ ਹੈ।"
 }

@@ -16,7 +16,7 @@ using LaserSnaps.Shell;
 
 namespace LaserSnaps.Pages
 {
-    public partial class SettingsPage : UserControl
+    public partial class SettingsPage : UserControl, IPage
     {
         internal MainWindow Shell;
 
@@ -29,13 +29,34 @@ namespace LaserSnaps.Pages
         {
             Shell = shell;
             InitializeComponent();
+            FixOsdPositionRowBackground();
             LangCombo.AddHandler(PreviewMouseLeftButtonDownEvent, new MouseButtonEventHandler(LangCombo_PreviewMouseLeftButtonDown), true);
             LangCombo.AddHandler(PreviewKeyDownEvent, new KeyEventHandler(LangCombo_PreviewKeyDown), true);
+            try { SyncUpdateSettings(); } catch { }
         }
     }
 
     public partial class SettingsPage
     {
+        private void FixOsdPositionRowBackground()
+        {
+            try
+            {
+                DependencyObject current = OsdPositionCombo;
+                while (current != null)
+                {
+                    var border = current as Border;
+                    if (border != null)
+                    {
+                        border.SetResourceReference(Border.BackgroundProperty, "SettingsRowBg");
+                        return;
+                    }
+                    current = LogicalTreeHelper.GetParent(current);
+                }
+            }
+            catch { }
+        }
+
         private static readonly int[] OsdDurationOptions = { 500, 750, 1000, 1500, 2000, 3000, 5000 };
         private static readonly string[] OsdPositionOptions =
         {
@@ -49,8 +70,29 @@ namespace LaserSnaps.Pages
         private string _langSelectedName = string.Empty;
         private bool _themeComboLoading;
         private bool _autostartLoading;
+        private bool _updateLoading;
         private bool _osdComboLoading;
         private bool _osdPosComboLoading;
+        private bool _activated;
+
+        public void OnActivated()
+        {
+            try
+            {
+                if (_activated) return;
+                _activated = true;
+                RefreshAboutPage();
+            }
+            catch { }
+        }
+
+        public void OnDeactivated() { }
+
+        public void RefreshTexts()
+        {
+            if (!_activated) return;
+            try { RefreshAboutPage(); } catch { }
+        }
         internal void LoadOsdDuration()
         {
             try
@@ -463,6 +505,113 @@ namespace LaserSnaps.Pages
             catch { }
         }
 
+        private static readonly int[] UpdateIntervalOptions = { 6, 12, 24, 72, 168 };
+
+        private void SyncUpdateSettings()
+        {
+            try
+            {
+                if (UpdateAutoCheck == null) return;
+                _updateLoading = true;
+                try
+                {
+                    bool on = UpdateAutoEnabled();
+                    UpdateAutoCheck.IsChecked = on;
+                    BuildUpdateIntervalCombo();
+                    if (UpdateIntervalCombo != null) UpdateIntervalCombo.IsEnabled = on;
+                }
+                finally { _updateLoading = false; }
+            }
+            catch { }
+        }
+
+        private static bool UpdateAutoEnabled()
+        {
+            try { return !string.Equals(GeneralStore.Get("UPDATE_AUTO", "1"), "0", StringComparison.Ordinal); }
+            catch { return true; }
+        }
+
+        private static int NormalizeUpdateInterval(int hours)
+        {
+            int best = UpdateIntervalOptions[0];
+            int bestDiff = int.MaxValue;
+            foreach (int option in UpdateIntervalOptions)
+            {
+                int diff = Math.Abs(option - hours);
+                if (diff < bestDiff) { bestDiff = diff; best = option; }
+            }
+            return best;
+        }
+
+        private static string IntervalKey(int hours)
+        {
+            if (hours == 6) return "update.interval_6h";
+            if (hours == 12) return "update.interval_12h";
+            if (hours == 72) return "update.interval_3d";
+            if (hours == 168) return "update.interval_7d";
+            return "update.interval_24h";
+        }
+
+        private void BuildUpdateIntervalCombo()
+        {
+            try
+            {
+                if (UpdateIntervalCombo == null) return;
+                _updateLoading = true;
+                try
+                {
+                    int hours = 24;
+                    try { int.TryParse(GeneralStore.Get("UPDATE_INTERVAL_HOURS", "24"), out hours); } catch { hours = 24; }
+                    hours = NormalizeUpdateInterval(hours);
+                    UpdateIntervalCombo.Items.Clear();
+                    ComboBoxItem selected = null;
+                    foreach (int option in UpdateIntervalOptions)
+                    {
+                        var item = new ComboBoxItem();
+                        item.Content = LanguageService.Get(IntervalKey(option));
+                        item.Tag = option.ToString(CultureInfo.InvariantCulture);
+                        UpdateIntervalCombo.Items.Add(item);
+                        if (option == hours) selected = item;
+                    }
+                    UpdateIntervalCombo.SelectedItem = selected ?? (UpdateIntervalCombo.Items.Count > 0 ? UpdateIntervalCombo.Items[0] : null);
+                }
+                finally { _updateLoading = false; }
+            }
+            catch { }
+        }
+
+        internal void UpdateAutoCheck_Changed(object sender, RoutedEventArgs e)
+        {
+            if (_updateLoading) return;
+            try
+            {
+                bool on = UpdateAutoCheck != null && UpdateAutoCheck.IsChecked == true;
+                try { GeneralStore.Set("UPDATE_AUTO", on ? "1" : "0"); } catch { }
+                if (UpdateIntervalCombo != null) UpdateIntervalCombo.IsEnabled = on;
+                if (on) { try { Services.Update.UpdateAuto.ApplySettings(); } catch { } }
+            }
+            catch { }
+        }
+
+        internal void UpdateIntervalCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (_updateLoading) return;
+            try
+            {
+                var item = (UpdateIntervalCombo != null ? UpdateIntervalCombo.SelectedItem : null) as ComboBoxItem;
+                int hours;
+                if (item == null || item.Tag == null || !int.TryParse(item.Tag.ToString(), out hours)) return;
+                try
+                {
+                    GeneralStore.Set("UPDATE_INTERVAL_HOURS",
+                        NormalizeUpdateInterval(hours).ToString(CultureInfo.InvariantCulture));
+                }
+                catch { }
+                try { Services.Update.UpdateAuto.ApplySettings(); } catch { }
+            }
+            catch { }
+        }
+
         internal void LangCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
             if (_langComboLoading || (Shell != null && Shell.LanguageLoading)) return;
@@ -526,14 +675,19 @@ namespace LaserSnaps.Pages
                 if (LangTitleText != null) LangTitleText.Text = LanguageService.Get("menu.language");
                 if (ThemeTitleText != null) ThemeTitleText.Text = LanguageService.Get("settings.theme");
                 if (AutoStartTitleText != null) AutoStartTitleText.Text = LanguageService.Get("settings.autostart");
+                if (UpdateAutoTitleText != null) UpdateAutoTitleText.Text = LanguageService.Get("settings.updates");
                 if (OsdTitleText != null) OsdTitleText.Text = LanguageService.Get("settings.osd");
                 if (OsdPositionTitleText != null) OsdPositionTitleText.Text = LanguageService.Get("settings.osd_pos");
                 if (LogButton != null) LogButton.Content = LanguageService.Get("log.button");
                 SyncAutoStartCheck();
-                BuildLangCombo();
-                BuildThemeCombo();
-                BuildOsdDurationCombo();
-                BuildOsdPositionCombo();
+                if (_activated)
+                {
+                    BuildLangCombo();
+                    BuildThemeCombo();
+                    BuildOsdDurationCombo();
+                    BuildOsdPositionCombo();
+                    SyncUpdateSettings();
+                }
             }
             catch { }
         }
@@ -541,6 +695,22 @@ namespace LaserSnaps.Pages
         private void LicenseButton_Click(object sender, RoutedEventArgs e)
         {
             try { Dialogs.LicenseDialog.ShowNotice(Window.GetWindow(this)); } catch { }
+        }
+
+        private void AboutLink_RequestNavigate(object sender, System.Windows.Navigation.RequestNavigateEventArgs e)
+        {
+            e.Handled = true;
+            try
+            {
+                Uri uri = e.Uri;
+                if (uri == null || !uri.IsAbsoluteUri) return;
+                if (!string.Equals(uri.Scheme, Uri.UriSchemeHttps, StringComparison.Ordinal)) return;
+                if (!string.Equals(uri.Host, "github.com", StringComparison.OrdinalIgnoreCase)) return;
+                var start = new System.Diagnostics.ProcessStartInfo(uri.AbsoluteUri);
+                start.UseShellExecute = true;
+                System.Diagnostics.Process.Start(start);
+            }
+            catch { }
         }
 
         private void LogButton_Click(object sender, RoutedEventArgs e)

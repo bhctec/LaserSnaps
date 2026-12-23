@@ -12,6 +12,7 @@
   "about.license_continue": "Elfogadás és folytatás",
   "menu.delete": "Törlés",
   "menu.mouse": "Beállítások",
+  "menu.update": "Frissítés",
   "menu.home": "Kezdőlap",
   "menu.language": "Nyelv",
   "menu.exit": "Kilépés",
@@ -267,9 +268,12 @@
   "fx.static": "Statikus",
   "fx.breath": "Légzés",
   "fx.spectrum": "Spektrumciklus",
+  "fx.wave": "Hullám",
   "fx.reactive": "Reaktív",
   "speed.slow": "Lassú",
   "speed.fast": "Gyors",
+  "osd.macro_running": "A makró fut",
+  "osd.macro_stopped": "A makró leállt",
   "settings.osd": "DPI-értesítés időtartama",
   "settings.osd_unit": "másodperc",
   "settings.osd_pos": "DPI-értesítés pozíciója",
@@ -302,5 +306,5 @@
   "calib.finish": "Befejezés és napló létrehozása",
   "calib.close": "Bezárás",
   "calib.device_known": "Ez a modell a devices.json fájlban van definiálva.",
-  "calib.device_unknown": "Ez a modell nincs definiálva a devices.json fájlban."
+  "settings.updates": "Automatikus frissítések",   "update.title": "Szoftverfrissítés",   "update.interval_6h": "6 óránként",   "update.interval_12h": "12 óránként",   "update.interval_24h": "24 óránként",   "update.interval_3d": "3 naponként",   "update.interval_7d": "7 naponként",   "update.current": "Telepített verzió: {0}",   "update.available": "A frissítés készen áll. Telepítse most?",   "update.install": "Frissítés most",   "update.later": "Mégse",   "update.cancel": "Mégse",   "update.close": "Bezárás",   "update.failed": "A frissítés nem sikerült:",   "update.phase_check": "Frissítések keresése",   "update.phase_download": "Csomag letöltése",   "update.phase_verify": "Csomag ellenőrzése",   "update.phase_extract": "Fájlok kicsomagolása",   "update.phase_apply": "Fájlok telepítése",   "update.phase_error": "A frissítés nem sikerült",   "calib.device_unknown": "Ez a modell nincs definiálva a devices.json fájlban."
 }

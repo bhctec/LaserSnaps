@@ -12,6 +12,7 @@
   "about.license_continue": "Приемане и продължаване",
   "menu.delete": "Изтриване",
   "menu.mouse": "Настройки",
+  "menu.update": "Актуализация",
   "menu.home": "Начало",
   "menu.language": "Език",
   "menu.exit": "Изход",
@@ -267,9 +268,12 @@
   "fx.static": "Статично",
   "fx.breath": "Дишане",
   "fx.spectrum": "Цикъл на спектъра",
+  "fx.wave": "Вълна",
   "fx.reactive": "Реактивно",
   "speed.slow": "Бавно",
   "speed.fast": "Бързо",
+  "osd.macro_running": "Макросът се изпълнява",
+  "osd.macro_stopped": "Макросът е спрян",
   "settings.osd": "Продължителност на известието за DPI",
   "settings.osd_unit": "секунди",
   "settings.osd_pos": "Позиция на известието за DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Завършване и създаване на журнал",
   "calib.close": "Затваряне",
   "calib.device_known": "Този модел е дефиниран в devices.json.",
-  "calib.device_unknown": "Този модел не е дефиниран в devices.json."
+  "settings.updates": "Автоматични актуализации",   "update.title": "Актуализация на софтуера",   "update.interval_6h": "На всеки 6 часа",   "update.interval_12h": "На всеки 12 часа",   "update.interval_24h": "На всеки 24 часа",   "update.interval_3d": "На всеки 3 дни",   "update.interval_7d": "На всеки 7 дни",   "update.current": "Инсталирана версия: {0}",   "update.available": "Актуализацията е готова. Да се инсталира сега?",   "update.install": "Актуализирай сега",   "update.later": "Отказ",   "update.cancel": "Отказ",   "update.close": "Затвори",   "update.failed": "Актуализацията не успя:",   "update.phase_check": "Проверка за актуализации",   "update.phase_download": "Изтегляне на пакета",   "update.phase_verify": "Проверка на пакета",   "update.phase_extract": "Извличане на файловете",   "update.phase_apply": "Инсталиране на файловете",   "update.phase_error": "Актуализацията не успя",   "calib.device_unknown": "Този модел не е дефиниран в devices.json."
 }

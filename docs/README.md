@@ -8,18 +8,17 @@
     <a href="https://github.com/bhctec/LaserSnaps/blob/main/LICENSE.txt" title="Licence">
         <img src="https://img.shields.io/badge/License-PolyForm%20Shield-blue.svg" alt="License" />
     </a>
-    <img src="https://img.shields.io/badge/mode-offline%20%2F%20local-blue" alt="Mode offline / local" />
     <img src="https://img.shields.io/badge/data-local%20only-informational" alt="Data local only" />
     <a href="https://github.com/bhctec.gpg" title="Releases">
         <img src="https://img.shields.io/badge/PGP-signed-brightgreen" alt="PGP Signed" />
     </a>
-    <a href="https://github.com/bhctec/LaserSnaps/main/docs/README.md#privacy" title="Privacy - Telemetry none" />
+    <a href="https://github.com/bhctec/LaserSnaps/main/docs/README.md#privacy" title="Privacy - Telemetry none">
         <img src="https://img.shields.io/badge/telemetry-none-brightgreen" alt="Telemetry none" />
     </a>
 </div>
 <br>
 LaserSnaps configures the buttons, DPI stages, polling rate, and per-zone
-lighting of those green mice. Settings are written directly to device memory
+lighting of supported mice. Settings are written directly to device memory
 over HID, with no driver or background service.
 <br><br>
 <div align="center">
@@ -46,12 +45,12 @@ over HID, with no driver or background service.
 ## Features
 
 - DPI stages and polling rate
-- Button remapping (mouse actions, keyboard keys, shortcuts, media keys)
-- Lighting color, effect, and brightness per zone
-- Device and hardware profiles
-- Smart Tracking and asymmetric cut-off on supported models
-- Screen notification when the DPI stage changes
-- Light and dark themes
+- Button remapping (mouse actions, keyboard keys, Windows shortcuts, media keys, and macros)
+- Macros that combine key, mouse, and wait steps and run once, repeatedly, in start and stop mode, or while a button is held
+- Lighting color, effect, speed, and brightness per zone
+- Device and hardware profiles that can be renamed or reset
+- Smart Tracking, asymmetric cut-off, and an adjustable lift distance on supported models
+- Calibration for models not listed in `devices.json`
 
 ## Languages
 
@@ -103,11 +102,10 @@ The records in `devices.json` were compiled from:
 - Public HID and USB specifications for report formats and feature reports
 - Records submitted by users from the calibration window
 
-To add a model, record the product ID and the data the device reports, then add
-a record with only the observed capabilities. The
-[contributing guide](CONTRIBUTING.md) describes the record. If the capabilities
-are wrong, open an issue with the product ID, the device behavior, and the log
-from the Settings page.
+To add a model, record the product ID and the capabilities the device reports,
+then add a record. The [contributing guide](CONTRIBUTING.md) describes the
+record. Report wrong capabilities with the product ID, the device behavior, and
+the log from the Settings page.
 
 ## Device communication and input
 
@@ -118,11 +116,11 @@ scheduled task.
 
 ### Overview
 
-| Path | Direction | Mechanism |
-| --- | --- | --- |
-| Configuration | Host to device | 90-byte vendor feature report |
-| Onboard input | Device to host | Native HID input reports from the button table |
-| Software input | Host | Low-level mouse hook and `SendInput` |
+| Path           | Direction      | Mechanism                                      |
+| -------------- | -------------- | ---------------------------------------------- |
+| Configuration  | Host to device | 90-byte vendor feature report                  |
+| Onboard input  | Device to host | Native HID input reports from the button table |
+| Software input | Host           | Low-level mouse hook and `SendInput`           |
 
 ```text
 Configuration (host -> device, out of band)
@@ -144,62 +142,58 @@ confirms both. Strict mode requires vendor usage page `0xFF00` and a feature
 report length of 90–512 bytes; a leading report ID is handled when the length
 is at least 91 bytes. The device is opened with `CreateFile` for read/write,
 with a zero-access fallback if denied. Paths are cached per product ID and
-rescanned after a failed transaction. An exchange sends a 90-byte request with
-`HidD_SetFeature`, waits 8 ms, and reads the reply with `HidD_GetFeature`.
+rescanned after a failed transaction. The background DPI monitor uses the
+cached path for single-attempt reads; failed reads keep the cache and allow a
+discovery rescan at most once every two seconds. An exchange sends a 90-byte
+request with `HidD_SetFeature`, waits 8 ms, and reads the reply with
+`HidD_GetFeature`.
 
 The frame layout is:
 
-| Byte | Meaning |
-| --- | --- |
-| 0 | Reply status; a request writes `0x00` |
-| 1 | Transaction or target ID (`tid`) |
-| 2–3 | Must be `0x00` in a valid reply |
-| 4 | Reserved |
-| 5 | Argument count, 0–80 |
-| 6 | Command class |
-| 7 | Command ID |
-| 8–87 | Arguments, 80 bytes |
-| 88 | XOR checksum of bytes 2–87 |
-| 89 | Padding |
+| Byte | Meaning                               |
+| ---- | ------------------------------------- |
+| 0    | Reply status; a request writes `0x00` |
+| 1    | Transaction or target ID (`tid`)      |
+| 2–3  | Must be `0x00` in a valid reply       |
+| 4    | Reserved                              |
+| 5    | Argument count, 0–80                  |
+| 6    | Command class                         |
+| 7    | Command ID                            |
+| 8–87 | Arguments, 80 bytes                   |
+| 88   | XOR checksum of bytes 2–87            |
+| 89   | Padding                               |
 
 A reply is accepted only if it echoes the transaction ID, class, and command
 ID, bytes 2–3 are zero, and the checksum matches. Byte 0 is the status.
 
 ### Transactions
 
-| Status | Meaning | Behavior |
-| --- | --- | --- |
-| `0x01` | Busy | Retry |
-| `0x02` | Accepted | Read the arguments |
-| `0x04` | Timed out | Retry |
+| Status | Meaning     | Behavior                         |
+| ------ | ----------- | -------------------------------- |
+| `0x01` | Busy        | Retry                            |
+| `0x02` | Accepted    | Read the arguments               |
+| `0x04` | Timed out   | Retry                            |
 | `0x05` | Unsupported | Try another interface or variant |
 
 A transaction is attempted up to six times. Busy and timeout replies are retried
 after a short, increasing delay capped at 80 ms. Strict vendor interfaces are
-tried first, then relaxed interfaces; the successful path is cached.
-
-```text
-Settings UI calls SetDpi()
-  -> MouseProtocol builds the 90-byte frame
-  -> HidTransport sends it with HidD_SetFeature and waits 8 ms
-  -> HidD_GetFeature reads the reply
-  -> transaction ID, class, command, and checksum are verified
-  -> DPI is read back and shown
-```
+tried first, then relaxed interfaces; the successful path is cached. The DPI
+monitor bypasses these retries and path discovery with a single-attempt cached
+read.
 
 ### Command map
 
-| Class | Command | Operation |
-| --- | --- | --- |
-| `0x00` | `0x81` | Handshake and firmware revision |
-| `0x00` | `0x05` / `0x85` | Polling rate write/read, version 1 |
-| `0x00` | `0x40` / `0xC0` | Polling rate write/read, version 2 |
-| `0x02` | `0x0C` / `0x8C` | Button function write/read |
-| `0x03`, `0x0F` | various | Lighting color, effect, and brightness steps |
-| `0x04` | `0x05` / `0x85` | DPI write/read |
-| `0x04` | `0x06` / `0x86` | DPI stage table write/read |
-| `0x05` | `0x81` | Active button profile |
-| `0x07` | `0x80` / `0x84` | Battery level and charging state |
+| Class          | Command         | Operation                                    |
+| -------------- | --------------- | -------------------------------------------- |
+| `0x00`         | `0x81`          | Handshake and firmware revision              |
+| `0x00`         | `0x05` / `0x85` | Polling rate write/read, version 1           |
+| `0x00`         | `0x40` / `0xC0` | Polling rate write/read, version 2           |
+| `0x02`         | `0x0C` / `0x8C` | Button function write/read                   |
+| `0x03`, `0x0F` | various         | Lighting color, effect, and brightness steps |
+| `0x04`         | `0x05` / `0x85` | DPI write/read                               |
+| `0x04`         | `0x06` / `0x86` | DPI stage table write/read                   |
+| `0x05`         | `0x81`          | Active button profile                        |
+| `0x07`         | `0x80` / `0x84` | Battery level and charging state             |
 
 DPI stages use at most five seven-byte slots; the active stage is one-based.
 Button functions use profiles 1–5, a category, and up to five data bytes.
@@ -208,10 +202,10 @@ read-only PIDs still enumerate and report state.
 
 ### How button actions are applied
 
-| Path | Runs in | How the action is applied |
-| --- | --- | --- |
+| Path     | Runs in       | How the action is applied                                                          |
+| -------- | ------------- | ---------------------------------------------------------------------------------- |
 | Firmware | Device memory | The button table is written to the device; the firmware emits the native HID usage |
-| Software | Windows | A low-level mouse hook intercepts the button and `SendInput` produces the action |
+| Software | Windows       | A low-level mouse hook intercepts the button and `SendInput` produces the action   |
 
 Firmware actions persist across restarts and work while LaserSnaps is closed.
 Software remapping is limited to hookable buttons such as the middle button
@@ -243,17 +237,17 @@ reports and exposes the pressed physical button index without remapping input.
 
 ### Source map
 
-| File | Responsibility |
-| --- | --- |
-| [`HidTransport.cs`](../LaserSnaps/Services/Device/HidTransport.cs) | HID enumeration, open, and feature-report exchange |
-| [`ProtocolFrame.cs`](../LaserSnaps/Services/Device/ProtocolFrame.cs) | 90-byte frame, checksum, and reply status |
-| [`MouseProtocol.cs`](../LaserSnaps/Services/Device/MouseProtocol.cs) | DPI, polling, button, lighting, and battery commands |
-| [`DeviceSpecs.cs`](../LaserSnaps/Services/Device/DeviceSpecs.cs) | Per-PID capabilities and write gates |
-| [`devices.json`](../LaserSnaps/devices.json) | Product records, target ID, and feature flags |
-| [`ButtonRemapService.cs`](../LaserSnaps/Services/Input/ButtonRemapService.cs) | Low-level mouse hook and button events |
-| [`MouseMacros.cs`](../LaserSnaps/Services/Input/MouseMacros.cs) | `SendInput` playback, `LSNP` marker, and limits |
-| [`KeyboardHid.cs`](../LaserSnaps/Services/Input/KeyboardHid.cs) | Keyboard action to HID usage mapping |
-| [`RawInputCapture.cs`](../LaserSnaps/Services/Device/RawInputCapture.cs) | Calibration raw-input capture |
+| File                                                                          | Responsibility                                       |
+| ----------------------------------------------------------------------------- | ---------------------------------------------------- |
+| [`HidTransport.cs`](../LaserSnaps/Services/Device/HidTransport.cs)            | HID enumeration, open, and feature-report exchange   |
+| [`ProtocolFrame.cs`](../LaserSnaps/Services/Device/ProtocolFrame.cs)          | 90-byte frame, checksum, and reply status            |
+| [`MouseProtocol.cs`](../LaserSnaps/Services/Device/MouseProtocol.cs)          | DPI, polling, button, lighting, and battery commands |
+| [`DeviceSpecs.cs`](../LaserSnaps/Services/Device/DeviceSpecs.cs)              | Per-PID capabilities and write gates                 |
+| [`devices.json`](../LaserSnaps/devices.json)                                  | Product records, target ID, and feature flags        |
+| [`ButtonRemapService.cs`](../LaserSnaps/Services/Input/ButtonRemapService.cs) | Low-level mouse hook and button events               |
+| [`MouseMacros.cs`](../LaserSnaps/Services/Input/MouseMacros.cs)               | `SendInput` playback, `LSNP` marker, and limits      |
+| [`KeyboardHid.cs`](../LaserSnaps/Services/Input/KeyboardHid.cs)               | Keyboard action to HID usage mapping                 |
+| [`RawInputCapture.cs`](../LaserSnaps/Services/Device/RawInputCapture.cs)      | Calibration raw-input capture                        |
 
 ## Building
 
@@ -278,23 +272,40 @@ The diagnostic log contains device and operating system information; the
 username, computer name, and profile path are redacted automatically. Language
 and account information is not recorded.
 
+The update check contacts GitHub for the latest release and sends no user data.
+
 ### Log sharing
 
-The log is sent only when you submit it, and it is used to reproduce the
-reported issue. Report bugs and suggestions on the
+The log is sent only when you submit it. Report bugs and suggestions on the
 [Issues page](https://github.com/bhctec/LaserSnaps/issues); do not report
 security issues publicly, and follow the [security policy](SECURITY.md).
 
-To attach the log to a report:
+Choose **Create log** in **Settings > About** to save `general.log` in the
+program folder. Attach it to the issue with the version, Windows build, affected
+product ID, and the expected and actual behavior.
 
-1. Note the version under **Settings > About**, or check the
-   [latest release](https://github.com/bhctec/LaserSnaps/releases), and reproduce
-   the problem once.
-2. Choose **Create log** in Settings; LaserSnaps saves `general.log` in the
-   program folder and shows the path.
-3. Open a [new issue](https://github.com/bhctec/LaserSnaps/issues/new) with the
-   version, Windows build, affected product ID, and the expected and actual
-   behavior. Attach the log as a file or paste its text into a code block.
+## Updates
+
+LaserSnaps installs updates from the project's GitHub releases. Only a published
+stable release with a higher version is used, and installation starts after the
+user confirms it.
+
+The package is discovered from the release assets without relying on a fixed file
+name. Its SHA-256 is verified against the asset digest reported by the GitHub API;
+if a `SHA256SUMS*` asset is present it is cross-checked as well. The updater does
+not verify detached publisher signatures; release assets may be PGP-signed
+separately for manual verification. The executable is currently not
+Authenticode-signed, so Windows SmartScreen may warn on first launch.
+
+Only `LaserSnaps.exe`, `LICENSE.txt`, `NOTICE.txt`, and `Languages/*.json` are
+extracted; `settings/` and `general.log` are kept.
+
+Files are written next to the running executable. `LaserSnaps.exe` is renamed to
+`LaserSnaps.exe.old`, the new files are copied, and the previous files are
+removed on the next start.
+
+Releases are built by `release.yml` from a `v*` tag and contain a portable zip and
+`SHA256SUMS.txt`. No signing key or repository secret is required.
 
 ## Known limitations
 
@@ -304,8 +315,8 @@ privileged process from sending input to administrator windows with `SendInput`.
 While such a window is active, macros and button assignments remain silently
 inactive; LaserSnaps does not detect this state or show a warning.
 
-Modular Naga side plates are exposed as the 12-button layout; buttons that are
-not present on the installed plate have no effect.
+Modular side plates are exposed as the 12-button layout; buttons that are not
+present on the installed plate have no effect.
 
 ## Macros and online games
 
@@ -322,10 +333,16 @@ not they detect the tool. Mapping one key to one action is usually not treated
 as a macro. Check the game's rules before use; you are responsible for following
 them.
 
-Playback is limited: a macro repeats at most 10 times, each step waits at least
-30 ms, and start/stop or hold playback stops after 100 cycles or 30 seconds.
+Each macro step waits at least 30 ms. Repeat mode runs a macro at most 10 times,
+and once/repeat playback is capped at 5 minutes. Start/stop macros run until
+they are stopped; while-held macros stop as soon as the button is released.
 
-## Attribution / Credits
+Macros that start and stop, and macros that run while a button is held, show the
+same notification as DPI changes, using the notification duration and position
+from Settings. Once and repeat macros finish on their own and do not show it.
+
+## Credits
+
 Background photo for the social preview by <a href="https://unsplash.com/@cbarbalis?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Chris Barbalis</a> on <a href="https://unsplash.com/photos/green-grass-field-under-blue-sky--nYBR0LFTvQ?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 
 ## License

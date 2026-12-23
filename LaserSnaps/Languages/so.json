@@ -12,6 +12,7 @@
   "about.license_continue": "Aqbal oo sii wad",
   "menu.delete": "Tirtir",
   "menu.mouse": "Dejinta",
+  "menu.update": "Cusboonaysiinta",
   "menu.home": "Bogga hore",
   "menu.language": "Luqad",
   "menu.exit": "Ka bax",
@@ -267,9 +268,12 @@
   "fx.static": "Joogto",
   "fx.breath": "Neefsasho",
   "fx.spectrum": "Wareegga spectrum",
+  "fx.wave": "Mawjad",
   "fx.reactive": "Falcelin",
   "speed.slow": "Gaabis",
   "speed.fast": "Dheere",
+  "osd.macro_running": "Makro waa socdaa",
+  "osd.macro_stopped": "Makro waa joogsaday",
   "settings.osd": "Muddada ogeysiiska DPI",
   "settings.osd_unit": "ilbiriqsiyo",
   "settings.osd_pos": "Booska ogeysiiska DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Dhammee oo abuur log",
   "calib.close": "Xir",
   "calib.device_known": "Qaabkan waxaa lagu qeexay devices.json.",
-  "calib.device_unknown": "Qaabkan lama qeexin devices.json."
+  "settings.updates": "Cusboonaysiinta tooska ah",   "update.title": "Cusboonaysiinta softweerka",   "update.interval_6h": "Fadhi kasta 6 saacadood",   "update.interval_12h": "Fadhi kasta 12 saacadood",   "update.interval_24h": "Fadhi kasta 24 saacadood",   "update.interval_3d": "Fadhi kasta 3 maalmood",   "update.interval_7d": "Fadhi kasta 7 maalmood",   "update.current": "Nooca la rakibay: {0}",   "update.available": "Cusboonaysiintu way diyaar tahay. Hadda rakibaa?",   "update.install": "Hadda cusboonaysii",   "update.later": "Jooji",   "update.cancel": "Jooji",   "update.close": "Xir",   "update.failed": "Cusboonaysiintu waa fashilantay:",   "update.phase_check": "Waxaa la baarayaa cusboonaysiinta",   "update.phase_download": "Waxaa la soo dejinayaa xirmada",   "update.phase_verify": "Waxaa la xaqiijinayaa xirmada",   "update.phase_extract": "Waxaa la soo bixinayaa faylalka",   "update.phase_apply": "Waxaa la rakibayaa faylalka",   "update.phase_error": "Cusboonaysiintu waa fashilantay",   "calib.device_unknown": "Qaabkan lama qeexin devices.json."
 }

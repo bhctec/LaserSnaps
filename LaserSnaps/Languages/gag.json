@@ -12,6 +12,7 @@
   "about.license_continue": "Kablet hem devam et",
   "menu.delete": "Sil",
   "menu.mouse": "Ayarlar",
+  "menu.update": "Enileme",
   "menu.home": "Baş sayfa",
   "menu.language": "Dil",
   "menu.exit": "Çıkış",
@@ -267,9 +268,12 @@
   "fx.static": "Sabit",
   "fx.breath": "Nefes",
   "fx.spectrum": "Spektrum döngüsü",
+  "fx.wave": "Dalga",
   "fx.reactive": "Tepkisel",
   "speed.slow": "Yavaş",
   "speed.fast": "Hızlı",
+  "osd.macro_running": "Makro işleer",
+  "osd.macro_stopped": "Makro durdu",
   "settings.osd": "DPI bildirimi görünme süresi",
   "settings.osd_unit": "saniye",
   "settings.osd_pos": "DPI bildirimi konumu",
@@ -302,5 +306,5 @@
   "calib.finish": "Bitir hem log oluştur",
   "calib.close": "Kapa",
   "calib.device_known": "Bu model devices.json içinde tanımlı.",
-  "calib.device_unknown": "Bu model devices.json içinde tanımlı deil."
+  "settings.updates": "Avtomatik enilemeler",   "update.title": "Programma enilemesi",   "update.interval_6h": "Her 6 saatta",   "update.interval_12h": "Her 12 saatta",   "update.interval_24h": "Her 24 saatta",   "update.interval_3d": "Her 3 gündä",   "update.interval_7d": "Her 7 gündä",   "update.current": "Kurulan versiya: {0}",   "update.available": "Enileme hazır. Şimdi kurulsun mu?",   "update.install": "Şimdi enile",   "update.later": "Läzım etmä",   "update.cancel": "Läzım etmä",   "update.close": "Kapamaa",   "update.failed": "Enilemä olmadı:",   "update.phase_check": "Enilemeler kontrol ediler",   "update.phase_download": "Paket yükleniler",   "update.phase_verify": "Paket kontrol ediler",   "update.phase_extract": "Dosyalar çıkarılıler",   "update.phase_apply": "Dosyalar kuruler",   "update.phase_error": "Enilemä olmadı",   "calib.device_unknown": "Bu model devices.json içinde tanımlı deil."
 }

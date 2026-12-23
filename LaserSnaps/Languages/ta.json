@@ -12,6 +12,7 @@
   "about.license_continue": "ஏற்றுக்கொண்டு தொடரவும்",
   "menu.delete": "நீக்கு",
   "menu.mouse": "அமைப்புகள்",
+  "menu.update": "புதுப்பிப்பு",
   "menu.home": "முகப்பு",
   "menu.language": "மொழி",
   "menu.exit": "வெளியேறு",
@@ -267,9 +268,12 @@
   "fx.static": "நிலையானது",
   "fx.breath": "மூச்சு",
   "fx.spectrum": "நிறமாலை சுழற்சி",
+  "fx.wave": "அலை",
   "fx.reactive": "எதிர்வினை",
   "speed.slow": "மெதுவானது",
   "speed.fast": "வேகமானது",
+  "osd.macro_running": "மேக்ரோ இயங்குகிறது",
+  "osd.macro_stopped": "மேக்ரோ நின்றது",
   "settings.osd": "DPI அறிவிப்பு கால அளவு",
   "settings.osd_unit": "வினாடிகள்",
   "settings.osd_pos": "DPI அறிவிப்பு நிலை",
@@ -302,5 +306,5 @@
   "calib.finish": "முடித்து பதிவை உருவாக்கு",
   "calib.close": "மூடு",
   "calib.device_known": "இந்த மாதிரி devices.json இல் வரையறுக்கப்பட்டுள்ளது.",
-  "calib.device_unknown": "இந்த மாதிரி devices.json இல் வரையறுக்கப்படவில்லை."
+  "settings.updates": "தானியங்கி புதுப்பிப்புகள்",   "update.title": "மென்பொருள் புதுப்பிப்பு",   "update.interval_6h": "6 மணிநேரத்திற்கு ஒருமுறை",   "update.interval_12h": "12 மணிநேரத்திற்கு ஒருமுறை",   "update.interval_24h": "24 மணிநேரத்திற்கு ஒருமுறை",   "update.interval_3d": "3 நாட்களுக்கு ஒருமுறை",   "update.interval_7d": "7 நாட்களுக்கு ஒருமுறை",   "update.current": "நிறுவப்பட்ட பதிப்பு: {0}",   "update.available": "புதுப்பிப்பு தயாராக உள்ளது. இப்போது நிறுவவா?",   "update.install": "இப்போது புதுப்பி",   "update.later": "ரத்து",   "update.cancel": "ரத்து",   "update.close": "மூடு",   "update.failed": "புதுப்பிப்பு தோல்வி:",   "update.phase_check": "புதுப்பிப்புகள் சரிபார்க்கப்படுகின்றன",   "update.phase_download": "தொகுப்பு பதிவிறக்கப்படுகிறது",   "update.phase_verify": "தொகுப்பு சரிபார்க்கப்படுகிறது",   "update.phase_extract": "கோப்புகள் பிரிக்கப்படுகின்றன",   "update.phase_apply": "கோப்புகள் நிறுவப்படுகின்றன",   "update.phase_error": "புதுப்பிப்பு தோல்வி",   "calib.device_unknown": "இந்த மாதிரி devices.json இல் வரையறுக்கப்படவில்லை."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "قبول ڪريو ۽ جاري رکو",
   "menu.delete": "ختم ڪريو",
   "menu.mouse": "سيٽنگون",
+  "menu.update": "اپڊيٽ",
   "menu.home": "هوم",
   "menu.language": "ٻولي",
   "menu.exit": "ٻاهر نڪرو",
@@ -267,9 +268,12 @@
   "fx.static": "مستقل",
   "fx.breath": "ساهه",
   "fx.spectrum": "اسپيڪٽرم چڪر",
+  "fx.wave": "لهر",
   "fx.reactive": "رد عمل وارو",
   "speed.slow": "سست",
   "speed.fast": "تيز",
+  "osd.macro_running": "ميڪرو هلندڙ آهي",
+  "osd.macro_stopped": "ميڪرو بند ٿيو",
   "settings.osd": "DPI اطلاع جي مدت",
   "settings.osd_unit": "سيڪنڊ",
   "settings.osd_pos": "DPI اطلاع جي جاءِ",
@@ -302,5 +306,5 @@
   "calib.finish": "مڪمل ڪريو ۽ لاگ ٺاهيو",
   "calib.close": "بند ڪريو",
   "calib.device_known": "هي ماڊل devices.json ۾ بيان ٿيل آهي.",
-  "calib.device_unknown": "هي ماڊل devices.json ۾ بيان ٿيل ناهي."
+  "settings.updates": "خودڪار اپڊيٽ",   "update.title": "سافٽ ويئر اپڊيٽ",   "update.interval_6h": "هر 6 ڪلاڪ",   "update.interval_12h": "هر 12 ڪلاڪ",   "update.interval_24h": "هر 24 ڪلاڪ",   "update.interval_3d": "هر 3 ڏينهن",   "update.interval_7d": "هر 7 ڏينهن",   "update.current": "نصب ٿيل ورزن: {0}",   "update.available": "اپڊيٽ تيار آهي. هاڻي نصب ڪجي؟",   "update.install": "هاڻي اپڊيٽ ڪريو",   "update.later": "منسوخ ڪريو",   "update.cancel": "منسوخ ڪريو",   "update.close": "بند ڪريو",   "update.failed": "اپڊيٽ ناڪام ٿيو:",   "update.phase_check": "اپڊيٽن جي جاچ ٿي رهي آهي",   "update.phase_download": "پيڪيج ڊائون لوڊ ٿي رهيو آهي",   "update.phase_verify": "پيڪيج جي تصديق ٿي رهي آهي",   "update.phase_extract": "فائلون ڪڍيون پيون وڃن",   "update.phase_apply": "فائلون نصب ٿيون پيون وڃن",   "update.phase_error": "اپڊيٽ ناڪام ٿيو",   "calib.device_unknown": "هي ماڊل devices.json ۾ بيان ٿيل ناهي."
 }

@@ -12,6 +12,7 @@
   "about.license_continue": "Kwĩruta na mbere",
   "menu.delete": "Gũthira",
   "menu.mouse": "Mĩbango",
+  "menu.update": "Ihindura",
   "menu.home": "Mũciĩ",
   "menu.language": "Rũthiomi",
   "menu.exit": "Gũtoka",
@@ -267,9 +268,12 @@
   "fx.static": "Gĩtarĩ kũgarũka",
   "fx.breath": "Gũhuhĩra",
   "fx.spectrum": "Gũcũgũra rangi",
+  "fx.wave": "Mũkũnga",
   "fx.reactive": "Kũitikĩra",
   "speed.slow": "Gĩkĩrĩrĩ",
   "speed.fast": "Gĩhĩtũku",
+  "osd.macro_running": "Makro nĩĩringĩte",
+  "osd.macro_stopped": "Makro nĩĩhĩtũkĩte",
   "settings.osd": "Ihinda rĩa kũmenyithia DPI",
   "settings.osd_unit": "sekunde",
   "settings.osd_pos": "Handũ ha kũmenyithia DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Gũthiria na kwĩka kĩririkano",
   "calib.close": "Gũkima",
   "calib.device_known": "Mũbango ũyũ nĩũmenyekanĩte thĩinĩ wa devices.json.",
-  "calib.device_unknown": "Mũbango ũyũ ndũmenyekanĩte thĩinĩ wa devices.json."
+  "settings.updates": "Mahindura ma otomatiki",   "update.title": "Ihindura rĩa programe",   "update.interval_6h": "Thaa 6 othe",   "update.interval_12h": "Thaa 12 othe",   "update.interval_24h": "Thaa 24 othe",   "update.interval_3d": "Mĩthenya 3 othe",   "update.interval_7d": "Mĩthenya 7 othe",   "update.current": "Version ĩrĩa ĩhikĩtwo: {0}",   "update.available": "Ihindura rĩrĩ ho. Hikia rĩu?",   "update.install": "Ihindura rĩu",   "update.later": "Regea",   "update.cancel": "Regea",   "update.close": "Hinga",   "update.failed": "Ihindura rĩahĩtũkĩte:",   "update.phase_check": "Gũcaria mahindura",   "update.phase_download": "Gũkuua pakĩti",   "update.phase_verify": "Gũthĩgia pakĩti",   "update.phase_extract": "Gũkuua mafaili",   "update.phase_apply": "Gũhikia mafaili",   "update.phase_error": "Ihindura rĩahĩtũkĩte",   "calib.device_unknown": "Mũbango ũyũ ndũmenyekanĩte thĩinĩ wa devices.json."
 }

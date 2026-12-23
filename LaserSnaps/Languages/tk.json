@@ -12,6 +12,7 @@
   "about.license_continue": "Kabul edip dowam et",
   "menu.delete": "Pozmak",
   "menu.mouse": "Sazlamalar",
+  "menu.update": "Täzelenme",
   "menu.home": "Baş sahypa",
   "menu.language": "Dil",
   "menu.exit": "Çykmak",
@@ -267,9 +268,12 @@
   "fx.static": "Statik",
   "fx.breath": "Dem alýan",
   "fx.spectrum": "Spektr aýlawy",
+  "fx.wave": "Tolkun",
   "fx.reactive": "Reaksiýaly",
   "speed.slow": "Ýuwaş",
   "speed.fast": "Çalt",
+  "osd.macro_running": "Makro işleýär",
+  "osd.macro_stopped": "Makro durdy",
   "settings.osd": "DPI duýduryşynyň dowamlylygy",
   "settings.osd_unit": "sekunt",
   "settings.osd_pos": "DPI duýduryşynyň ýerleşişi",
@@ -302,5 +306,5 @@
   "calib.finish": "Tamamla we žurnal döret",
   "calib.close": "Ýapmak",
   "calib.device_known": "Bu model devices.json faýlynda kesgitlenen.",
-  "calib.device_unknown": "Bu model devices.json faýlynda kesgitlenmedik."
+  "settings.updates": "Awtomatik täzelenmeler",   "update.title": "Programma täzelenmesi",   "update.interval_6h": "Her 6 sagatda",   "update.interval_12h": "Her 12 sagatda",   "update.interval_24h": "Her 24 sagatda",   "update.interval_3d": "Her 3 günde",   "update.interval_7d": "Her 7 günde",   "update.current": "Gurlan wersiýa: {0}",   "update.available": "Täzelenme taýýar. Häzir gurulsynmy?",   "update.install": "Häzir täzele",   "update.later": "Ýatyrmak",   "update.cancel": "Ýatyrmak",   "update.close": "Ýapmak",   "update.failed": "Täzelenme şowsuz boldy:",   "update.phase_check": "Täzelenmeler barlanýar",   "update.phase_download": "Paket ýüklenýär",   "update.phase_verify": "Paket barlanýar",   "update.phase_extract": "Faýllar çykarylýar",   "update.phase_apply": "Faýllar gurnalýar",   "update.phase_error": "Täzelenme şowsuz boldy",   "calib.device_unknown": "Bu model devices.json faýlynda kesgitlenmedik."
 }

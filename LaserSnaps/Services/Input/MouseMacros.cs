@@ -565,8 +565,6 @@ namespace LaserSnaps.Services.Input
     public static class MacroPlaybackService
     {
         private const int MaxTotalMs = 300000;
-        private const int MaxContinuousMs = 30000;
-        private const int MaxContinuousCycles = 100;
         private static readonly object Gate = new object();
         private static ManualResetEventSlim _cancel = new ManualResetEventSlim(false);
         private static volatile bool _playing;
@@ -574,6 +572,8 @@ namespace LaserSnaps.Services.Input
         private static int _generation;
         private static Thread _thread;
         private static Stopwatch _clock;
+
+        internal static event Action<string, bool> StateChanged;
 
         public static bool IsPlaying
         {
@@ -626,6 +626,19 @@ namespace LaserSnaps.Services.Input
                 _thread = thread;
                 thread.Start();
             }
+            if (Notifies(macro.Mode)) RaiseState(macro.Name, true);
+        }
+
+        private static bool Notifies(MacroMode mode)
+        {
+            return mode == MacroMode.Toggle || mode == MacroMode.Hold;
+        }
+
+        private static void RaiseState(string name, bool running)
+        {
+            Action<string, bool> handler = StateChanged;
+            if (handler == null) return;
+            try { handler(name ?? string.Empty, running); } catch { }
         }
 
         public static void Stop()
@@ -665,26 +678,19 @@ namespace LaserSnaps.Services.Input
             try
             {
                 long maxMs = MaxTotalMs;
-                int cycles = 1;
-                switch (macro.Mode)
-                {
-                    case MacroMode.Repeat: cycles = MacroStore.ClampRepeat(macro.Repeat); break;
-                    case MacroMode.Toggle:
-                    case MacroMode.Hold:
-                        cycles = MaxContinuousCycles;
-                        maxMs = MaxContinuousMs;
-                        break;
-                    default: cycles = 1; break;
-                }
+                int cycles = macro.Mode == MacroMode.Repeat
+                    ? MacroStore.ClampRepeat(macro.Repeat)
+                    : 1;
+                bool continuous = macro.Mode == MacroMode.Toggle || macro.Mode == MacroMode.Hold;
                 double speed = MacroStore.ClampSpeed(macro.Speed);
-                for (int c = 0; c < cycles; c++)
+                for (long c = 0; continuous || c < cycles; c++)
                 {
                     if (cancel.IsSet) break;
-                    if (clock.ElapsedMilliseconds > maxMs) break;
+                    if (!continuous && clock.ElapsedMilliseconds > maxMs) break;
                     foreach (var step in macro.Steps)
                     {
                         if (cancel.IsSet) break;
-                        if (clock.ElapsedMilliseconds > maxMs) break;
+                        if (!continuous && clock.ElapsedMilliseconds > maxMs) break;
                         Execute(step, pressed);
                         int delay = (int)Math.Round(step.DelayMs / speed);
                         if (delay < MacroStore.MinStepDelayMs) delay = MacroStore.MinStepDelayMs;
@@ -698,6 +704,7 @@ namespace LaserSnaps.Services.Input
             finally
             {
                 ReleaseAll(pressed);
+                bool notify = false;
                 lock (Gate)
                 {
                     if (_generation == generation)
@@ -706,8 +713,10 @@ namespace LaserSnaps.Services.Input
                         _currentId = null;
                         _thread = null;
                         _clock = null;
+                        notify = true;
                     }
                 }
+                if (notify && Notifies(macro.Mode)) RaiseState(macro.Name, false);
             }
         }
 
@@ -937,6 +946,8 @@ namespace LaserSnaps.Services.Input
                 string id;
                 if (!MacroStore.TryParseAction(action, out id)) return false;
                 if (!string.Equals(MacroPlaybackService.CurrentMacroId, id, StringComparison.OrdinalIgnoreCase)) return false;
+                var macro = MacroStore.Find(id);
+                if (macro != null && macro.Mode == MacroMode.Hold) return false;
                 _lastStopTick = Environment.TickCount;
                 MacroPlaybackService.Stop();
                 return true;
@@ -953,6 +964,10 @@ namespace LaserSnaps.Services.Input
             if (_lastStopTick != 0 && gap >= 0 && gap < StopCooldownMs) return;
             var macro = MacroStore.Find(id);
             if (macro == null || macro.Steps == null || macro.Steps.Count == 0) return;
+            if (macro.Mode == MacroMode.Hold
+                && MacroPlaybackService.IsPlaying
+                && string.Equals(MacroPlaybackService.CurrentMacroId, id, StringComparison.OrdinalIgnoreCase))
+                return;
             MacroPlaybackService.Play(macro);
         }
 

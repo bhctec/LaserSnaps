@@ -12,6 +12,7 @@
   "about.license_continue": "അംഗീകരിച്ച് തുടരുക",
   "menu.delete": "ഇല്ലാതാക്കുക",
   "menu.mouse": "ക്രമീകരണങ്ങൾ",
+  "menu.update": "പുതുക്കൽ",
   "menu.home": "ഹോം",
   "menu.language": "ഭാഷ",
   "menu.exit": "പുറത്തുകടക്കുക",
@@ -267,9 +268,12 @@
   "fx.static": "സ്ഥിരം",
   "fx.breath": "ശ്വാസം",
   "fx.spectrum": "സ്പെക്ട്രം ചക്രം",
+  "fx.wave": "തരംഗം",
   "fx.reactive": "പ്രതികരണാത്മകം",
   "speed.slow": "പതുക്കെ",
   "speed.fast": "വേഗത്തിൽ",
+  "osd.macro_running": "മാക്രോ പ്രവർത്തിക്കുന്നു",
+  "osd.macro_stopped": "മാക്രോ നിലച്ചു",
   "settings.osd": "DPI അറിയിപ്പ് ദൈർഘ്യം",
   "settings.osd_unit": "സെക്കൻഡുകൾ",
   "settings.osd_pos": "DPI അറിയിപ്പ് സ്ഥാനം",
@@ -302,5 +306,5 @@
   "calib.finish": "പൂർത്തിയാക്കി ലോഗ് സൃഷ്ടിക്കുക",
   "calib.close": "അടയ്ക്കുക",
   "calib.device_known": "ഈ മോഡൽ devices.json ൽ നിർവചിച്ചിരിക്കുന്നു.",
-  "calib.device_unknown": "ഈ മോഡൽ devices.json ൽ നിർവചിച്ചിട്ടില്ല."
+  "settings.updates": "സ്വയം പുതുക്കലുകൾ",   "update.title": "സോഫ്റ്റ്‌വെയർ പുതുക്കൽ",   "update.interval_6h": "ഓരോ 6 മണിക്കൂറിലും",   "update.interval_12h": "ഓരോ 12 മണിക്കൂറിലും",   "update.interval_24h": "ഓരോ 24 മണിക്കൂറിലും",   "update.interval_3d": "ഓരോ 3 ദിവസത്തിലും",   "update.interval_7d": "ഓരോ 7 ദിവസത്തിലും",   "update.current": "ഇൻസ്റ്റാൾ ചെയ്ത പതിപ്പ്: {0}",   "update.available": "പുതുക്കൽ തയ്യാറാണ്. ഇപ്പോൾ ഇൻസ്റ്റാൾ ചെയ്യണോ?",   "update.install": "ഇപ്പോൾ പുതുക്കുക",   "update.later": "റദ്ദാക്കുക",   "update.cancel": "റദ്ദാക്കുക",   "update.close": "അടയ്ക്കുക",   "update.failed": "പുതുക്കൽ പരാജയപ്പെട്ടു:",   "update.phase_check": "പുതുക്കലുകൾ പരിശോധിക്കുന്നു",   "update.phase_download": "പാക്കേജ് ഡൗൺലോഡ് ചെയ്യുന്നു",   "update.phase_verify": "പാക്കേജ് പരിശോധിച്ചുറപ്പിക്കുന്നു",   "update.phase_extract": "ഫയലുകൾ വേർതിരിക്കുന്നു",   "update.phase_apply": "ഫയലുകൾ ഇൻസ്റ്റാൾ ചെയ്യുന്നു",   "update.phase_error": "പുതുക്കൽ പരാജയപ്പെട്ടു",   "calib.device_unknown": "ഈ മോഡൽ devices.json ൽ നിർവചിച്ചിട്ടില്ല."
 }

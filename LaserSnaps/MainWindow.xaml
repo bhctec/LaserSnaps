@@ -83,9 +83,9 @@
                 Foreground="{DynamicResource AppFg}"
                 MouseLeftButtonDown="MenuBar_MouseLeftButtonDown">
                 <MenuItem
-                    x:Name="ViewSettingsItem"
+                    x:Name="ViewHomeItem"
                     Click="ViewItem_Click"
-                    Header="ViewSettingsItem"
+                    Header="ViewHomeItem"
                     Tag="0" />
                 <MenuItem
                     x:Name="ViewButtonsItem"
@@ -98,9 +98,9 @@
                     Header="ViewColorItem"
                     Tag="2" />
                 <MenuItem
-                    x:Name="ViewMouseItem"
+                    x:Name="ViewSettingsItem"
                     Click="ViewItem_Click"
-                    Header="ViewMouseItem"
+                    Header="ViewSettingsItem"
                     Tag="3" />
             </Menu>
 

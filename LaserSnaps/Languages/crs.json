@@ -12,6 +12,7 @@
   "about.license_continue": "Aksepte e kontinie",
   "menu.delete": "Efase",
   "menu.mouse": "Paramèt",
+  "menu.update": "Mizazour",
   "menu.home": "Akèy",
   "menu.language": "Lang",
   "menu.exit": "Sorti",
@@ -267,9 +268,12 @@
   "fx.static": "Statik",
   "fx.breath": "Respirasyon",
   "fx.spectrum": "Sik spèktral",
+  "fx.wave": "Lanm",
   "fx.reactive": "Reaktif",
   "speed.slow": "Dousman",
   "speed.fast": "Vites",
+  "osd.macro_running": "Makro pe mars",
+  "osd.macro_stopped": "Makro in arete",
   "settings.osd": "Dire notifikasyon DPI",
   "settings.osd_unit": "segonn",
   "settings.osd_pos": "Pozisyon notifikasyon DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fini e kre log",
   "calib.close": "Fermen",
   "calib.device_known": "Sa model i defini dan devices.json.",
-  "calib.device_unknown": "Sa model pa defini dan devices.json."
+  "settings.updates": "Mizazour otomatik",   "update.title": "Mizazour lozisyel",   "update.interval_6h": "Toule 6 erdtan",   "update.interval_12h": "Toule 12 erdtan",   "update.interval_24h": "Toule 24 erdtan",   "update.interval_3d": "Toule 3 zour",   "update.interval_7d": "Toule 7 zour",   "update.current": "Versyon enstale: {0}",   "update.available": "Mizazour i pare. Enstale aster?",   "update.install": "Mizazour aster",   "update.later": "Anile",   "update.cancel": "Anile",   "update.close": "Ferme",   "update.failed": "Mizazour in rat:",   "update.phase_check": "Pe sers mizazour",   "update.phase_download": "Pe teleyaz pak",   "update.phase_verify": "Pe verifie pak",   "update.phase_extract": "Pe extrak bann fisye",   "update.phase_apply": "Pe enstale bann fisye",   "update.phase_error": "Mizazour in rat",   "calib.device_unknown": "Sa model pa defini dan devices.json."
 }

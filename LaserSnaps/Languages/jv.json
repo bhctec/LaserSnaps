@@ -12,6 +12,7 @@
   "about.license_continue": "Tampa lan teruskake",
   "menu.delete": "Busak",
   "menu.mouse": "Setelan",
+  "menu.update": "Nganyari",
   "menu.home": "Ngarep",
   "menu.language": "Basa",
   "menu.exit": "Metu",
@@ -267,9 +268,12 @@
   "fx.static": "Statis",
   "fx.breath": "Ambegan",
   "fx.spectrum": "Siklus spektrum",
+  "fx.wave": "Ombak",
   "fx.reactive": "Reaktif",
   "speed.slow": "Alon",
   "speed.fast": "Cepet",
+  "osd.macro_running": "Makro lumaku",
+  "osd.macro_stopped": "Makro mandheg",
   "settings.osd": "Durasi notifikasi DPI",
   "settings.osd_unit": "detik",
   "settings.osd_pos": "Posisi notifikasi DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Rampungake lan gawe log",
   "calib.close": "Tutup",
   "calib.device_known": "Model iki didefinisikake ing devices.json.",
-  "calib.device_unknown": "Model iki ora didefinisikake ing devices.json."
+  "settings.updates": "Nganyari otomatis",   "update.title": "Nganyari piranti alus",   "update.interval_6h": "Saben 6 jam",   "update.interval_12h": "Saben 12 jam",   "update.interval_24h": "Saben 24 jam",   "update.interval_3d": "Saben 3 dina",   "update.interval_7d": "Saben 7 dina",   "update.current": "Versi kapasang: {0}",   "update.available": "Nganyari wis siyap. Pasang saiki?",   "update.install": "Nganyari saiki",   "update.later": "Batal",   "update.cancel": "Batal",   "update.close": "Tutup",   "update.failed": "Nganyari gagal:",   "update.phase_check": "Mriksa nganyari",   "update.phase_download": "Ngundhuh paket",   "update.phase_verify": "Verifikasi paket",   "update.phase_extract": "Ngudhari berkas",   "update.phase_apply": "Nginstal berkas",   "update.phase_error": "Nganyari gagal",   "calib.device_unknown": "Model iki ora didefinisikake ing devices.json."
 }

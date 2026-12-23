@@ -12,6 +12,7 @@
   "about.license_continue": "Akcepti kaj daŭrigi",
   "menu.delete": "Forigi",
   "menu.mouse": "Agordoj",
+  "menu.update": "Ĝisdatigo",
   "menu.home": "Hejmo",
   "menu.language": "Lingvo",
   "menu.exit": "Eliri",
@@ -267,9 +268,12 @@
   "fx.static": "Senmova",
   "fx.breath": "Spirado",
   "fx.spectrum": "Spektra ciklo",
+  "fx.wave": "Ondo",
   "fx.reactive": "Reaga",
   "speed.slow": "Malrapida",
   "speed.fast": "Rapida",
+  "osd.macro_running": "Makroo ruliĝas",
+  "osd.macro_stopped": "Makroo haltis",
   "settings.osd": "Daŭro de la DPI-sciigo",
   "settings.osd_unit": "sekundoj",
   "settings.osd_pos": "Pozicio de la DPI-sciigo",
@@ -302,5 +306,5 @@
   "calib.finish": "Fini kaj krei protokolon",
   "calib.close": "Fermi",
   "calib.device_known": "Ĉi tiu modelo estas difinita en devices.json.",
-  "calib.device_unknown": "Ĉi tiu modelo ne estas difinita en devices.json."
+  "settings.updates": "Aŭtomataj ĝisdatigoj",   "update.title": "Programara ĝisdatigo",   "update.interval_6h": "Ĉiujn 6 horojn",   "update.interval_12h": "Ĉiujn 12 horojn",   "update.interval_24h": "Ĉiujn 24 horojn",   "update.interval_3d": "Ĉiujn 3 tagojn",   "update.interval_7d": "Ĉiujn 7 tagojn",   "update.current": "Instalita versio: {0}",   "update.available": "La ĝisdatigo estas preta. Ĉu instali nun?",   "update.install": "Ĝisdatigi nun",   "update.later": "Nuligi",   "update.cancel": "Nuligi",   "update.close": "Fermi",   "update.failed": "Ĝisdatigo malsukcesis:",   "update.phase_check": "Kontrolado de ĝisdatigoj",   "update.phase_download": "Elŝutado de la pako",   "update.phase_verify": "Kontrolado de la pako",   "update.phase_extract": "Maldensigado de dosieroj",   "update.phase_apply": "Instalado de dosieroj",   "update.phase_error": "Ĝisdatigo malsukcesis",   "calib.device_unknown": "Ĉi tiu modelo ne estas difinita en devices.json."
 }

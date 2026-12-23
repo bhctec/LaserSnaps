@@ -12,6 +12,7 @@
   "about.license_continue": "Qabul qilish va davom etish",
   "menu.delete": "Oʻchirish",
   "menu.mouse": "Sozlamalar",
+  "menu.update": "Yangilanish",
   "menu.home": "Asosiy",
   "menu.language": "Til",
   "menu.exit": "Chiqish",
@@ -267,9 +268,12 @@
   "fx.static": "Statik",
   "fx.breath": "Nafas olish",
   "fx.spectrum": "Spektr aylanishi",
+  "fx.wave": "To'lqin",
   "fx.reactive": "Reaktiv",
   "speed.slow": "Sekin",
   "speed.fast": "Tez",
+  "osd.macro_running": "Makro ishlamoqda",
+  "osd.macro_stopped": "Makro to'xtadi",
   "settings.osd": "DPI bildirishnomasi davomiyligi",
   "settings.osd_unit": "soniya",
   "settings.osd_pos": "DPI bildirishnomasi joyi",
@@ -302,5 +306,5 @@
   "calib.finish": "Yakunlash va jurnal yaratish",
   "calib.close": "Yopish",
   "calib.device_known": "Bu model devices.json faylida belgilangan.",
-  "calib.device_unknown": "Bu model devices.json faylida belgilanmagan."
+  "settings.updates": "Avtomatik yangilanishlar",   "update.title": "Dasturiy ta'minot yangilanishi",   "update.interval_6h": "Har 6 soatda",   "update.interval_12h": "Har 12 soatda",   "update.interval_24h": "Har 24 soatda",   "update.interval_3d": "Har 3 kunda",   "update.interval_7d": "Har 7 kunda",   "update.current": "O'rnatilgan versiya: {0}",   "update.available": "Yangilanish tayyor. Hozir o'rnatilsinmi?",   "update.install": "Hozir yangilash",   "update.later": "Bekor qilish",   "update.cancel": "Bekor qilish",   "update.close": "Yopish",   "update.failed": "Yangilanish amalga oshmadi:",   "update.phase_check": "Yangilanishlar tekshirilmoqda",   "update.phase_download": "Paket yuklanmoqda",   "update.phase_verify": "Paket tekshirilmoqda",   "update.phase_extract": "Fayllar chiqarilmoqda",   "update.phase_apply": "Fayllar o'rnatilmoqda",   "update.phase_error": "Yangilanish amalga oshmadi",   "calib.device_unknown": "Bu model devices.json faylida belgilanmagan."
 }

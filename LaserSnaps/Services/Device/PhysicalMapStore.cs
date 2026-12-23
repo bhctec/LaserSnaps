@@ -54,7 +54,66 @@ namespace LaserSnaps.Services.Device
             catch { return null; }
         }
 
+        private sealed class MapEntry
+        {
+            public Dictionary<byte, string> Map = new Dictionary<byte, string>();
+            public bool Complete;
+        }
+
+        private static readonly object CacheGate = new object();
+        private static readonly Dictionary<string, MapEntry> Cache = new Dictionary<string, MapEntry>(StringComparer.OrdinalIgnoreCase);
+
+        private static string CacheKey(string pid, string firmware)
+        {
+            return Safe(pid).ToUpperInvariant() + "|" + Safe(firmware).ToLowerInvariant();
+        }
+
+        private static void InvalidateCache(string pid)
+        {
+            try
+            {
+                string prefix = Safe(pid).ToUpperInvariant() + "|";
+                lock (CacheGate)
+                {
+                    var remove = new List<string>();
+                    foreach (string k in Cache.Keys)
+                        if (k.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) remove.Add(k);
+                    foreach (string k in remove) Cache.Remove(k);
+                }
+            }
+            catch { }
+        }
+
         public static Dictionary<byte, string> Load(string pid, string firmware, out bool complete)
+        {
+            complete = false;
+            try
+            {
+                string key = CacheKey(pid, firmware);
+                lock (CacheGate)
+                {
+                    MapEntry cached;
+                    if (Cache.TryGetValue(key, out cached))
+                    {
+                        complete = cached.Complete;
+                        return new Dictionary<byte, string>(cached.Map);
+                    }
+                }
+                var map = LoadFromDisk(pid, firmware, out complete);
+                var entry = new MapEntry();
+                entry.Map = new Dictionary<byte, string>(map);
+                entry.Complete = complete;
+                lock (CacheGate) { Cache[key] = entry; }
+                return map;
+            }
+            catch
+            {
+                complete = false;
+                return new Dictionary<byte, string>();
+            }
+        }
+
+        private static Dictionary<byte, string> LoadFromDisk(string pid, string firmware, out bool complete)
         {
             complete = false;
             var map = new Dictionary<byte, string>();
@@ -145,6 +204,7 @@ namespace LaserSnaps.Services.Device
                 root["physical"] = entries;
                 string json = new JavaScriptSerializer().Serialize(root);
                 File.WriteAllText(file, json, new UTF8Encoding(false));
+                InvalidateCache(pid);
                 try
                 {
                     DiagnosticLog.Info("physical.saved " + pid + " fw=" + (firmware ?? "-")
@@ -157,6 +217,7 @@ namespace LaserSnaps.Services.Device
 
         public static void Forget(string pid)
         {
+            InvalidateCache(pid);
             try
             {
                 string dir = Dir;

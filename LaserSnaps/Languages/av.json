@@ -12,6 +12,7 @@
   "about.license_continue": "Къабул гьабизе ва тӀадегӀаназе",
   "menu.delete": "ТӀаса босизе",
   "menu.mouse": "Настройкаби",
+  "menu.update": "ЦӀи гьаби",
   "menu.home": "БетӀераб гьумер",
   "menu.language": "МацӀ",
   "menu.exit": "КъватӀиве ккезе",
@@ -267,9 +268,12 @@
   "fx.static": "Статикияб",
   "fx.breath": "ХӀухьел",
   "fx.spectrum": "Спектралъул цикл",
+  "fx.wave": "Гьавадул",
   "fx.reactive": "Реактивлъулаб",
   "speed.slow": "ГӀиси-гӀиси",
   "speed.fast": "ХӀатӀаб",
+  "osd.macro_running": "Макро захӀмат бале буго",
+  "osd.macro_stopped": "Макро чӀвала",
   "settings.osd": "DPI-ялъул хабаралъул заман",
   "settings.osd_unit": "секундал",
   "settings.osd_pos": "DPI-ялъул хабаралъул бакӀ",
@@ -302,5 +306,5 @@
   "calib.finish": "ТӀубазе ва лог гьабизе",
   "calib.close": "Къазе",
   "calib.device_known": "Гьаб модель devices.json файлалда бихьизабун буго.",
-  "calib.device_unknown": "Гьаб модель devices.json файлалда бихьизабун гьечӀо."
+  "settings.updates": "Автоматик цӀи гьаби",   "update.title": "Программа цӀи гьаби",   "update.interval_6h": "6 сагӀаталдасан",   "update.interval_12h": "12 сагӀаталдасан",   "update.interval_24h": "24 сагӀаталдасан",   "update.interval_3d": "3 къоялдасан",   "update.interval_7d": "7 къоялдасан",   "update.current": "Лъезе гьабураб версия: {0}",   "update.available": "ЦӀи гьаби хӀадур буго. ГьабсагӀат лъезе?",   "update.install": "ГьабсагӀат цӀи гьабе",   "update.later": "Бихьизе",   "update.cancel": "Бихьизе",   "update.close": "КъулчӀезе",   "update.failed": "ЦӀи гьаби кьвагьана:",   "update.phase_check": "ЦӀи гьаби цӀалеб буго",   "update.phase_download": "Пакет рещтӀулеб буго",   "update.phase_verify": "Пакет бихьизабулеб буго",   "update.phase_extract": "Файлал рахъулел руго",   "update.phase_apply": "Файлал лъолел руго",   "update.phase_error": "ЦӀи гьаби кьвагьана",   "calib.device_unknown": "Гьаб модель devices.json файлалда бихьизабун гьечӀо."
 }

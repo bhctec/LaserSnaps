@@ -12,6 +12,7 @@
   "about.license_continue": "Gye tom na toa so",
   "menu.delete": "Yi",
   "menu.mouse": "Nhyehyɛe",
+  "menu.update": "Ntweresoɔ",
   "menu.home": "Fie",
   "menu.language": "Kasa",
   "menu.exit": "Fi adi",
@@ -267,9 +268,12 @@
   "fx.static": "Gyina pintinn",
   "fx.breath": "Ahome",
   "fx.spectrum": "Kɔla cycle",
+  "fx.wave": "Asor",
   "fx.reactive": "Nya nsunsuansoɔ",
   "speed.slow": "Brɛ",
   "speed.fast": "Ntɛm",
+  "osd.macro_running": "Makro rekɔ",
+  "osd.macro_stopped": "Makro agyae",
   "settings.osd": "DPI amanneɛ bere tenten",
   "settings.osd_unit": "sɛkɛn",
   "settings.osd_pos": "DPI amanneɛ beae",
@@ -302,5 +306,5 @@
   "calib.finish": "Wie na yɛ log",
   "calib.close": "To mu",
   "calib.device_known": "Wɔakyerɛw saa model yi wɔ devices.json mu.",
-  "calib.device_unknown": "Wɔankyerɛw saa model yi wɔ devices.json mu."
+  "settings.updates": "Otomatik ntweresoɔ",   "update.title": "Dwumadie ntweresoɔ",   "update.interval_6h": "Dɔnhwer 6 biara",   "update.interval_12h": "Dɔnhwer 12 biara",   "update.interval_24h": "Dɔnhwer 24 biara",   "update.interval_3d": "Da 3 biara",   "update.interval_7d": "Da 7 biara",   "update.current": "Ntweresoɔ a wɔde asisi: {0}",   "update.available": "Ntweresoɔ ayɛ krado. Sisi seesei?",   "update.install": "Twerse sɛ seesei",   "update.later": "Twa so",   "update.cancel": "Twa so",   "update.close": "To mu",   "update.failed": "Ntweresoɔ anni yie:",   "update.phase_check": "Ɛresɛe ntweresoɔ",   "update.phase_download": "Ɛretwe pake",   "update.phase_verify": "Ɛresɛe pake",   "update.phase_extract": "Ɛrebeyi fael",   "update.phase_apply": "Ɛresisi fael",   "update.phase_error": "Ntweresoɔ anni yie",   "calib.device_unknown": "Wɔankyerɛw saa model yi wɔ devices.json mu."
 }

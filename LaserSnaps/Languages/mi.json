@@ -12,6 +12,7 @@
   "about.license_continue": "Whakaaetia ka haere tonu",
   "menu.delete": "Mukua",
   "menu.mouse": "Tautuhinga",
+  "menu.update": "Whakahou",
   "menu.home": "Kāinga",
   "menu.language": "Reo",
   "menu.exit": "Puta",
@@ -267,9 +268,12 @@
   "fx.static": "Tū",
   "fx.breath": "Manawa",
   "fx.spectrum": "Huringa tūāhua",
+  "fx.wave": "Ngaru",
   "fx.reactive": "Urupare",
   "speed.slow": "Pōturi",
   "speed.fast": "Tere",
+  "osd.macro_running": "Kei te rere te makro",
+  "osd.macro_stopped": "Kua tū te makro",
   "settings.osd": "Roa whakamōhio DPI",
   "settings.osd_unit": "hēkona",
   "settings.osd_pos": "Tūnga whakamōhio DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Whakaoti ka waihanga rangitaki",
   "calib.close": "Katia",
   "calib.device_known": "Kei te tautuhia tēnei tauira ki devices.json.",
-  "calib.device_unknown": "Kāore tēnei tauira i te tautuhia ki devices.json."
+  "settings.updates": "Whakahoutanga aunoa",   "update.title": "Whakahou pūmanawa",   "update.interval_6h": "Ia 6 hāora",   "update.interval_12h": "Ia 12 hāora",   "update.interval_24h": "Ia 24 hāora",   "update.interval_3d": "Ia 3 rā",   "update.interval_7d": "Ia 7 rā",   "update.current": "Putanga kua tāuta: {0}",   "update.available": "Kua reri te whakahou. Tāuta ināianei?",   "update.install": "Whakahou ināianei",   "update.later": "Whakakore",   "update.cancel": "Whakakore",   "update.close": "Katia",   "update.failed": "I rahua te whakahoutanga:",   "update.phase_check": "E rapu whakahoutanga ana",   "update.phase_download": "E tikiake ana i te pōkai",   "update.phase_verify": "E manatoko ana i te pōkai",   "update.phase_extract": "E tango ana i ngā kōnae",   "update.phase_apply": "E tāuta ana i ngā kōnae",   "update.phase_error": "I rahua te whakahoutanga",   "calib.device_unknown": "Kāore tēnei tauira i te tautuhia ki devices.json."
 }

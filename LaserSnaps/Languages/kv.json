@@ -12,6 +12,7 @@
   "about.license_continue": "Примитны да водзӧ мунны",
   "menu.delete": "Бырӧдны",
   "menu.mouse": "Настройкаяс",
+  "menu.update": "Выльмӧдӧм",
   "menu.home": "Керка",
   "menu.language": "Кыв",
   "menu.exit": "Петны",
@@ -267,9 +268,12 @@
   "fx.static": "Статичнӧй",
   "fx.breath": "Шузьӧм",
   "fx.spectrum": "Спектр цикл",
+  "fx.wave": "Валуй",
   "fx.reactive": "Реактивнӧй",
   "speed.slow": "Лӧг",
   "speed.fast": "Ӧдйӧ",
+  "osd.macro_running": "Макро уджалӧ",
+  "osd.macro_stopped": "Макро сувтӧма",
   "settings.osd": "DPI юӧртӧм кад",
   "settings.osd_unit": "секунд",
   "settings.osd_pos": "DPI юӧртӧм места",
@@ -302,5 +306,5 @@
   "calib.finish": "Помӧдны да лог вӧчны",
   "calib.close": "Тупкыны",
   "calib.device_known": "Тайӧ модель определитӧма devices.json-ын.",
-  "calib.device_unknown": "Тайӧ модель абу определитӧма devices.json-ын."
+  "settings.updates": "Автоматическӧй выльмӧдӧмъяс",   "update.title": "Программа выльмӧдӧм",   "update.interval_6h": "Быд 6 час мысти",   "update.interval_12h": "Быд 12 час мысти",   "update.interval_24h": "Быд 24 час мысти",   "update.interval_3d": "Быд 3 лун мысти",   "update.interval_7d": "Быд 7 лун мысти",   "update.current": "Пуктӧм версия: {0}",   "update.available": "Выльмӧдӧм дась. Ӧні пуктыны?",   "update.install": "Ӧні выльмӧдны",   "update.later": "Дугӧдны",   "update.cancel": "Дугӧдны",   "update.close": "Куньны",   "update.failed": "Выльмӧдӧм эз артмы:",   "update.phase_check": "Выльмӧдӧмъяс видлалӧны",   "update.phase_download": "Пакет кыскӧны",   "update.phase_verify": "Пакет видлалӧны",   "update.phase_extract": "Файлъяс петкӧдӧны",   "update.phase_apply": "Файлъяс пуктӧны",   "update.phase_error": "Выльмӧдӧм эз артмы",   "calib.device_unknown": "Тайӧ модель абу определитӧма devices.json-ын."
 }

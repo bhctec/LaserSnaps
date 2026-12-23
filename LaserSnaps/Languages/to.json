@@ -12,6 +12,7 @@
   "about.license_continue": "Tali pea hoko atu",
   "menu.delete": "ʻAve ki tuʻa",
   "menu.mouse": "Ngaahi setingi",
+  "menu.update": "Fakafo'ou",
   "menu.home": "Kamata",
   "menu.language": "Lea",
   "menu.exit": "Alu ki tuʻa",
@@ -267,9 +268,12 @@
   "fx.static": "Tuʻumaʻu",
   "fx.breath": "Mānava",
   "fx.spectrum": "Saiakolo ʻo e ngaahi lanu",
+  "fx.wave": "Ngalu",
   "fx.reactive": "Tali",
   "speed.slow": "Tuai",
   "speed.fast": "Vave",
+  "osd.macro_running": "ʻOku lele ʻa e makolo",
+  "osd.macro_stopped": "Kuo tu'u ʻa e makolo",
   "settings.osd": "Lōloa ʻo e fanongonongo DPI",
   "settings.osd_unit": "sekoni",
   "settings.osd_pos": "Tuʻuʻanga ʻo e fanongonongo DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fakaʻosi pea fakatuʻu ha lekooti",
   "calib.close": "Tāpuni",
   "calib.device_known": "ʻOku fakamatalaʻi ʻa e faʻahinga ni ʻi he devices.json.",
-  "calib.device_unknown": "ʻOku ʻikai ke fakamatalaʻi ʻa e faʻahinga ni ʻi he devices.json."
+  "settings.updates": "Ngā fakafo'ou fakavave",   "update.title": "Fakafo'ou polokalame",   "update.interval_6h": "Kotoa 6 houa",   "update.interval_12h": "Kotoa 12 houa",   "update.interval_24h": "Kotoa 24 houa",   "update.interval_3d": "Kotoa 3 'aho",   "update.interval_7d": "Kotoa 7 'aho",   "update.current": "Pulusi kuo fokotu'u: {0}",   "update.available": "Kuo mateuteu 'a e fakafo'ou. Fokotu'u he taimi ni?",   "update.install": "Fakafo'ou he taimi ni",   "update.later": "Fakafisi",   "update.cancel": "Fakafisi",   "update.close": "Tāpuni",   "update.failed": "Na'e 'ikai ke lava 'a e fakafo'ou:",   "update.phase_check": "ʻOku vakai'i ʻa e ngaahi fakafo'ou",   "update.phase_download": "ʻOku hiki hifo ʻa e kato",   "update.phase_verify": "ʻOku fakamo'oni'i ʻa e kato",   "update.phase_extract": "ʻOku to'o ʻa e ngaahi faile",   "update.phase_apply": "ʻOku fokotu'u ʻa e ngaahi faile",   "update.phase_error": "Na'e 'ikai ke lava 'a e fakafo'ou",   "calib.device_unknown": "ʻOku ʻikai ke fakamatalaʻi ʻa e faʻahinga ni ʻi he devices.json."
 }

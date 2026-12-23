@@ -12,6 +12,7 @@
   "about.license_continue": "স্বীকাৰ কৰি আগবাঢ়ক",
   "menu.delete": "মচক",
   "menu.mouse": "ছেটিংছ",
+  "menu.update": "আপডেট",
   "menu.home": "মূল পৃষ্ঠা",
   "menu.language": "ভাষা",
   "menu.exit": "প্ৰস্থান",
@@ -267,9 +268,12 @@
   "fx.static": "স্থিৰ",
   "fx.breath": "উশাহ",
   "fx.spectrum": "স্পেক্ট্ৰাম চক্ৰ",
+  "fx.wave": "তৰংগ",
   "fx.reactive": "প্ৰতিক্ৰিয়াশীল",
   "speed.slow": "লেহেম",
   "speed.fast": "দ্ৰুত",
+  "osd.macro_running": "মেক্ৰ' চলি আছে",
+  "osd.macro_stopped": "মেক্ৰ' ৰৈছে",
   "settings.osd": "DPI জাননীৰ সময়সীমা",
   "settings.osd_unit": "ছেকেণ্ড",
   "settings.osd_pos": "DPI জাননীৰ স্থান",
@@ -302,5 +306,5 @@
   "calib.finish": "সমাপ্ত কৰি ল'গ সৃষ্টি কৰক",
   "calib.close": "বন্ধ কৰক",
   "calib.device_known": "এই মডেল devices.json ত সংজ্ঞায়িত আছে.",
-  "calib.device_unknown": "এই মডেল devices.json ত সংজ্ঞায়িত নাই."
+  "settings.updates": "স্বয়ংক্ৰিয় আপডেট",   "update.title": "চফ্টৱেৰ আপডেট",   "update.interval_6h": "প্ৰতি ৬ ঘণ্টাত",   "update.interval_12h": "প্ৰতি ১২ ঘণ্টাত",   "update.interval_24h": "প্ৰতি ২৪ ঘণ্টাত",   "update.interval_3d": "প্ৰতি ৩ দিনত",   "update.interval_7d": "প্ৰতি ৭ দিনত",   "update.current": "ইনষ্টল কৰা সংস্কৰণ: {0}",   "update.available": "আপডেট সাজু হৈছে। এতিয়াই ইনষ্টল কৰিবনে?",   "update.install": "এতিয়াই আপডেট কৰক",   "update.later": "বাতিল কৰক",   "update.cancel": "বাতিল কৰক",   "update.close": "বন্ধ কৰক",   "update.failed": "আপডেট বিফল হৈছে:",   "update.phase_check": "আপডেট পৰীক্ষা কৰি আছে",   "update.phase_download": "পেকেজ ডাউনলোড কৰি আছে",   "update.phase_verify": "পেকেজ প্ৰমাণ কৰি আছে",   "update.phase_extract": "ফাইল উলিয়াই আছে",   "update.phase_apply": "ফাইল ইনষ্টল কৰি আছে",   "update.phase_error": "আপডেট বিফল হৈছে",   "calib.device_unknown": "এই মডেল devices.json ত সংজ্ঞায়িত নাই."
 }

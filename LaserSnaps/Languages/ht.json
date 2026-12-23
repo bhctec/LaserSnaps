@@ -12,6 +12,7 @@
   "about.license_continue": "Aksepte epi kontinye",
   "menu.delete": "Efase",
   "menu.mouse": "Paramèt",
+  "menu.update": "Mizajou",
   "menu.home": "Akèy",
   "menu.language": "Lang",
   "menu.exit": "Soti",
@@ -267,9 +268,12 @@
   "fx.static": "Estatik",
   "fx.breath": "Respirasyon",
   "fx.spectrum": "Sik espèk",
+  "fx.wave": "Vag",
   "fx.reactive": "Reaktif",
   "speed.slow": "Lant",
   "speed.fast": "Rapid",
+  "osd.macro_running": "Makwo a ap kouri",
+  "osd.macro_stopped": "Makwo a kanpe",
   "settings.osd": "Dire notifikasyon DPI",
   "settings.osd_unit": "segonn",
   "settings.osd_pos": "Pozisyon notifikasyon DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fini epi kreye jounal",
   "calib.close": "Fèmen",
   "calib.device_known": "Modèl sa a defini nan devices.json.",
-  "calib.device_unknown": "Modèl sa a pa defini nan devices.json."
+  "settings.updates": "Mizajou otomatik",   "update.title": "Mizajou lojisyèl",   "update.interval_6h": "Chak 6 èdtan",   "update.interval_12h": "Chak 12 èdtan",   "update.interval_24h": "Chak 24 èdtan",   "update.interval_3d": "Chak 3 jou",   "update.interval_7d": "Chak 7 jou",   "update.current": "Vèsyon enstale: {0}",   "update.available": "Mizajou a pare. Enstale kounye a?",   "update.install": "Mete ajou kounye a",   "update.later": "Anile",   "update.cancel": "Anile",   "update.close": "Fèmen",   "update.failed": "Mizajou a echwe:",   "update.phase_check": "Ap chèche mizajou",   "update.phase_download": "Ap telechaje pakè a",   "update.phase_verify": "Ap verifye pakè a",   "update.phase_extract": "Ap ekstrè fichye yo",   "update.phase_apply": "Ap enstale fichye yo",   "update.phase_error": "Mizajou a echwe",   "calib.device_unknown": "Modèl sa a pa defini nan devices.json."
 }

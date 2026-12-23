@@ -12,6 +12,7 @@
   "about.license_continue": "Qəbul et və davam et",
   "menu.delete": "Sil",
   "menu.mouse": "Parametrlər",
+  "menu.update": "Yeniləmə",
   "menu.home": "Ana səhifə",
   "menu.language": "Dil",
   "menu.exit": "Çıxış",
@@ -267,9 +268,12 @@
   "fx.static": "Sabit",
   "fx.breath": "Nəfəs alma",
   "fx.spectrum": "Spektr dövranı",
+  "fx.wave": "Dalğa",
   "fx.reactive": "Reaktiv",
   "speed.slow": "Yavaş",
   "speed.fast": "Sürətli",
+  "osd.macro_running": "Makro işləyir",
+  "osd.macro_stopped": "Makro dayandı",
   "settings.osd": "DPI bildirişinin müddəti",
   "settings.osd_unit": "saniyə",
   "settings.osd_pos": "DPI bildirişinin mövqeyi",
@@ -302,5 +306,5 @@
   "calib.finish": "Bitir və jurnal yarat",
   "calib.close": "Bağla",
   "calib.device_known": "Bu model devices.json faylında müəyyən edilib.",
-  "calib.device_unknown": "Bu model devices.json faylında müəyyən edilməyib."
+  "settings.updates": "Avtomatik yeniləmələr",   "update.title": "Proqram yeniləməsi",   "update.interval_6h": "Hər 6 saatdan bir",   "update.interval_12h": "Hər 12 saatdan bir",   "update.interval_24h": "Hər 24 saatdan bir",   "update.interval_3d": "Hər 3 gündən bir",   "update.interval_7d": "Hər 7 gündən bir",   "update.current": "Quraşdırılmış versiya: {0}",   "update.available": "Yeniləmə hazırdır. İndi quraşdırılsın?",   "update.install": "İndi yenilə",   "update.later": "Ləğv et",   "update.cancel": "Ləğv et",   "update.close": "Bağla",   "update.failed": "Yeniləmə alınmadı:",   "update.phase_check": "Yeniləmələr yoxlanılır",   "update.phase_download": "Paket endirilir",   "update.phase_verify": "Paket yoxlanılır",   "update.phase_extract": "Fayllar çıxarılır",   "update.phase_apply": "Fayllar quraşdırılır",   "update.phase_error": "Yeniləmə alınmadı",   "calib.device_unknown": "Bu model devices.json faylında müəyyən edilməyib."
 }

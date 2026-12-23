@@ -12,6 +12,7 @@
   "about.license_continue": "Αποδοχή και συνέχεια",
   "menu.delete": "Διαγραφή",
   "menu.mouse": "Ρυθμίσεις",
+  "menu.update": "Ενημέρωση",
   "menu.home": "Αρχική",
   "menu.language": "Γλώσσα",
   "menu.exit": "Έξοδος",
@@ -267,9 +268,12 @@
   "fx.static": "Στατικό",
   "fx.breath": "Αναπνοή",
   "fx.spectrum": "Κύκλος φάσματος",
+  "fx.wave": "Κύμα",
   "fx.reactive": "Αντιδραστικό",
   "speed.slow": "Αργή",
   "speed.fast": "Γρήγορη",
+  "osd.macro_running": "Η μακροεντολή εκτελείται",
+  "osd.macro_stopped": "Η μακροεντολή σταμάτησε",
   "settings.osd": "Διάρκεια ειδοποίησης DPI",
   "settings.osd_unit": "δευτερόλεπτα",
   "settings.osd_pos": "Θέση ειδοποίησης DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Ολοκλήρωση και δημιουργία αρχείου καταγραφής",
   "calib.close": "Κλείσιμο",
   "calib.device_known": "Αυτό το μοντέλο ορίζεται στο devices.json.",
-  "calib.device_unknown": "Αυτό το μοντέλο δεν ορίζεται στο devices.json."
+  "settings.updates": "Αυτόματες ενημερώσεις",   "update.title": "Ενημέρωση λογισμικού",   "update.interval_6h": "Κάθε 6 ώρες",   "update.interval_12h": "Κάθε 12 ώρες",   "update.interval_24h": "Κάθε 24 ώρες",   "update.interval_3d": "Κάθε 3 ημέρες",   "update.interval_7d": "Κάθε 7 ημέρες",   "update.current": "Εγκατεστημένη έκδοση: {0}",   "update.available": "Η ενημέρωση είναι έτοιμη. Να εγκατασταθεί τώρα;",   "update.install": "Ενημέρωση τώρα",   "update.later": "Άκυρο",   "update.cancel": "Άκυρο",   "update.close": "Κλείσιμο",   "update.failed": "Η ενημέρωση απέτυχε:",   "update.phase_check": "Έλεγχος για ενημερώσεις",   "update.phase_download": "Λήψη πακέτου",   "update.phase_verify": "Επαλήθευση πακέτου",   "update.phase_extract": "Εξαγωγή αρχείων",   "update.phase_apply": "Εγκατάσταση αρχείων",   "update.phase_error": "Η ενημέρωση απέτυχε",   "calib.device_unknown": "Αυτό το μοντέλο δεν ορίζεται στο devices.json."
 }

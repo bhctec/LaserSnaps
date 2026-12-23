@@ -12,6 +12,7 @@
   "about.license_continue": "Aok e mo",
   "menu.delete": "Dilit",
   "menu.mouse": "Seting",
+  "menu.update": "Tsimor",
   "menu.home": "Umwa",
   "menu.language": "Dorer",
   "menu.exit": "Mo",
@@ -267,9 +268,12 @@
   "fx.static": "Statik",
   "fx.breath": "Ngongo",
   "fx.spectrum": "Spektrum",
+  "fx.wave": "Nok",
   "fx.reactive": "Reaktif",
   "speed.slow": "Roa",
   "speed.fast": "Jij",
+  "osd.macro_running": "Makro eja",
+  "osd.macro_stopped": "Makro et",
   "settings.osd": "Taim ngan OSD DPI",
   "settings.osd_unit": "tekond",
   "settings.osd_pos": "Kleb ngan OSD DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Met nga eta log",
   "calib.close": "Klos",
   "calib.device_known": "A model e eta eo a devices.json.",
-  "calib.device_unknown": "A model e jab eta eo a devices.json."
+  "settings.updates": "Ibi õun tsimor",   "update.title": "Tsimor software",   "update.interval_6h": "Ibi 6 awa",   "update.interval_12h": "Ibi 12 awa",   "update.interval_24h": "Ibi 24 awa",   "update.interval_3d": "Ibi 3 ran",   "update.interval_7d": "Ibi 7 ran",   "update.current": "Version eo epo: {0}",   "update.available": "Tsimor eo. Tsimor ñe?",   "update.install": "Tsimor ñe",   "update.later": "Kirar",   "update.cancel": "Kirar",   "update.close": "Kinkir",   "update.failed": "Tsimor eij:",   "update.phase_check": "Eja lale tsimor",   "update.phase_download": "Eja daobi paket",   "update.phase_verify": "Eja lale paket",   "update.phase_extract": "Eja obere fail",   "update.phase_apply": "Eja tsimor fail",   "update.phase_error": "Tsimor eij",   "calib.device_unknown": "A model e jab eta eo a devices.json."
 }

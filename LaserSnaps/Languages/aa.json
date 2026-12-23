@@ -12,6 +12,7 @@
   "about.license_continue": "Oggolá, sii socodá",
   "menu.delete": "Tirtira",
   "menu.mouse": "Massosso",
+  "menu.update": "Tammo",
   "menu.home": "Dar",
   "menu.language": "Af",
   "menu.exit": "Baxa",
@@ -267,9 +268,12 @@
   "fx.static": "Xasil",
   "fx.breath": "Neef",
   "fx.spectrum": "Spektar marsa",
+  "fx.wave": "Weq",
   "fx.reactive": "Reaktiv",
   "speed.slow": "Qunxa",
   "speed.fast": "Kaxxa",
+  "osd.macro_running": "Makro gexxa",
+  "osd.macro_stopped": "Makro raqte",
   "settings.osd": "DPI war waqdi",
   "settings.osd_unit": "saniyoota",
   "settings.osd_pos": "DPI war barta",
@@ -302,5 +306,5 @@
   "calib.finish": "Dhaab, log gina",
   "calib.close": "Xira",
   "calib.device_known": "A model devices.jsonal sheegimte.",
-  "calib.device_unknown": "A model devices.jsonal sheegimam mali."
+  "settings.updates": "Otomatik tammoomah",   "update.title": "Programmih tammo",   "update.interval_6h": "Kulli 6 saqat",   "update.interval_12h": "Kulli 12 saqat",   "update.interval_24h": "Kulli 24 saqat",   "update.interval_3d": "Kulli 3 ayam",   "update.interval_7d": "Kulli 7 ayam",   "update.current": "Tamtemteh noqoysa: {0}",   "update.available": "Tammo noqoysa. Aaween tammoysa?",   "update.install": "Aaween tammoys",   "update.later": "Bayis",   "update.cancel": "Bayis",   "update.close": "Culus",   "update.failed": "Tammo muggaaqisek:",   "update.phase_check": "Tammoomah gurra",   "update.phase_download": "Paketti bukni",   "update.phase_verify": "Paketti mokkos",   "update.phase_extract": "Faylitte caxxisa",   "update.phase_apply": "Faylitte tammoyta",   "update.phase_error": "Tammo muggaaqisek",   "calib.device_unknown": "A model devices.jsonal sheegimam mali."
 }

@@ -117,6 +117,7 @@ namespace LaserSnaps
                 }
                 RefreshOnScreenFlag();
                 if (_onScreen) ButtonsView?.OnShellShown();
+                else TrimWorkingSetWhenIdle();
             }
             catch { }
         }

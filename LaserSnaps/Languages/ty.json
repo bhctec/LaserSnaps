@@ -12,6 +12,7 @@
   "about.license_continue": "Farii e haere i mua",
   "menu.delete": "Tāmā'a",
   "menu.mouse": "Fa'aterera'a",
+  "menu.update": "Fa'ahoura'a",
   "menu.home": "Fare",
   "menu.language": "Reo",
   "menu.exit": "Haere",
@@ -267,9 +268,12 @@
   "fx.static": "Pāpū",
   "fx.breath": "Hā",
   "fx.spectrum": "Tā'amora'a ānuenue",
+  "fx.wave": "Huru",
   "fx.reactive": "Fa'atāpā",
   "speed.slow": "Māere",
   "speed.fast": "Vīvī",
+  "osd.macro_running": "Te horo nei te macro",
+  "osd.macro_stopped": "Ua fa'aea te macro",
   "settings.osd": "Roa-ra'a o te fa'a'itera'a DPI",
   "settings.osd_unit": "hēkona",
   "settings.osd_pos": "Vāhi o te fa'a'itera'a DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fa'a'oti 'e hanga i te pāpa'ira'a",
   "calib.close": "Pāpū",
   "calib.device_known": "Ua fa'ata'ahia tēnei huru mētini i roto i devices.json.",
-  "calib.device_unknown": "'Aita tēnei huru mētini i fa'ata'ahia i roto i devices.json."
+  "settings.updates": "Fa'ahou noa",   "update.title": "Fa'ahoura'a parau",   "update.interval_6h": "Te mau hora e 6",   "update.interval_12h": "Te mau hora e 12",   "update.interval_24h": "Te mau hora e 24",   "update.interval_3d": "Te mau mahana e 3",   "update.interval_7d": "Te mau mahana e 7",   "update.current": "Tira o tei fa'ati'ahia: {0}",   "update.available": "Te vai nei te fa'ahoura'a. Fa'ati'a i teie nei?",   "update.install": "Fa'ahou i teie nei",   "update.later": "Fa'aroo",   "update.cancel": "Fa'aroo",   "update.close": "Punu",   "update.failed": "Aita te fa'ahoura'a i manuïa:",   "update.phase_check": "Te hi'opo'a nei i te fa'ahoura'a",   "update.phase_download": "Te tii nei i te pōpō",   "update.phase_verify": "Te hi'opo'a nei i te pōpō",   "update.phase_extract": "Te taa nei i te mau rave'a",   "update.phase_apply": "Te tuu nei i te mau rave'a",   "update.phase_error": "Aita te fa'ahoura'a i manuïa",   "calib.device_unknown": "'Aita tēnei huru mētini i fa'ata'ahia i roto i devices.json."
 }

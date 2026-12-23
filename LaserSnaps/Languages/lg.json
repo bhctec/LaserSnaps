@@ -12,6 +12,7 @@
   "about.license_continue": "Kkiriza era genda mu maaso",
   "menu.delete": "Sazaamu",
   "menu.mouse": "Entegeka",
+  "menu.update": "Okutuusa obupya",
   "menu.home": "Eka",
   "menu.language": "Olulimi",
   "menu.exit": "Fuluma",
@@ -267,9 +268,12 @@
   "fx.static": "Kitebenkere",
   "fx.breath": "Okussa",
   "fx.spectrum": "Enkyukakyuka ya langi",
+  "fx.wave": "Amayengo",
   "fx.reactive": "Kiddamu",
   "speed.slow": "Amangu muke",
   "speed.fast": "Amangu",
+  "osd.macro_running": "Makro edduka",
+  "osd.macro_stopped": "Makro eyimiridde",
   "settings.osd": "Obudde bw'obubaka bwa DPI",
   "settings.osd_unit": "sikonda",
   "settings.osd_pos": "Ekifo ky'obubaka bwa DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Maliriza era kola log",
   "calib.close": "Galawo",
   "calib.device_known": "Modelu eno ennyonnyoddwa mu devices.json.",
-  "calib.device_unknown": "Modelu eno tennannyonnyolwa mu devices.json."
+  "settings.updates": "Enkyukakyuka ez'otomatiki",   "update.title": "Okutuusa obupya kw'enteekateeka",   "update.interval_6h": "Buli ssaawa 6",   "update.interval_12h": "Buli ssaawa 12",   "update.interval_24h": "Buli ssaawa 24",   "update.interval_3d": "Buli nnaku 3",   "update.interval_7d": "Buli nnaku 7",   "update.current": "Enkola eteekeddwa: {0}",   "update.available": "Okutuusa obupya kuli. Oteeka kati?",   "update.install": "Tuusa obupya kati",   "update.later": "Sazaamu",   "update.cancel": "Sazaamu",   "update.close": "Ggalawo",   "update.failed": "Okutuusa obupya kulemereddwa:",   "update.phase_check": "Kukebera enkyukakyuka",   "update.phase_download": "Kukkaanya paketi",   "update.phase_verify": "Kukakasa paketi",   "update.phase_extract": "Kuggya fayiro",   "update.phase_apply": "Kuteeka fayiro",   "update.phase_error": "Okutuusa obupya kulemereddwa",   "calib.device_unknown": "Modelu eno tennannyonnyolwa mu devices.json."
 }

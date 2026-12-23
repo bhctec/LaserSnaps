@@ -12,6 +12,7 @@
   "about.license_continue": "Zaakceptuj i kontynuuj",
   "menu.delete": "Usuń",
   "menu.mouse": "Ustawienia",
+  "menu.update": "Aktualizacja",
   "menu.home": "Strona główna",
   "menu.language": "Język",
   "menu.exit": "Zakończ",
@@ -267,9 +268,12 @@
   "fx.static": "Statyczne",
   "fx.breath": "Oddychanie",
   "fx.spectrum": "Cykl widma",
+  "fx.wave": "Fala",
   "fx.reactive": "Reaktywne",
   "speed.slow": "Wolno",
   "speed.fast": "Szybko",
+  "osd.macro_running": "Makro działa",
+  "osd.macro_stopped": "Makro zatrzymane",
   "settings.osd": "Czas trwania powiadomienia DPI",
   "settings.osd_unit": "sekund",
   "settings.osd_pos": "Pozycja powiadomienia DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Zakończ i utwórz dziennik",
   "calib.close": "Zamknij",
   "calib.device_known": "Ten model jest zdefiniowany w pliku devices.json.",
-  "calib.device_unknown": "Ten model nie jest zdefiniowany w pliku devices.json."
+  "settings.updates": "Automatyczne aktualizacje",   "update.title": "Aktualizacja oprogramowania",   "update.interval_6h": "Co 6 godzin",   "update.interval_12h": "Co 12 godzin",   "update.interval_24h": "Co 24 godziny",   "update.interval_3d": "Co 3 dni",   "update.interval_7d": "Co 7 dni",   "update.current": "Zainstalowana wersja: {0}",   "update.available": "Aktualizacja jest gotowa. Zainstalować teraz?",   "update.install": "Zaktualizuj teraz",   "update.later": "Anuluj",   "update.cancel": "Anuluj",   "update.close": "Zamknij",   "update.failed": "Aktualizacja nie powiodła się:",   "update.phase_check": "Sprawdzanie aktualizacji",   "update.phase_download": "Pobieranie pakietu",   "update.phase_verify": "Sprawdzanie pakietu",   "update.phase_extract": "Wypakowywanie plików",   "update.phase_apply": "Instalowanie plików",   "update.phase_error": "Aktualizacja nie powiodła się",   "calib.device_unknown": "Ten model nie jest zdefiniowany w pliku devices.json."
 }

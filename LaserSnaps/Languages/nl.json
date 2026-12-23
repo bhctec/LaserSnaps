@@ -12,6 +12,7 @@
   "about.license_continue": "Accepteren en doorgaan",
   "menu.delete": "Verwijderen",
   "menu.mouse": "Instellingen",
+  "menu.update": "Update",
   "menu.home": "Start",
   "menu.language": "Taal",
   "menu.exit": "Afsluiten",
@@ -267,9 +268,12 @@
   "fx.static": "Statisch",
   "fx.breath": "Ademend",
   "fx.spectrum": "Spectrumcyclus",
+  "fx.wave": "Golf",
   "fx.reactive": "Reactief",
   "speed.slow": "Langzaam",
   "speed.fast": "Snel",
+  "osd.macro_running": "Macro wordt uitgevoerd",
+  "osd.macro_stopped": "Macro gestopt",
   "settings.osd": "Duur van DPI-melding",
   "settings.osd_unit": "seconden",
   "settings.osd_pos": "Positie van DPI-melding",
@@ -302,5 +306,5 @@
   "calib.finish": "Voltooien en logboek maken",
   "calib.close": "Sluiten",
   "calib.device_known": "Dit model is gedefinieerd in devices.json.",
-  "calib.device_unknown": "Dit model is niet gedefinieerd in devices.json."
+  "settings.updates": "Automatische updates",   "update.title": "Software-update",   "update.interval_6h": "Elke 6 uur",   "update.interval_12h": "Elke 12 uur",   "update.interval_24h": "Elke 24 uur",   "update.interval_3d": "Elke 3 dagen",   "update.interval_7d": "Elke 7 dagen",   "update.current": "Geïnstalleerde versie: {0}",   "update.available": "De update is gereed. Nu installeren?",   "update.install": "Nu bijwerken",   "update.later": "Annuleren",   "update.cancel": "Annuleren",   "update.close": "Sluiten",   "update.failed": "Bijwerken mislukt:",   "update.phase_check": "Zoeken naar updates",   "update.phase_download": "Pakket wordt gedownload",   "update.phase_verify": "Pakket wordt gecontroleerd",   "update.phase_extract": "Bestanden worden uitgepakt",   "update.phase_apply": "Bestanden worden geïnstalleerd",   "update.phase_error": "Bijwerken mislukt",   "calib.device_unknown": "Dit model is niet gedefinieerd in devices.json."
 }

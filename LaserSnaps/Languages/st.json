@@ -12,6 +12,7 @@
   "about.license_continue": "Amohela 'me u tsoele pele",
   "menu.delete": "Hlakola",
   "menu.mouse": "Litlhophiso",
+  "menu.update": "Ntlafatso",
   "menu.home": "Lehae",
   "menu.language": "Puo",
   "menu.exit": "Tsoa",
@@ -267,9 +268,12 @@
   "fx.static": "E tsitsitseng",
   "fx.breath": "Ho hema",
   "fx.spectrum": "Potoloho ea mebala",
+  "fx.wave": "Leqhubu",
   "fx.reactive": "E arabelang",
   "speed.slow": "E liehang",
   "speed.fast": "E potlakang",
+  "osd.macro_running": "Makro e a matha",
+  "osd.macro_stopped": "Makro e emme",
   "settings.osd": "Nako ea tsebiso ea DPI",
   "settings.osd_unit": "metsotsoana",
   "settings.osd_pos": "Boemo ba tsebiso ea DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Qetela 'me u etse log",
   "calib.close": "Kwala",
   "calib.device_known": "Mofuta ona o hlalositsoe ho devices.json.",
-  "calib.device_unknown": "Mofuta ona ha oa hlalosoa ho devices.json."
+  "settings.updates": "Dintlafatso tsa othomathiki",   "update.title": "Ntlafatso ya software",   "update.interval_6h": "Kamora dihora tse 6",   "update.interval_12h": "Kamora dihora tse 12",   "update.interval_24h": "Kamora dihora tse 24",   "update.interval_3d": "Kamora matsatsi a 3",   "update.interval_7d": "Kamora matsatsi a 7",   "update.current": "Mofuta o kentsweng: {0}",   "update.available": "Ntlafatso e lokile. Kenya jwale?",   "update.install": "Ntlafatsa jwale",   "update.later": "Hlakola",   "update.cancel": "Hlakola",   "update.close": "Kwala",   "update.failed": "Ntlafatso e hlolehile:",   "update.phase_check": "Ho hlahlojwa dintlafatso",   "update.phase_download": "Ho jarollwa sephutheloana",   "update.phase_verify": "Ho netefatswa sephutheloana",   "update.phase_extract": "Ho ntshwa difaele",   "update.phase_apply": "Ho kengwa difaele",   "update.phase_error": "Ntlafatso e hlolehile",   "calib.device_unknown": "Mofuta ona ha oa hlalosoa ho devices.json."
 }

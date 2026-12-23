@@ -12,6 +12,7 @@
   "about.license_continue": "Acoird et continouwer",
   "menu.delete": "Disfacer",
   "menu.mouse": "Règladjes",
+  "menu.update": "Metaedje a djoû",
   "menu.home": "Måjhon",
   "menu.language": "Lingaedje",
   "menu.exit": "Rexhe",
@@ -267,9 +268,12 @@
   "fx.static": "Fixe",
   "fx.breath": "Respiraedje",
   "fx.spectrum": "Cikle di spécte",
+  "fx.wave": "Wåve",
   "fx.reactive": "Reactif",
   "speed.slow": "Lint",
   "speed.fast": "Rade",
+  "osd.macro_running": "Li macro toûne",
+  "osd.macro_stopped": "Li macro s' a aresté",
   "settings.osd": "Durêye di l' avizaedje DPI",
   "settings.osd_unit": "segondes",
   "settings.osd_pos": "Plaece di l' avizaedje DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Fini et ahiver l' djournå",
   "calib.close": "Clôre",
   "calib.device_known": "Ci modele ci est defini dins devices.json.",
-  "calib.device_unknown": "Ci modele ci n' est nén defini dins devices.json."
+  "settings.updates": "Metaedjes a djoû otomatikes",   "update.title": "Metaedje a djoû do programe",   "update.interval_6h": "Tos les 6 eures",   "update.interval_12h": "Tos les 12 eures",   "update.interval_24h": "Tos les 24 eures",   "update.interval_3d": "Tos les 3 djoûs",   "update.interval_7d": "Tos les 7 djoûs",   "update.current": "Version astalêye: {0}",   "update.available": "Li metaedje a djoû est pres. Astaler asteure?",   "update.install": "Mete a djoû asteure",   "update.later": "Riciner",   "update.cancel": "Riciner",   "update.close": "Clôre",   "update.failed": "Li metaedje a djoû a fwait berwete:",   "update.phase_check": "Cweraedje di metaedjes a djoû",   "update.phase_download": "Télé tchådjaedje do pake",   "update.phase_verify": "Verifyaedje do pake",   "update.phase_extract": "Rissaetchaedje des fitchîs",   "update.phase_apply": "Astalaedje des fitchîs",   "update.phase_error": "Li metaedje a djoû a fwait berwete",   "calib.device_unknown": "Ci modele ci n' est nén defini dins devices.json."
 }

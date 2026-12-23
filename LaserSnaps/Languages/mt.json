@@ -12,6 +12,7 @@
   "about.license_continue": "Aċċetta u kompli",
   "menu.delete": "Ħassar",
   "menu.mouse": "Settings",
+  "menu.update": "Aġġornament",
   "menu.home": "Bidu",
   "menu.language": "Lingwa",
   "menu.exit": "Ħruġ",
@@ -267,9 +268,12 @@
   "fx.static": "Statiku",
   "fx.breath": "Nifs",
   "fx.spectrum": "Ċiklu tal-ispettru",
+  "fx.wave": "Mewġa",
   "fx.reactive": "Reattiv",
   "speed.slow": "Bil-mod",
   "speed.fast": "Mgħaġġel",
+  "osd.macro_running": "Il-makro qed jaħdem",
+  "osd.macro_stopped": "Il-makro waqaf",
   "settings.osd": "Tul tan-notifika tad-DPI",
   "settings.osd_unit": "sekondi",
   "settings.osd_pos": "Pożizzjoni tan-notifika tad-DPI",
@@ -302,5 +306,5 @@
   "calib.finish": "Iffinalizza u oħloq log",
   "calib.close": "Agħlaq",
   "calib.device_known": "Dan il-mudell huwa definit f'devices.json.",
-  "calib.device_unknown": "Dan il-mudell mhuwiex definit f'devices.json."
+  "settings.updates": "Aġġornamenti awtomatiċi",   "update.title": "Aġġornament tas-software",   "update.interval_6h": "Kull 6 sigħat",   "update.interval_12h": "Kull 12-il siegħa",   "update.interval_24h": "Kull 24 siegħa",   "update.interval_3d": "Kull 3 ijiem",   "update.interval_7d": "Kull 7 ijiem",   "update.current": "Verżjoni installata: {0}",   "update.available": "L-aġġornament lest. Tinstallah issa?",   "update.install": "Aġġorna issa",   "update.later": "Ikkanċella",   "update.cancel": "Ikkanċella",   "update.close": "Agħlaq",   "update.failed": "L-aġġornament falla:",   "update.phase_check": "Qed jitfittxu aġġornamenti",   "update.phase_download": "Qed jinżel il-pakkett",   "update.phase_verify": "Qed jiġi vverifikat il-pakkett",   "update.phase_extract": "Qed jiġu estratti l-fajls",   "update.phase_apply": "Qed jiġu installati l-fajls",   "update.phase_error": "L-aġġornament falla",   "calib.device_unknown": "Dan il-mudell mhuwiex definit f'devices.json."
 }

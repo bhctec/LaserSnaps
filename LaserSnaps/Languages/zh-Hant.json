@@ -12,6 +12,7 @@
   "about.license_continue": "接受並繼續",
   "menu.delete": "刪除",
   "menu.mouse": "設定",
+  "menu.update": "更新",
   "menu.home": "首頁",
   "menu.language": "語言",
   "menu.exit": "結束",
@@ -267,9 +268,12 @@
   "fx.static": "固定",
   "fx.breath": "呼吸",
   "fx.spectrum": "光譜循環",
+  "fx.wave": "波形",
   "fx.reactive": "反應式",
   "speed.slow": "慢",
   "speed.fast": "快",
+  "osd.macro_running": "巨集正在執行",
+  "osd.macro_stopped": "巨集已停止",
   "settings.osd": "DPI 通知持續時間",
   "settings.osd_unit": "秒",
   "settings.osd_pos": "DPI 通知位置",
@@ -302,5 +306,5 @@
   "calib.finish": "完成並建立記錄檔",
   "calib.close": "關閉",
   "calib.device_known": "此型號已定義於 devices.json。",
-  "calib.device_unknown": "此型號未定義於 devices.json。"
+  "settings.updates": "自動更新",   "update.title": "軟體更新",   "update.interval_6h": "每 6 小時",   "update.interval_12h": "每 12 小時",   "update.interval_24h": "每 24 小時",   "update.interval_3d": "每 3 天",   "update.interval_7d": "每 7 天",   "update.current": "已安裝版本：{0}",   "update.available": "更新已準備就緒。現在安裝嗎？",   "update.install": "立即更新",   "update.later": "取消",   "update.cancel": "取消",   "update.close": "關閉",   "update.failed": "更新失敗：",   "update.phase_check": "正在檢查更新",   "update.phase_download": "正在下載套件",   "update.phase_verify": "正在驗證套件",   "update.phase_extract": "正在解壓縮檔案",   "update.phase_apply": "正在安裝檔案",   "update.phase_error": "更新失敗",   "calib.device_unknown": "此型號未定義於 devices.json。"
 }
