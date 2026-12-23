@@ -1,10 +1,20 @@
 <div align="center">
     <img width="5824" height="2912" alt="social-preview" src="https://github.com/user-attachments/assets/43afdd60-a7f6-413d-8b47-81f729ebc21b" />
     <h1>LaserSnaps</h1>
-    <a href="https://github.com/bhctec/LaserSnaps/releases" title="Releases">
+</div>
+<br>
+LaserSnaps configures the buttons, DPI stages, polling rate, and per-zone
+lighting of supported mice. Settings are written directly to device memory
+over HID, with no driver or background service.
+<br><br>
+
+<div align="center">
+<a href="https://github.com/bhctec/LaserSnaps/releases" title="Releases">
         <img src="https://img.shields.io/github/v/release/bhctec/LaserSnaps" alt="GitHub Release" />
         <img src="https://img.shields.io/github/release-date/bhctec/LaserSnaps" alt="GitHub Release Date" />
+        <img src="https://img.shields.io/github/downloads/bhctec/LaserSnaps/total?color=%23fff" alt="GitHub Downloads (all assets, all releases)" />
     </a>
+    <br>
     <a href="https://github.com/bhctec/LaserSnaps/blob/main/LICENSE.txt" title="Licence">
         <img src="https://img.shields.io/badge/License-PolyForm%20Shield-blue.svg" alt="License" />
     </a>
@@ -16,11 +26,8 @@
         <img src="https://img.shields.io/badge/telemetry-none-brightgreen" alt="Telemetry none" />
     </a>
 </div>
-<br>
-LaserSnaps configures the buttons, DPI stages, polling rate, and per-zone
-lighting of supported mice. Settings are written directly to device memory
-over HID, with no driver or background service.
-<br><br>
+<h1></h1>
+
 <div align="center">
 <table>
     <tr>
